@@ -2179,3 +2179,92 @@ diagrams:
       text: 글상자·표는 고칠 수 있지만 *차트·아이콘은 그림*으로 바뀌어. 차트를 PPT에서 계속 고칠 거면 처음부터 추가 기능으로!
       side: right
     note: 어느 쪽이든 숫자와 사실은 원본 자료와 대조한 뒤 발표하세요
+
+  # ---------- 10-9 Claude 설정하고 회사 PPT 디자인 활용 ----------
+  - file: p10-9-quest-settings.png
+    kicker: 10-9 · 먼저 켜 둘 설정
+    layout: quest
+    columns: 4
+    start_label: START
+    goal_label: 준비 끝!
+    title: 브랜드 덱을 위한 *설정 체크* 지도
+    subtitle: 한 번만 해 두면 다음부터는 요청만 하면 됩니다
+    stages:
+    - icon: ⚙️
+      title: 기능 켜기
+      desc: "설정 > Capabilities\n코드 실행·파일 생성"
+      color: indigo
+    - icon: 🧩
+      title: 스킬 확인
+      desc: "Customize > Skills\nPowerPoint 스킬"
+      color: teal
+    - icon: 🎨
+      title: 디자인 시스템
+      desc: "회사 PPT를 주고\n색·글꼴·레이아웃 추출"
+      color: amber
+    - icon: ⭐
+      title: 기본값 지정
+      desc: "+ > Design system\n덱마다 고르기"
+      color: emerald
+    note: "Team·Enterprise는 소유자가 조직 설정의 Capabilities·Artifacts에서 먼저 켜야 합니다"
+  - file: p10-9-flow-brand.png
+    kicker: 10-9 · 회사 PPT 디자인 재활용
+    layout: flow
+    title: 잘 만든 PPT 한 벌로 *매번 브랜드 덱*
+    subtitle: 디자인은 한 번 뽑아 두고, 내용만 바꿔 새 덱을 만듭니다
+    steps:
+      - { icon: "📂", title: 회사 PPT 모으기, desc: "잘 만든 덱·로고\n글꼴·색 가이드", color: purple, ex: "회사 소개서.pptx\n로고 파일" }
+      - { icon: "🪄", title: 디자인 시스템, desc: "Claude가 색·글꼴\n레이아웃 패턴 추출", color: teal, ex: "\"이 PPT로\n디자인 시스템 만들어 줘\"" }
+      - { icon: "🧪", title: 시험해 보기, desc: "한 장짜리 테스트로\n브랜드와 비교", color: blue, ex: "\"회사 소개\n1장 만들어 봐\"" }
+      - { icon: "📊", title: 새 덱 만들기, desc: "내용만 주면\n브랜드 덱 완성", color: green, ex: "분기 보고 10장\n→ PowerPoint 저장" }
+    note: "완성본보다 '실제 예시'를 줄수록 브랜드 느낌을 잘 잡습니다 — 처음 결과가 어색하면 자료를 더 주세요"
+  - file: p10-9-comic-brand.png
+    kicker: 10-9 · 회사 양식 지키기
+    layout: comic
+    columns: 2
+    title: '"회사 양식 맞춰 와!" — *브랜드 덱* 4컷'
+    subtitle: 매번 색·글꼴 고치느라 밤새던 날은 이제 그만 (가상의 이야기)
+    panels:
+    - color: red
+      sfx: 또?!
+      scene: 🧑‍💼 📊 😩
+      bubbles:
+      - who: 🧑‍💼
+        side: left
+        text: 하늘 씨, 이 자료 색이랑 글꼴이 회사 양식이랑 다르네. 다시 맞춰 와요.
+      - who: 🐣
+        side: right
+        text: 네… 30장을 다 고쳐야 하는데…
+      caption: 발표 전날 밤 10시
+    - color: indigo
+      scene: 🦊 📂 💡
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 잘 만든 회사 소개서 PPT로 Claude에 디자인 시스템을 만들어 둬. 색·글꼴·레이아웃을 뽑아 줘.
+      - who: 🐣
+        side: right
+        text: 한 번만 만들어 두면 되는 거예요?
+      caption: 선배의 비법
+    - color: teal
+      scene: 🐣 🤖 🎨
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '"이 회의록으로 10장 덱 만들어 줘." 입력창에서 디자인 시스템만 골랐어요.'
+      - who: 🤖
+        side: right
+        text: 회사 색과 글꼴로 만들었어요. 빈칸 표시한 숫자는 확인해 주세요.
+      caption: 내용만 주면 브랜드 덱
+    - color: emerald
+      sfx: 통과!
+      scene: 🧑‍💼 👍 🎉
+      bubbles:
+      - who: 🧑‍💼
+        side: left
+        text: 오, 이번엔 양식 그대로네? 숫자만 확인하고 바로 갑시다.
+      - who: 🐣
+        side: right
+        text: 받는 분 PC에 글꼴이 없으면 '기본 글꼴'로 내려받을게요!
+      caption: 디자인은 한 번, 덱은 매번
+    note: 회사 템플릿 파일을 그대로 써야 하면 파워포인트에서 Claude 추가 기능을 쓰세요 (10-8)
