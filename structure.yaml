@@ -125,6 +125,7 @@ chapters:
       - { slug: translation,  title: "번역 AI (DeepL·파파고·구글 번역)", tags: [도구, 번역] }
       - { slug: job-cases,    title: "직무별 AI 도구 조합 사례", tags: [사례, 워크플로] }
       - { slug: claude-slides, title: "Claude로 발표 자료 만들기 (Slides 캔버스·PowerPoint 추가 기능)", tags: [도구, 발표, Claude] }
+      - { slug: claude-ppt-design, title: "Claude 설정하고 회사 PPT 디자인으로 발표 자료 만들기", tags: [도구, 발표, Claude, 설정] }
 
   - id: "90"
     slug: appendix
