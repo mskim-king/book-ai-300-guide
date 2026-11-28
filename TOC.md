@@ -55,6 +55,7 @@
   - [10-5. 회의·받아쓰기 AI](pages/10-5-meeting.md)
   - [10-6. 번역 AI (DeepL·파파고·구글 번역)](pages/10-6-translation.md)
   - [10-7. 직무별 AI 도구 조합 사례](pages/10-7-job-cases.md)
+  - [10-8. Claude로 발표 자료 만들기 (Slides 캔버스·PowerPoint 추가 기능)](pages/10-8-claude-slides.md)
 - [90. 부록](pages/90-appendix.md)
   - [90-1. 프롬프트 템플릿 모음](pages/90-1-prompt-templates.md)
   - [90-2. AI 도구 비교표](pages/90-2-tool-table.md)
