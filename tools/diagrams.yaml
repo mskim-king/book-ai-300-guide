@@ -2268,3 +2268,56 @@ diagrams:
         text: 받는 분 PC에 글꼴이 없으면 '기본 글꼴'로 내려받을게요!
       caption: 디자인은 한 번, 덱은 매번
     note: 회사 템플릿 파일을 그대로 써야 하면 파워포인트에서 Claude 추가 기능을 쓰세요 (10-8)
+
+  # ---------- 책 소개 4컷 (README) ----------
+  - file: intro-comic.png
+    style: fun
+    kicker: VOL.1 · AI 300% 활용법
+    layout: comic
+    columns: 2
+    title: 'AI를 *300%* 쓰게 되기까지 — 이 책 4컷 미리 보기'
+    subtitle: 엉뚱한 답만 받던 신입이 업무 자동화까지 (가상의 이야기)
+    panels:
+    - color: red
+      sfx: 엥?
+      scene: 🐣 💻 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '"보고서 좀 잘 써 줘" 했더니… 아무 회사에나 쓸 수 있는 글이 나왔어요.'
+      - who: 🤖
+        side: right
+        text: 혁신적이고 놀라운 성과를 거두었습니다!!
+      caption: 01장 · AI는 그럴듯한 다음 말을 잇습니다
+    - color: indigo
+      scene: 🦊 📝 💡
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 역할·맥락·과제·형식·예시, 이 다섯 가지를 넣어서 다시 물어봐.
+      - who: 🐣
+        side: right
+        text: 대상이랑 분량을 적었더니 한 번에 나와요!
+      caption: 02~03장 · 프롬프트 기본기와 고급 기법
+    - color: teal
+      scene: 🎙️ ➡️ 📨
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 회의 녹음 → 요약 → 할 일 메일까지, 레시피대로 이어 붙였어요.
+      - who: 🦊
+        side: right
+        text: 도구를 조합하면 반복 업무는 에이전트가 맡지.
+      caption: 04~07장 · 업무 레시피, 도구 지도, 자동화
+    - color: emerald
+      sfx: 300%!
+      scene: 🐣 🛡️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 개인정보는 지우고 넣고, 결과는 출처까지 확인하고!
+      - who: 🦊
+        side: right
+        text: 그게 AI를 오래 잘 쓰는 사람의 습관이야.
+      caption: 08~10장 · 안전하게 쓰기, 최신 동향, 장르별 도구
+    note: 프롬프트 → 레시피 → 도구 조합 → 자동화, 따라 하다 보면 일이 가벼워집니다
