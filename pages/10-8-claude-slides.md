@@ -6,7 +6,7 @@
 -->
 > 📅 **최종 확인**: 2026-11-28
 
-Claude로 발표 자료를 만드는 방법은 두 가지입니다. 대화창에서 덱을 만들어 **대화 옆 캔버스**에서 다듬는 **Claude Slides**, 그리고 파워포인트 안에서 Claude를 부르는 **Claude for PowerPoint(추가 기능)**입니다. 이 페이지에서는 두 방법의 차이와 사용 순서, 바로 쓸 수 있는 요청 예시를 정리합니다.
+**Claude**로 발표 자료를 만드는 방법은 두 가지입니다. 대화창에서 덱을 만들어 **대화 옆 캔버스**에서 다듬는 **Claude Slides**, 그리고 파워포인트 안에서 Claude를 부르는 **Claude for PowerPoint(추가 기능)**입니다. 이 페이지에서는 두 방법의 차이와 사용 순서, 바로 쓸 수 있는 요청 예시를 정리합니다.
 
 ## 요약
 
@@ -20,7 +20,7 @@ Claude로 발표 자료를 만드는 방법은 두 가지입니다. 대화창에
 
 ![Claude로 슬라이드 만드는 두 갈래 길](../assets/p10-8-two-ways.png)
 
-| 항목 | Claude Slides (캔버스) | Claude for PowerPoint (추가 기능) |
+| 항목 | **Claude** Slides (캔버스) | **Claude** for PowerPoint (추가 기능) |
 |---|---|---|
 | 어디서 | Claude 대화창(웹·데스크톱·모바일 앱·Claude Code) | 파워포인트 안의 Claude 사이드바 |
 | 요금제 | 모든 요금제 (Team·Enterprise는 소유자가 켜고 끔) | Pro·Max·Team·Enterprise |
@@ -97,7 +97,7 @@ Claude로 발표 자료를 만드는 방법은 두 가지입니다. 대화창에
 | 그림으로 바뀜 | 차트, 아이콘, 도형 |
 | 빠짐 | 화면 전환 효과, Skip 처리한 장 |
 
-구글 드라이브를 연결했다면 **Share > Export**에서 Google Slides로 보낼 수도 있습니다.
+구글 드라이브를 연결했다면 **Share > Export**에서 **Google Slides**로 보낼 수도 있습니다.
 
 ### 이럴 땐 이렇게
 
