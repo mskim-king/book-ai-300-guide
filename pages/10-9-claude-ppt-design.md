@@ -24,7 +24,7 @@
 
 | 설정 | 위치 | 왜 필요한가 |
 |---|---|---|
-| 코드 실행·파일 생성 | **설정 > Capabilities**의 Code execution and file creation | 스킬과 PowerPoint 파일(.pptx) 만들기가 Claude의 코드 실행 환경에서 돌아갑니다 |
+| 코드 실행·파일 생성 | **설정 > Capabilities**의 Code execution and file creation | 스킬과 PowerPoint 파일(.pptx) 만들기가 **Claude**의 코드 실행 환경에서 돌아갑니다 |
 | PowerPoint 스킬 | **Customize > Skills**의 Your skills 탭 → From Anthropic & Partners | Anthropic이 만든 PowerPoint·Word·Excel·PDF 스킬은 필요할 때 자동으로 쓰입니다 |
 | 디자인 시스템 관리 | **설정 > Capabilities**에서 Design systems 옆 Manage (없으면 **설정 > Design systems**) | 만들어 둔 디자인 시스템을 보고, 고치고, 기본값을 정합니다 |
 | 덱마다 디자인 시스템 고르기 | 메시지 입력창 **+ > Design system** | 이번 덱에 쓸 디자인 시스템을 고릅니다 |

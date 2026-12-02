@@ -34,7 +34,7 @@
 
 | 유형 | 도구 예시 | 시작 방법 |
 |---|---|---|
-| 이미지 | 대화형 AI의 이미지 생성(ChatGPT, Gemini 등), Midjourney, Ideogram, Adobe Firefly | 대화창에서 "이미지로 만들어 줘" |
+| 이미지 | 대화형 AI의 이미지 생성(**ChatGPT**, **Gemini** 등), **Midjourney**, **Ideogram**, **Adobe Firefly** | 대화창에서 "이미지로 만들어 줘" |
 | 영상 | 대화형 AI·전문 서비스의 영상 생성 기능 | 짧은 장면 단위로 시작 |
 | 음성 | 대화형 AI의 음성 대화, 녹음 받아쓰기 기능 | 앱의 음성 모드 |
 

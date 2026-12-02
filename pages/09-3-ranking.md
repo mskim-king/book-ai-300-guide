@@ -31,11 +31,11 @@
 
 | 회사 | 최상위 모델 | 일상·범용 모델 | 가볍고 빠른 모델 | 주로 쓰는 곳 |
 |---|---|---|---|---|
-| Anthropic | Claude Fable 5.2 | Claude Opus 5.5, Claude Sonnet 5.5 | Claude Haiku 5.5 | Claude 앱, Claude Code, API |
-| OpenAI | GPT-6.2 Astra | GPT-6.2 Sol | — | ChatGPT(Work), Codex, API |
-| Google | Gemini 4 Carbon | Gemini 4 Neon, Gemini 4 Argon | Gemini 4 Hydrogen | Gemini 앱, 검색 AI 모드, Workspace, API |
+| Anthropic | **Claude** Fable 5.2 | **Claude** Opus 5.5, **Claude** Sonnet 5.5 | **Claude** Haiku 5.5 | **Claude** 앱, **Claude Code**, API |
+| OpenAI | GPT-6.2 Astra | GPT-6.2 Sol | — | **ChatGPT**(Work), **Codex**, API |
+| Google | **Gemini** 4 Carbon | **Gemini** 4 Neon, **Gemini** 4 Argon | **Gemini** 4 Hydrogen | **Gemini** 앱, 검색 AI 모드, Workspace, API |
 | Meta | Muse Wonder Full | Muse Wonder | Muse Glimmer(오픈 모델) | Muse Code, Meta Model API |
-| xAI | Grok 4.7 | — | — | Grok 앱, X, API |
+| xAI | **Grok** 4.7 | — | — | **Grok** 앱, X, API |
 
 > 표의 '—'는 이 페이지 작성 시점에 해당 단계의 새 모델을 공식 발표로 확인하지 못했다는 뜻입니다. 이전 세대 모델은 대부분 계속 제공됩니다.
 
@@ -56,16 +56,16 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 
 | 순위 | 모델 | 회사 | 점수 (±오차) | 한 줄 특징 |
 |:---:|---|---|:---:|---|
-| 🥇 1 | Gemini 4 Carbon (High) | Google | 1538 ±10 | Google 최상위 모델, 어려운 다단계 작업 |
-| 🥈 2 | Gemini 4 Argon (High) | Google | 1529 ±5 | 코딩·지식 업무용 기본 모델, 가성비 |
-| 🥉 3 | Claude Opus 5.5 (High) | Anthropic | 1514 ±6 | 상위 범용 모델, 글쓰기·코딩 균형 |
-| 4 | Claude Fable 5.1 (Max) | Anthropic | 1512 ±5 | Fable 5.2의 이전 버전 |
-| 5 | Claude Opus 5 (Max) | Anthropic | 1507 ±5 | Opus 5.5의 이전 버전 |
+| 🥇 1 | **Gemini** 4 Carbon (High) | Google | 1538 ±10 | Google 최상위 모델, 어려운 다단계 작업 |
+| 🥈 2 | **Gemini** 4 Argon (High) | Google | 1529 ±5 | 코딩·지식 업무용 기본 모델, 가성비 |
+| 🥉 3 | **Claude** Opus 5.5 (High) | Anthropic | 1514 ±6 | 상위 범용 모델, 글쓰기·코딩 균형 |
+| 4 | **Claude** Fable 5.1 (Max) | Anthropic | 1512 ±5 | Fable 5.2의 이전 버전 |
+| 5 | **Claude** Opus 5 (Max) | Anthropic | 1507 ±5 | Opus 5.5의 이전 버전 |
 | 6 | Muse Wonder (Max) | Meta | 1503 ±6 | 음성·영상까지 입력, 장기 기억 |
-| 7 | Claude Opus 5 (High) | Anthropic | 1502 ±4 | 5위 모델의 추론 강도 낮은 설정 |
-| 8 | Gemini 4 Hydrogen (High) | Google | 1502 ±9 | Gemini 4 경량 모델 |
-| 9 | Claude Opus 4.6 (High) | Anthropic | 1501 ±3 | 이전 세대지만 여전히 상위권 |
-| 10 | Gemini 3.8 Flash (High) | Google | 1500 ±4 | 빠르고 저렴한 모델 |
+| 7 | **Claude** Opus 5 (High) | Anthropic | 1502 ±4 | 5위 모델의 추론 강도 낮은 설정 |
+| 8 | **Gemini** 4 Hydrogen (High) | Google | 1502 ±9 | **Gemini** 4 경량 모델 |
+| 9 | **Claude** Opus 4.6 (High) | Anthropic | 1501 ±3 | 이전 세대지만 여전히 상위권 |
+| 10 | **Gemini** 3.8 Flash (High) | Google | 1500 ±4 | 빠르고 저렴한 모델 |
 
 > 오차(±)가 겹치는 모델들은 사실상 같은 수준입니다. 예를 들어 3~10위는 14점 안에 모여 있습니다. 스냅숏 직전·직후에 나온 **Claude Fable 5.2(11/9), GPT-6.2(11/17), Gemini 4 Neon(11/18)** 은 이 표에 아직 없으며, 투표가 쌓이면 순위표에 들어올 예정입니다.
 
@@ -75,14 +75,14 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 
 | 순위 | 모델 | 회사 | 점수 | 출시 | 한 줄 특징 |
 |:---:|---|---|:---:|---|---|
-| 🥇 1 | Claude Fable 5.2 (Max) | Anthropic | 64.6 | 2026-11-09 | 시험 점수 1위, 코딩·추론·이미지 이해 개선 |
+| 🥇 1 | **Claude** Fable 5.2 (Max) | Anthropic | 64.6 | 2026-11-09 | 시험 점수 1위, 코딩·추론·이미지 이해 개선 |
 | 🥈 2 | GPT-6.2 Astra | OpenAI | 62.1 | 2026-11-17 | 가장 어려운 프로젝트용 |
-| 🥉 3 | Gemini 4 Neon | Google | 약 61 (보도) | 2026-11-18 | Carbon과 Hydrogen 사이 중간 등급 |
-| 4 | Gemini 4 Carbon | Google | 60.0 | 2026-11-10 | Arena 1위, 시험 점수도 상위권 |
-| 5 | Claude Opus 5.5 | Anthropic | 약 59 | — | 두 순위 모두 상위권인 범용 모델 |
+| 🥉 3 | **Gemini** 4 Neon | Google | 약 61 (보도) | 2026-11-18 | Carbon과 Hydrogen 사이 중간 등급 |
+| 4 | **Gemini** 4 Carbon | Google | 60.0 | 2026-11-10 | Arena 1위, 시험 점수도 상위권 |
+| 5 | **Claude** Opus 5.5 | Anthropic | 약 59 | — | 두 순위 모두 상위권인 범용 모델 |
 | 6 | GPT-6.2 Sol | OpenAI | 약 57 (보도) | 2026-11-17 | 일상 업무용 효율 모델 |
 | 7 | Muse Wonder Full | Meta | 약 56 | 2026-10-12 | Muse Code 구독자 전용 |
-| 8 | Claude Sonnet 5.5 | Anthropic | 약 56 (보도) | — | 속도·성능 균형 |
+| 8 | **Claude** Sonnet 5.5 | Anthropic | 약 56 (보도) | — | 속도·성능 균형 |
 
 > 같은 모델도 추론 강도(Max·High 등)에 따라 점수가 달라집니다. 위 표는 회사별 가장 높은 설정의 점수입니다. Grok 4.7과 오픈 모델은 이 집계에서 상위 8위 밖입니다.
 
@@ -92,7 +92,7 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 |---|:---:|:---:|---|
 | Anthropic (**Claude**) | 1위 (Fable 5.2) | 3위 (Opus 5.5) | 두 순위 모두 상위권 모델이 가장 많음 |
 | OpenAI (GPT) | 2위 (GPT-6.2 Astra) | 집계 전 | 신모델 출시 직후, Arena 반영 대기 |
-| Google (**Gemini**) | 3위 (Gemini 4 Neon) | 1위 (Gemini 4 Carbon) | 사람 투표 1·2위, 가성비 |
+| Google (**Gemini**) | 3위 (**Gemini** 4 Neon) | 1위 (**Gemini** 4 Carbon) | 사람 투표 1·2위, 가성비 |
 | Meta (Muse) | 7위 (Wonder Full) | 6위 (Muse Wonder) | 첫 최상위급 모델로 상위권 진입 |
 | xAI (**Grok**) | 상위권 밖 | 상위권 밖 | 낮은 단가, X 연동 |
 
@@ -115,12 +115,12 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 | 모델 | 회사 | 등급 | 시험 점수 | 사람 투표 | 컨텍스트 창 | API 요금 (입력/출력, 100만 토큰) | 강점 | 약점 | 추천 용도 |
 |---|---|---|:---:|:---:|---|---|---|---|---|
 | **Claude Fable 5.2** | Anthropic | 최상위 | **1위** 64.6 | 집계 전 | 100만 | $8 / $40 | 어려운 추론·코딩·장시간 에이전트 | 비싸고 느릴 수 있음 | 어려운 분석, 대규모 코드 작업 |
-| **GPT-6.2 Astra** | OpenAI | 최상위 | 2위 62.1 | 집계 전 | 약 105만 (보도) | $8 / $40 | 복잡한 프로젝트, ChatGPT·Codex 생태계 | 초기엔 일부 화면·유료 요금제만 | 웹·앱 시제품, 큰 프로젝트 |
+| **GPT-6.2 Astra** | OpenAI | 최상위 | 2위 62.1 | 집계 전 | 약 105만 (보도) | $8 / $40 | 복잡한 프로젝트, **ChatGPT**·**Codex** 생태계 | 초기엔 일부 화면·유료 요금제만 | 웹·앱 시제품, 큰 프로젝트 |
 | **Gemini 4 Carbon** | Google | 최상위 | 4위 60.0 | **1위** 1538 | — | $2 / $10 (기념가) | 사람 선호도 1위, 최상위 중 최저가 | Ultra·유료 API부터 제공, 인상 예정 | 어려운 다단계 작업 |
 | **Gemini 4 Neon** | Google | 중간 | 3위 약 61 (보도) | 집계 전 | — | $3 / $15 (보도) | 높은 점수 대비 빠른 속도 | 출시 직후, 검증 자료 적음 | 일상 업무 전반 |
 | **Claude Opus 5.5** | Anthropic | 상위 범용 | 5위 약 59 | 3위 1514 | 100만 | $4 / $20 | 두 순위 모두 상위권, 글쓰기·코딩 균형 | Fable보다 깊은 추론은 약함 | 중요한 보고서, 일반 코딩 |
 | **Gemini 4 Argon** | Google | 일상 | — | 2위 1529 | — | $2 / $10 (기념가) | 사람 선호도 높음, 가성비 | 최상위 작업엔 Carbon 필요 | Workspace 업무, 대량 작업 |
-| **GPT-6.2 Sol** | OpenAI | 일상 | 6위 약 57 (보도) | 집계 전 | 약 105만 (보도) | $2 / $10 | 일상 업무용 효율 | 깊은 추론은 Astra 필요 | ChatGPT 일상 업무 |
+| **GPT-6.2 Sol** | OpenAI | 일상 | 6위 약 57 (보도) | 집계 전 | 약 105만 (보도) | $2 / $10 | 일상 업무용 효율 | 깊은 추론은 Astra 필요 | **ChatGPT** 일상 업무 |
 | **Claude Sonnet 5.5** | Anthropic | 일상 | 8위 약 56 (보도) | — | 100만 | $2 / $10 | 속도·성능 균형, 코딩 | 최상위 대비 낮은 점수 | 일상 코딩·문서 |
 | **Muse Wonder** | Meta | 상위 | 7위 약 56 (Full) | 6위 1503 | 약 100만 | $4 / $20 (보도) | 음성·영상 입력, 장기 기억 | Full은 구독 전용, 가중치 비공개 | 회의 영상·음성 처리 |
 | **Claude Haiku 5.5** | Anthropic | 경량 | — | — | 100만 | $0.10 / $0.50 | 매우 저렴하고 빠름 | 어려운 작업엔 부족 | 대량 분류·요약 |
@@ -186,7 +186,7 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 | 계열 | 회사 | 자주 언급되는 점 |
 |---|---|---|
 | **Kimi K3.1** | Moonshot AI | 11월 여러 집계에서 오픈 모델 1위권 |
-| **DeepSeek V4 계열** | DeepSeek | MIT 라이선스, 긴 문서·범용 |
+| **DeepSeek V4 계열** | **DeepSeek** | MIT 라이선스, 긴 문서·범용 |
 | **GLM-5.3** | Z.ai | 오픈 모델 상위권 |
 | **Qwen3.8** | Alibaba | 크기별로 다양한 모델, 작은 모델은 PC에서도 실행 |
 | **EXAONE · HyperCLOVA X** | LG AI연구원 · 네이버클라우드 | 국산 모델, 한국어·국내 업무 맥락 강점 |
@@ -207,14 +207,14 @@ Arena가 11월 11일 공개한 텍스트 리더보드(모델 421개, 누적 투�
 
 | 하고 싶은 일 | 먼저 써 볼 모델 | 이유 |
 |---|---|---|
-| 매일 쓰는 글·메일·요약 | 각 사의 일상용 모델 (Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Argon) | 품질이 충분하고 빠르며 저렴 |
-| 어려운 분석·전략 문서 | 최상위 모델 (Fable 5.2, GPT-6.2 Astra, Gemini 4 Carbon) | 여러 조건을 따지는 깊은 추론 |
-| 코딩·여러 파일 수정 | Claude 계열 + Claude Code, GPT-6.2 + Codex | 코딩 도구와 함께 쓸 때 효과가 큼 (05-4) |
-| 수백 쪽 문서 분석 | 100만 토큰급 컨텍스트 모델 (Claude 계열, GPT-6.2, Muse Wonder) | 자료를 잘라 넣지 않아도 됨 (03-3) |
-| 사진·화면·영상 이해 | Gemini 4, Muse Wonder | 멀티모달 입력 강점 |
-| 대량 분류·태깅 | Claude Haiku 5.5 등 경량 모델 | 단가가 낮고 빠름 |
+| 매일 쓰는 글·메일·요약 | 각 사의 일상용 모델 (Sonnet 5.5, GPT-6.2 Sol, **Gemini** 4 Argon) | 품질이 충분하고 빠르며 저렴 |
+| 어려운 분석·전략 문서 | 최상위 모델 (Fable 5.2, GPT-6.2 Astra, **Gemini** 4 Carbon) | 여러 조건을 따지는 깊은 추론 |
+| 코딩·여러 파일 수정 | **Claude** 계열 + **Claude Code**, GPT-6.2 + **Codex** | 코딩 도구와 함께 쓸 때 효과가 큼 (05-4) |
+| 수백 쪽 문서 분석 | 100만 토큰급 컨텍스트 모델 (**Claude** 계열, GPT-6.2, Muse Wonder) | 자료를 잘라 넣지 않아도 됨 (03-3) |
+| 사진·화면·영상 이해 | **Gemini** 4, Muse Wonder | 멀티모달 입력 강점 |
+| 대량 분류·태깅 | **Claude** Haiku 5.5 등 경량 모델 | 단가가 낮고 빠름 |
 | 기밀 데이터 처리 | 오픈 모델 직접 설치, 또는 기업용 요금제 | 데이터가 밖으로 나가지 않음 |
-| 소셜 반응 조사 | Grok 4.7 | X 실시간 정보 연동 |
+| 소셜 반응 조사 | **Grok** 4.7 | X 실시간 정보 연동 |
 
 ### 실전 예시: 같은 업무, 모델 나눠 쓰기
 
