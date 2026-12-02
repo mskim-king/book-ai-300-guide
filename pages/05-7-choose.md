@@ -20,15 +20,15 @@
 
 | 하고 싶은 일 | 추천 유형 | 대표 도구 | 참고 |
 |---|---|---|---|
-| 글 초안, 이메일, 보고서 | 대화형 AI | ChatGPT, Claude, Gemini | 05-1 |
-| 최신 정보·사실 확인 | 검색형 AI | Perplexity, 대화형 AI 웹 검색 | 05-2 |
+| 글 초안, 이메일, 보고서 | 대화형 AI | **ChatGPT**, **Claude**, **Gemini** | 05-1 |
+| 최신 정보·사실 확인 | 검색형 AI | **Perplexity**, 대화형 AI 웹 검색 | 05-2 |
 | 여러 자료로 조사 보고서 | 딥 리서치 | 각 대화형 AI의 딥 리서치·리서치 | 05-2 |
-| 두꺼운 문서 분석·공부 | 문서·노트 AI | NotebookLM, 대화형 AI 프로젝트 | 05-3 |
-| 엑셀 수식, 간단한 스크립트 | 대화형 AI | ChatGPT, Claude, Gemini | 05-4 |
-| 개발, 여러 파일 수정 | 코딩 에이전트 | Claude Code, Cursor, GitHub Copilot | 05-4 |
-| 발표 삽화, 홍보 이미지 | 이미지 AI | 대화형 AI 이미지 생성, Midjourney | 05-5 |
+| 두꺼운 문서 분석·공부 | 문서·노트 AI | **NotebookLM**, 대화형 AI 프로젝트 | 05-3 |
+| 엑셀 수식, 간단한 스크립트 | 대화형 AI | **ChatGPT**, **Claude**, **Gemini** | 05-4 |
+| 개발, 여러 파일 수정 | 코딩 에이전트 | **Claude Code**, **Cursor**, **GitHub Copilot** | 05-4 |
+| 발표 삽화, 홍보 이미지 | 이미지 AI | 대화형 AI 이미지 생성, **Midjourney** | 05-5 |
 | 회의 녹음 정리 | 음성 받아쓰기 + 대화형 AI | 받아쓰기 기능 + 요약 | 05-5 |
-| 매일 반복하는 일 | 업무 자동화 | Zapier, Make, n8n | 05-6 |
+| 매일 반복하는 일 | 업무 자동화 | **Zapier**, **Make**, **n8n** | 05-6 |
 
 ![업무와 AI 도구의 관계도](../assets/p05-7-tool-network.png)
 

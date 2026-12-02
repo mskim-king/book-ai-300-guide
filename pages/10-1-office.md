@@ -19,9 +19,9 @@
 
 | 도구 | 쓰는 곳 | 잘하는 일 (예) | 참고 |
 |---|---|---|---|
-| Microsoft 365 Copilot | Word, Excel, PowerPoint, Outlook, Teams | 문서 초안·수정, 엑셀 데이터 정리·분석, 회의 요약, 메일 정리 | 2026년에도 엑셀 데이터 정리 기능, 워드의 변경 내용 추적 편집 등 기능이 계속 추가됨 |
-| Gemini (Google Workspace) | Docs, Sheets, Slides, Gmail, Drive | 문서 작성 도움, 메일 요약·답장 초안, 드라이브 문서 기반 답변 | 일부 AI 기능은 유료 Workspace 요금제 필요 |
-| Notion AI | Notion 페이지·데이터베이스 | 회의 노트 요약, 문서 초안, 워크스페이스 내용 검색 | 팀 위키를 Notion으로 쓰는 경우 유리 |
+| **Microsoft 365 Copilot** | Word, Excel, PowerPoint, Outlook, Teams | 문서 초안·수정, 엑셀 데이터 정리·분석, 회의 요약, 메일 정리 | 2026년에도 엑셀 데이터 정리 기능, 워드의 변경 내용 추적 편집 등 기능이 계속 추가됨 |
+| **Gemini (Google Workspace)** | Docs, Sheets, Slides, Gmail, Drive | 문서 작성 도움, 메일 요약·답장 초안, 드라이브 문서 기반 답변 | 일부 AI 기능은 유료 Workspace 요금제 필요 |
+| **Notion AI** | Notion 페이지·데이터베이스 | 회의 노트 요약, 문서 초안, 워크스페이스 내용 검색 | 팀 위키를 Notion으로 쓰는 경우 유리 |
 
 > 기능과 요금제 조건은 자주 바뀝니다. 공식 릴리스 노트와 요금 안내를 확인하세요.
 
