@@ -2536,3 +2536,329 @@ diagrams:
         text: 서비스 약관의 상업적 이용 조건도 한 번 봐 두고!
       caption: 표기와 약관 확인까지
     note: 특정 작가·작품·캐릭터 이름을 넣는 대신 원하는 특징을 묘사하세요
+
+  # ---------- 05장 AI 도구 지도 (atlas) + 분류별 도구 소개 만화 ----------
+  - file: p05-tool-atlas.png
+    kicker: CHAPTER 05 · AI 도구 지도
+    layout: atlas
+    title: 하고 싶은 일로 찾는 *AI 도구 지도*
+    subtitle: 가운데에서 출발해 내 일에 맞는 지역으로 가세요 — 지역 이름이 곧 다음 페이지입니다
+    center: { title: "출발!", desc: "지금 하고 싶은 일은\n무엇인가요?" }
+    regions:
+      - { icon: "💬", title: 대화형 AI, page: "05-1", color: blue, when: "글쓰기·요약·기획·분석, 무엇이든 먼저 여기서",
+          tools: [ { name: ChatGPT, desc: "프로젝트·메모리·GPT" }, { name: Claude, desc: "긴 문서·아티팩트" }, { name: Gemini, desc: "Google 서비스 연동" } ] }
+      - { icon: "🔎", title: 검색·리서치 AI, page: "05-2", color: purple, when: "최신 정보를 출처와 함께, 길게 조사하면 딥 리서치",
+          tools: [ { name: Perplexity, desc: "출처 목록·스페이스" }, { name: 딥 리서치, desc: "ChatGPT·Claude·Gemini" } ] }
+      - { icon: "📒", title: 문서·노트 AI, page: "05-3", color: teal, when: "내가 올린 자료 안에서만 답하게",
+          tools: [ { name: NotebookLM, desc: "인용·오디오 개요" }, { name: 프로젝트, desc: "ChatGPT·Claude에 파일" } ] }
+      - { icon: "💻", title: 코딩 AI, page: "05-4", color: slate, when: "엑셀 수식부터 업무 스크립트, 개발까지",
+          tools: [ { name: Claude Code, desc: "터미널·IDE 에이전트" }, { name: Cursor, desc: "AI 코드 편집기" }, { name: GitHub Copilot, desc: "이슈·PR과 함께" }, { name: Codex, desc: "OpenAI 코딩 에이전트" } ] }
+      - { icon: "🎨", title: 이미지·영상·음성, page: "05-5", color: orange, when: "삽화·포스터·영상·받아쓰기",
+          tools: [ { name: 대화형 AI 이미지, desc: "대화로 고치기" }, { name: Midjourney, desc: "일러스트·분위기" }, { name: Ideogram, desc: "글자 든 포스터" }, { name: Adobe Firefly, desc: "상업 이용 염두" } ] }
+      - { icon: "⚙️", title: 업무 자동화, page: "05-6", color: green, when: "반복 작업을 서비스끼리 이어 자동으로",
+          tools: [ { name: Zapier, desc: "연결 서비스 최다" }, { name: Make, desc: "흐름을 그림으로" }, { name: n8n, desc: "직접 설치 가능" } ] }
+    sides:
+      - { icon: "🔗", title: 이어 쓰기, desc: "찾기 → 분석 → 작성\n→ 시각화 (06장)", color: amber }
+      - { icon: "🎯", title: 목적별 고르기, desc: "업무별 추천 조합\n(05-7)", color: amber }
+    note: 도구 이름보다 유형을 기억하세요 — 새 도구가 나와도 어느 지역인지 알면 바로 쓸 수 있습니다
+
+  - file: p05-1-comic-tools.png
+    kicker: 05-1 · 대화형 AI 도구 소개
+    layout: comic
+    columns: 2
+    title: '만능 비서 *삼총사*를 소개합니다'
+    subtitle: 대화형 AI, 무엇이 다를까? (가상의 이야기 · 기능 이름은 2026년 11월 기준)
+    panels:
+    - color: blue
+      scene: 🐣 💬 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: ChatGPT, Claude, Gemini… 다 비슷해 보이는데 뭘 써야 해요?
+      - who: 🦊
+        side: right
+        text: 셋 다 만능 비서야. 대신 잘 쓰는 기능이 조금씩 달라.
+      caption: 대화형 AI = 무엇이든 묻고 시키는 비서
+    - color: indigo
+      scene: 🗂️ 🧠 🛠️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: ChatGPT는 프로젝트에 자료를 모아 두고, 메모리로 내 말투를 기억하고, GPT 만들기로 나만의 도우미를!
+      - who: 🐣
+        side: right
+        text: 반복 업무용 도우미를 만들 수 있군요!
+      caption: ChatGPT · 프로젝트 · 메모리 · GPT 만들기
+    - color: amber
+      scene: 📚 📄 🖼️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: Claude는 긴 문서·여러 파일 정리에 자주 쓰여. 아티팩트로 옆 화면에 글·코드·간단한 도구도 만들어.
+      - who: 🐣
+        side: right
+        text: 프로젝트 지침에 "합니다체로" 적어 두면 매번 말 안 해도 되고요!
+      caption: Claude · 긴 문서 · 아티팩트 · 프로젝트 지침
+    - color: emerald
+      sfx: 연동!
+      scene: 📧 📁 💎
+      bubbles:
+      - who: 🦊
+        side: left
+        text: Gemini는 Gmail·Google 문서·드라이브랑 함께 쓰기 편해. Gem으로 맞춤 도우미도!
+      - who: 🐣
+        side: right
+        text: 중요한 글은 두 개에 같이 물어보고 비교해 볼게요!
+      caption: Gemini · Google 서비스 · Gem
+    note: 기능 이름과 요금제는 자주 바뀝니다 — 공식 안내에서 최신 내용을 확인하세요
+
+  - file: p05-2-comic-tools.png
+    kicker: 05-2 · 검색·리서치 AI 도구 소개
+    layout: comic
+    columns: 2
+    title: '빠른 탐정 vs *끈기 있는 조사관*'
+    subtitle: 검색형과 딥 리서치형, 언제 누구를 부를까? (가상의 이야기)
+    panels:
+    - color: purple
+      scene: 🐣 📰 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 올해 바뀐 제도가 뭔지 빨리 알아야 해요. 출처도 필요하고요!
+      - who: 🦊
+        side: right
+        text: 그럼 빠른 탐정, 검색형 AI를 불러.
+      caption: 최신 정보 + 출처가 필요할 때
+    - color: indigo
+      sfx: 수 초!
+      scene: 🔎 🔗 📋
+      bubbles:
+      - who: 🦊
+        side: left
+        text: Perplexity는 답 옆에 출처 목록이 붙어. 스페이스에 주제별로 모아 두면 이어서 조사할 수 있고.
+      - who: 🐣
+        side: right
+        text: 출처 탭부터 훑어볼게요!
+      caption: 빠른 검색형 · Perplexity · 대화형 AI의 웹 검색
+    - color: amber
+      sfx: 수 분…
+      scene: 🕵️ 📚 📑
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 경쟁사 시장 조사 보고서는요? 자료가 엄청 많은데.
+      - who: 🦊
+        side: right
+        text: 끈기 있는 조사관, 딥 리서치! 여러 자료를 모아 긴 보고서로 정리해 줘.
+      caption: 딥 리서치형 · ChatGPT · Claude · Gemini
+    - color: emerald
+      scene: ⚖️ 📑 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 중요한 조사는 두 도구의 보고서를 비교해. 찾는 자료가 서로 달라.
+      - who: 🐣
+        side: right
+        text: 출처 링크는 직접 열어서 확인할게요!
+      caption: 비교하고, 출처는 직접 열어 보기
+    note: 빠른 검색은 짧은 답과 링크, 딥 리서치는 긴 보고서 — 요금제에 따라 횟수 제한이 있을 수 있습니다
+
+  - file: p05-3-comic-tools.png
+    kicker: 05-3 · 문서·노트 AI 도구 소개
+    layout: comic
+    columns: 2
+    title: '내 책장만 읽는 *사서*를 소개합니다'
+    subtitle: 문서·노트 AI는 내가 준 자료 안에서만 답합니다 (가상의 이야기)
+    panels:
+    - color: teal
+      scene: 🐣 📚 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 보고서 PDF가 5개예요. 웹 검색 섞이지 말고 이 자료로만 답해 줬으면…
+      - who: 🦊
+        side: right
+        text: 그럴 땐 내 책장만 읽는 사서, 문서·노트 AI!
+      caption: 답의 근거 = 내가 올린 자료
+    - color: indigo
+      scene: 📒 🔖 🎧
+      bubbles:
+      - who: 🦊
+        side: left
+        text: NotebookLM은 답의 인용 표시를 누르면 원래 문서 그 부분으로 가. 오디오 개요로 대화처럼 들을 수도 있어.
+      - who: 🐣
+        side: right
+        text: 출퇴근길에 들으면 되겠네요!
+      caption: NotebookLM · 인용 · 오디오 개요
+    - color: amber
+      scene: 🗂️ 💬 📝
+      bubbles:
+      - who: 🦊
+        side: left
+        text: ChatGPT·Claude의 프로젝트에 파일을 넣어도 비슷하게 쓸 수 있어.
+      - who: 🐣
+        side: right
+        text: '"올린 자료에 있는 내용만으로 답해 줘"라고 꼭 적을게요!'
+      caption: 대화형 AI의 프로젝트
+    - color: emerald
+      sfx: 콤보!
+      scene: 🔎 ➡️ 📒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 검색형으로 공식 보고서를 찾고, 그 원문을 문서 AI에 넣으면?
+      - who: 🦊
+        side: right
+        text: 넓게 찾기와 깊게 읽기를 둘 다 하는 거지!
+      caption: 검색형 + 문서형 조합
+    note: 한 노트북에는 주제가 같은 자료끼리 — 주제가 섞이면 답도 섞입니다
+
+  - file: p05-4-comic-tools.png
+    kicker: 05-4 · 코딩 AI 도구 소개
+    layout: comic
+    columns: 2
+    title: '코드 몰라도 OK, *코딩 도우미* 4인방'
+    subtitle: 비개발자부터 개발자까지, 누가 무엇에 쓰나 (가상의 이야기)
+    panels:
+    - color: slate
+      scene: 🐣 📊 💬
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 엑셀 수식이 막혔어요. 코딩 AI는 개발자만 쓰는 거죠?
+      - who: 🦊
+        side: right
+        text: 아니, 대화형 AI에 오류 메시지를 통째로 붙여 넣는 것부터 시작하면 돼.
+      caption: 비개발자 시작은 대화형 AI
+    - color: indigo
+      scene: 🖥️ 📁 🤖
+      bubbles:
+      - who: 🦊
+        side: left
+        text: Claude Code는 프로젝트 전체를 읽고 여러 파일을 고치는 에이전트야. CLAUDE.md에 규칙을 적어 둬.
+      - who: 🐣
+        side: right
+        text: 큰 작업은 작게 나눠서 맡기고요!
+      caption: Claude Code · 터미널 · IDE · 웹
+    - color: amber
+      scene: ✏️ 🧑‍💻 🔀
+      bubbles:
+      - who: 🦊
+        side: left
+        text: Cursor는 AI가 들어간 코드 편집기, GitHub Copilot은 이슈·PR 흐름이랑 쓰기 편해.
+      - who: 🐣
+        side: right
+        text: Codex는 OpenAI의 코딩 에이전트고요!
+      caption: Cursor · GitHub Copilot · Codex
+    - color: emerald
+      sfx: 자동화!
+      scene: 🐣 ⚡ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 매주 하던 파일 정리, 스크립트 하나로 끝났어요!
+      - who: 🦊
+        side: right
+        text: 실행 전에 꼭 복사본으로 시험하는 것도 잊지 말고.
+      caption: 작게 시작해서 반복 업무부터
+    note: 코드를 실행하기 전에는 복사본으로 시험하고, 회사 코드는 규정을 먼저 확인하세요
+
+  - file: p05-5-comic-tools.png
+    kicker: 05-5 · 이미지·영상·음성 AI 도구 소개
+    layout: comic
+    columns: 2
+    title: '그림 작가 *사총사*, 누구에게 맡길까?'
+    subtitle: 이미지 도구는 잘하는 일이 다릅니다 (가상의 이야기)
+    panels:
+    - color: orange
+      scene: 🐣 🖼️ ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 발표 표지 삽화가 필요해요. 이미지 AI가 너무 많아서 고르기 어려워요.
+      - who: 🦊
+        side: right
+        text: 빠른 시안은 대화형 AI 이미지 생성! "구도는 그대로, 색만 바꿔 줘"처럼 대화로 다듬어.
+      caption: 대화형 AI 이미지 · 빠른 시안
+    - color: purple
+      scene: 🎨 🌌 ✨
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 분위기 있는 일러스트나 콘셉트 아트는 Midjourney. 수채화, 시네마틱처럼 스타일 단어를 구체적으로!
+      - who: 🐣
+        side: right
+        text: 행사 포스터 분위기 잡을 때 좋겠어요!
+      caption: Midjourney · 예술적 일러스트
+    - color: amber
+      scene: 🔤 🪧 📣
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 포스터에 "창립 10주년" 글자가 들어가야 하는데요?
+      - who: 🦊
+        side: right
+        text: 그럼 Ideogram. 넣을 문구를 따옴표로 정확히 적어.
+      caption: Ideogram · 글자 든 포스터·배너
+    - color: emerald
+      sfx: 체크!
+      scene: 🏢 📜 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 회사 홍보물이면 상업적 사용을 염두에 둔 Adobe Firefly도 있어. 그래도 이용 조건은 꼭 확인!
+      - who: 🐣
+        side: right
+        text: 녹음 받아쓰기는 대화형 AI의 음성 기능으로 할게요!
+      caption: Adobe Firefly · 이용 조건 확인
+    note: 실존 인물·유명 캐릭터·로고는 넣지 말고, 이용 조건을 확인한 뒤 쓰세요 (08-2)
+
+  - file: p05-6-comic-tools.png
+    kicker: 05-6 · 업무 자동화 도구 소개
+    layout: comic
+    columns: 2
+    title: '반복 업무를 맡길 *자동화 삼형제*'
+    subtitle: 서비스끼리 이어 주는 도구, 어떻게 고를까? (가상의 이야기)
+    panels:
+    - color: green
+      scene: 🐣 📧 😩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 매일 문의 메일을 읽고 분류해서 시트에 적고 팀에 알려요. 하루 1시간이에요…
+      - who: 🦊
+        side: right
+        text: 트리거 → AI 분류 → 기록 → 알림, 자동화 도구에 맡겨 보자.
+      caption: 반복 작업은 자동화로
+    - color: indigo
+      scene: 🔌 🧩 🚀
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 처음이라면 Zapier. 연결할 수 있는 서비스가 가장 많고, 미리 만든 템플릿도 많아.
+      - who: 🐣
+        side: right
+        text: 템플릿부터 검색해 볼게요!
+      caption: Zapier · 처음 자동화하는 분
+    - color: amber
+      scene: 🗺️ 🔀 📋
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 조건이 많으면 Make. 흐름이 그림으로 보이고, 실행 기록으로 단계마다 확인하며 고치기 좋아.
+      - who: 🐣
+        side: right
+        text: 분기가 많은 흐름엔 딱이네요!
+      caption: Make · 복잡한 분기
+    - color: emerald
+      sfx: 내 서버!
+      scene: 🖥️ 🔒 🤖
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 데이터를 회사 안에 두고 싶으면 n8n. 직접 설치해 쓸 수 있어. 대신 서버 관리가 필요해.
+      - who: 🐣
+        side: right
+        text: 처음엔 사람이 확인하는 단계를 꼭 넣을게요!
+      caption: n8n · 직접 설치 · AI 기능 블록
+    note: 메일 보내기·삭제·결제 같은 실행 전에는 사람이 확인하는 단계를 넣으세요

@@ -16,6 +16,7 @@ layout 종류
     공통 선택 항목: 카드·단계·칸·층에 ex: "예시 문장" 을 넣으면 아래에 예시 상자가 붙습니다.
                     mark: 오른쪽 위 큰 배경 번호 (없으면 파일 이름에서 장 번호를 씁니다)
     compare  tone: neutral 이면 두 표현을 VS 로 비교
+    atlas    AI 도구 지도: center + regions(icon,title,page,when,color,tools[name,desc]) + sides (재미 스타일)
     chart    데이터 그래프 kind: bar|hbar|line|radar|scatter (categories, series, indicators, points, quadrants)
     network  관계도 (nodes: [{name, group, x, y, size, shape}], groups, links: [[a, b, 라벨]], arrows)
     sankey   흐름도 (nodes: [{name, color}], links: [[a, b, 값]])
@@ -618,10 +619,61 @@ def chat(d, th):
     return f'<div class="chat">{ttl}{msgs}</div>'
 
 
+def atlas(d, th):
+    """AI 도구 지도: 가운데 출발점 + 둘레 지역(분류) 카드 + 도구 스티커. 재미 스타일 전용."""
+    pos = [(1, 1), (1, 2), (1, 3), (3, 1), (3, 2), (3, 3)]
+    side = [(2, 1), (2, 3)]
+    cells = []
+    for (r, c), g in zip(pos, d["regions"]):
+        chips = "".join(f'<div class="chip"><b>{esc(t["name"])}</b><span>{esc(t.get("desc", ""))}</span></div>' for t in g["tools"])
+        tag = f'<span class="pg">{esc(g["page"])}</span>' if g.get("page") else ""
+        cells.append(f'<div class="rg" style="grid-row:{r};grid-column:{c};{vars_(g.get("color"))}">'
+                     f'<div class="rh"><span class="ri">{esc(g["icon"])}</span><span class="rt">{esc(g["title"])}</span>{tag}</div>'
+                     f'<div class="rw">{esc(g.get("when", ""))}</div><div class="chips">{chips}</div></div>')
+    for (r, c), s_ in zip(side, d.get("sides", [])):
+        cells.append(f'<div class="sd" style="grid-row:{r};grid-column:{c};{vars_(s_.get("color"), "amber")}">'
+                     f'<div class="si">{esc(s_["icon"])}</div><div class="st">{esc(s_["title"])}</div><div class="sx">{esc(s_.get("desc", ""))}</div></div>')
+    ce = d.get("center", {})
+    cells.append(f'<div class="ctr" style="grid-row:2;grid-column:2"><div class="cmp">🧭</div><div class="ct">{esc(ce.get("title", "출발"))}</div>'
+                 f'<div class="cx">{esc(ce.get("desc", ""))}</div></div>')
+    lines = "".join(f'<line x1="150" y1="150" x2="{x}" y2="{y}"/>' for x, y in
+                    [(50, 40), (150, 40), (250, 40), (50, 260), (150, 260), (250, 260), (40, 150), (260, 150)])
+    css_ = f"""<style>
+.atlas {{ position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 24px; padding: 6px 2px; }}
+.atlas svg.road {{ position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }}
+.atlas svg.road line {{ stroke: {INK}; stroke-width: 1.4; stroke-dasharray: 5 6; stroke-linecap: round; opacity: .55; vector-effect: non-scaling-stroke; }}
+.atlas svg.road line {{ stroke-width: 3.5; }}
+.rg {{ position: relative; z-index: 1; background: var(--l); border: 3px solid {INK}; border-radius: 26px; box-shadow: 6px 6px 0 {INK}; padding: 14px 14px 16px; }}
+.atlas .rg:nth-child(odd) {{ transform: rotate(-.8deg); }} .atlas .rg:nth-child(even) {{ transform: rotate(.8deg); }}
+.rh {{ display: flex; align-items: center; gap: 8px; }}
+.ri {{ width: 50px; height: 50px; flex: none; border-radius: 50%; background: #fff; border: 3px solid {INK}; display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Color Emoji'; font-size: 28px; }}
+.rt {{ font-family: 'JuaL','Jua'; font-size: 26px; color: var(--d); line-height: 1.1; flex: 1; }}
+.pg {{ font-family: 'JuaL','Jua'; font-size: 15px; color: #fff; background: var(--m); border: 2px solid {INK}; border-radius: 999px; padding: 1px 9px; transform: rotate(4deg); }}
+.rw {{ margin: 8px 2px 10px; font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.08em; font-size: 21px; color: #1E293B; line-height: 1.25; }}
+.chips {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+.chip {{ background: #fff; border: 2.5px solid {INK}; border-radius: 14px; padding: 4px 10px 5px; box-shadow: 3px 3px 0 {INK}; line-height: 1.15; }}
+.chip:nth-child(3n+1) {{ transform: rotate(-1.5deg); }} .chip:nth-child(3n+2) {{ transform: rotate(1.2deg); }}
+.chip b {{ display: block; font-family: 'JuaL','Jua'; font-weight: 400; font-size: 19px; color: {INK}; }}
+.chip span {{ display: block; font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.08em; font-size: 16.5px; color: #475569; }}
+.ctr {{ position: relative; z-index: 1; align-self: center; justify-self: center; width: 92%; text-align: center; background: #FDE047; border: 4px solid {INK};
+  border-radius: 50%; aspect-ratio: 1 / 1; box-shadow: 7px 7px 0 {INK}; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; }}
+.cmp {{ font-family: 'Noto Color Emoji'; font-size: 58px; line-height: 1; }}
+.ct {{ font-family: 'JuaL','Jua'; font-size: 30px; color: {INK}; margin-top: 6px; }}
+.cx {{ font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.08em; font-size: 20px; color: #334155; line-height: 1.25; margin-top: 4px; }}
+.sd {{ position: relative; z-index: 1; align-self: center; background: #fff; border: 3px dashed {INK}; border-radius: 22px; padding: 14px; text-align: center; }}
+.si {{ font-family: 'Noto Color Emoji'; font-size: 40px; }}
+.st {{ font-family: 'JuaL','Jua'; font-size: 23px; color: var(--d); }}
+.sx {{ font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.08em; font-size: 19px; color: #334155; line-height: 1.25; margin-top: 4px; white-space: pre-line; }}
+</style>"""
+    return (f'{css_}<div class="atlas"><svg class="road" viewBox="0 0 300 300" preserveAspectRatio="none">{lines}</svg>'
+            + "".join(cells) + '</div>')
+
+
 LAYOUTS = {"flow": flow, "cards": cards, "compare": compare, "matrix": matrix,
            "spectrum": spectrum, "triple": triple, "stack": stack, "bars": bars,
            "chart": chart, "network": network, "sankey": sankey, "timeline": timeline,
-           "comic": comic, "quest": quest, "chat": chat}
+           "comic": comic, "quest": quest, "chat": chat, "atlas": atlas}
 
 
 def title_html(t: str) -> str:
@@ -642,7 +694,7 @@ def page(d: dict, th: dict) -> str:
     lib = f'<script src="{ECHARTS.as_uri()}"></script>' if d["layout"] in VIZ else ""
     if lib and (d.get("style") or th.get("style")) == "fun":
         lib = "<script>window.FUN=true</script>" + lib
-    fun = (d.get("style") or th.get("style")) == "fun" or d["layout"] in ("comic", "quest", "chat")
+    fun = (d.get("style") or th.get("style")) == "fun" or d["layout"] in ("comic", "quest", "chat", "atlas")
     style = css(th) + (fun_css(th) if fun else "")
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style>{lib}</head><body><div id="c">'
             f'<div class="topbar"></div><div class="mark">{esc(mark)}</div><div class="z">'
