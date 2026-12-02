@@ -2862,3 +2862,218 @@ diagrams:
         text: 처음엔 사람이 확인하는 단계를 꼭 넣을게요!
       caption: n8n · 직접 설치 · AI 기능 블록
     note: 메일 보내기·삭제·결제 같은 실행 전에는 사람이 확인하는 단계를 넣으세요
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p07-2-comic-plug.png
+    kicker: 07-2 · MCP
+    layout: comic
+    columns: 2
+    title: '충전기 서랍을 *정리*하던 날 — MCP 4컷'
+    subtitle: 도구마다 따로 연결하던 시절과 USB-C 같은 표준 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 🔌 😵
+      sfx: 엉킴!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'AI한테 일정도 보여 주고 싶고, 드라이브 파일도, 사내 위키도… 연결 방법이 다 달라요!'
+      - who: 🦊
+        side: right
+        text: '예전 충전기 서랍 같지? 기기마다 선이 다 다른.'
+      caption: 도구마다 따로 연결하면
+    - color: indigo
+      scene: 🔌 ➡️ 🧩
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 'MCP는 USB-C 같은 거야. 도구를 MCP 서버로 한 번 만들어 두면 지원하는 여러 앱에서 써.'
+      - who: 🐣
+        side: right
+        text: '앱을 바꿔도 다시 만들 필요가 없군요!'
+      caption: MCP = AI와 도구를 잇는 공통 플러그
+    - color: amber
+      scene: 🔑 📁 ✉️
+      sfx: 잠깐!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '대신 MCP 서버는 AI에게 진짜 권한을 줘. 파일 쓰기, 메일 보내기까지.'
+      - who: 🐣
+        side: right
+        text: '그럼 읽기 전용부터 연결하고, 출처가 확실한 서버만 쓸게요.'
+      caption: 권한은 작게, 읽기부터
+    - color: emerald
+      scene: 🐣 📅 ✅
+      sfx: 착착!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '"다음 주 일정 보고 회의 자료 폴더 정리해 줘" — 한 번에 되네요!'
+      - who: 🦊
+        side: right
+        text: '쓰기 기능은 실행 전에 사람이 확인하도록 해 두고.'
+      caption: 익숙해지면 승인 절차와 함께
+    note: MCP 서버는 신뢰할 수 있는 출처에서, 읽기 전용부터 시작하세요
+
+  - file: p01-2-chat-delegate.png
+    kicker: 01-2 · AI가 잘하는 일과 못하는 일
+    layout: chat
+    title: '이것도 AI한테 *맡겨도* 돼요?'
+    subtitle: 맡길 일 고르는 두 가지 질문 (가상의 대화)
+    chat_title: 💬 신입 교육방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '주간 보고 초안을 AI로 썼더니 10분 만에 끝났어요! 이번엔 거래처 계약서 해석도 맡겨 볼까요? 😎'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '두 가지만 물어봐. *틀리면 피해가 큰가?* 그리고 *내가 검토할 수 있나?*'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '주간 보고는… 틀려도 고치면 되고, 제가 다 아는 내용이에요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그건 적극 활용! 계약서 해석은 틀리면 피해가 크고, 법률 문장은 검토도 어렵지?'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '그럼 계약서는 AI로 쟁점만 정리하고 법무팀에 확인받을게요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '정답. *초안과 아이디어는 AI, 확인과 결정은 사람.*'
+      side: right
+    note: AI는 빠른 조수 — 시작과 중간을 맡기고 마지막 판단은 사람이 합니다
+
+  - file: p06-1-comic-relay.png
+    kicker: 06-1 · 리서치 → 정리 → 발행
+    layout: comic
+    columns: 2
+    title: 'AI 도구 *이어달리기* — 보고서 4컷'
+    subtitle: 한 도구가 다 하지 말고, 잘하는 구간을 나눠 뛰기 (가상의 이야기)
+    panels:
+    - color: purple
+      scene: 🐣 🔎 📄
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'AI 도입 현황 보고서를 써야 해요. 대화창에 바로 "보고서 써 줘" 하면 되죠?'
+      - who: 🦊
+        side: right
+        text: '먼저 검색형으로 공공기관 보고서부터 찾아. 원문 PDF를 받아 두고.'
+      caption: 1구간 · 찾기는 검색형 AI
+    - color: teal
+      scene: 📒 🔖 📊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'PDF 4개를 문서 AI에 올리고 "올린 자료로만" 수치를 표로 모았어요.'
+      - who: 🦊
+        side: right
+        text: '자료마다 숫자가 다른 곳도 표시해 달라고 했지?'
+      caption: 2구간 · 분석은 문서 AI
+    - color: blue
+      scene: 💬 📝 ✨
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그 근거 표만 써서 경영진 보고서 초안을 받았어요. 출처도 괄호로!'
+      - who: 🦊
+        side: right
+        text: '근거 표에 없는 내용은 쓰지 말라고 한 게 핵심이야.'
+      caption: 3구간 · 작성은 대화형 AI
+    - color: emerald
+      scene: 🙋 🔍 ✅
+      sfx: 골인!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '수치 3개를 원 보고서 쪽수까지 대조하고, 링크도 직접 열어 봐.'
+      - who: 🐣
+        side: right
+        text: '검토 시간은 줄이지 않을게요. 그게 마지막 주자니까요!'
+      caption: 마지막 구간 · 확인은 사람
+    note: 단계마다 결과를 파일로 저장해 다음 도구에 넘기면, 어디서 틀렸는지도 바로 찾을 수 있습니다
+
+  - file: p03-1-chat-steps.png
+    kicker: 03-1 · 단계별로 생각하게 하기
+    layout: chat
+    title: '바로 답 말고 *풀이부터* 보여 줘'
+    subtitle: 단계를 정해 주면 AI도, 나도 검토가 쉬워집니다 (가상의 대화)
+    chat_title: 💬 총무팀 단톡방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 'AI한테 "사무실 이전 A동이랑 B동 중 어디가 나아?" 물었더니 그냥 B동이래요. 이유는 짧고요 🤔'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그럼 판단 근거를 확인할 수가 없지. *순서를 정해서* 다시 물어봐.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '① 우리 조건 정리 ② 평가 기준 ③ 기준별 비교표 ④ 결론 ⑤ 결론이 바뀌는 조건… 이렇게요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '응. 특히 ⑤번이 중요해. *예산이 늘면? 직원이 10명 늘면?*'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '오, 비교표 보니까 B동 월세 계산이 틀렸네요! 풀이가 있으니 바로 보여요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그게 단계별 풀이의 진짜 장점이야. 계산은 엑셀로 한 번 더 확인하고!'
+      side: right
+    note: 풀이가 그럴듯해도 숫자와 조건은 직접 확인하세요 — 과정도 틀릴 수 있습니다
+
+  - file: p04-1-comic-email.png
+    kicker: 04-1 · 보고서·이메일 쓰기
+    layout: comic
+    columns: 2
+    title: '말하기 *까다로운* 메일, 4칸이면 끝 — 4컷'
+    subtitle: 거절·사과·일정 조율 메일 앞에서 멈칫할 때 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 ✉️ 😰
+      sfx: 막막…
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '협력사에 마감을 미뤄 달라고 해야 하는데… 첫 문장부터 못 쓰겠어요.'
+      - who: 🦊
+        side: right
+        text: '역할·맥락·과제·형식, 4칸만 채워서 AI한테 줘 봐.'
+      caption: 보내기 어려운 메일
+    - color: indigo
+      scene: 📝 🧩 💡
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '받는 사람은 2년 같이 일한 팀장님, 이유는 내부 승인 지연, 새 일정은 다음 주 수요일!'
+      - who: 🦊
+        side: right
+        text: '꼭 넣을 것과 피할 표현도 적어. "과도한 사과 반복은 빼 줘"처럼.'
+      caption: 4칸 채우기
+    - color: amber
+      scene: ✉️ ✉️ ⚖️
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '부드러운 버전과 간결한 버전 두 가지를 준비했습니다.'
+      - who: 🐣
+        side: right
+        text: '부드러운 쪽 첫 문장에 간결한 쪽 마무리를 합칠래요!'
+      caption: 버전 2개 받아서 고르기
+    - color: emerald
+      scene: 📨 🤝 😊
+      sfx: 전송!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '날짜랑 이름 확인하고 보냈더니, 팀장님이 바로 괜찮다고 답장 주셨어요.'
+      - who: 🦊
+        side: right
+        text: '관계를 알려 준 게 어조를 맞춘 비결이야.'
+      caption: 고친 뒤 보내기
+    note: 받는 사람과의 관계를 알려 주면 어조가 정확해지고, 두 버전을 섞으면 가장 빠릅니다
