@@ -104,6 +104,12 @@
 | 기능 비교 | [Perplexity vs NotebookLM (2026)](https://fabric.so/comparison/perplexity-vs-notebooklm) | 문서 기반 인용 |
 | 사용 안내 | [NotebookLM: The Complete Guide (2026)](https://myaiguide.co/blog/notebooklm-guide) | 자료 수 한도 |
 
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『LLM × 온톨로지 무엇을 해야할까?』 [06-1. RAG 한눈에 보기](https://wikidocs.net/496498) — 문서 AI 뒤에서 일어나는 일(검색 증강 생성)
+
+[[/TIP]]
+
 ## 실무 체크포인트
 
 - [ ] 주제가 같은 자료끼리 한 노트북에 모았는가
