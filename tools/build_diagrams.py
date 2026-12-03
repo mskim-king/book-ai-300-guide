@@ -568,7 +568,11 @@ h1 em {{ -webkit-background-clip: border-box; background: linear-gradient(transp
 .msg .tx {{ display: inline-block; background: #fff; border: 3px solid {INK}; border-radius: 20px; padding: 9px 16px; max-width: 760px;
   font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.09em; word-spacing: 0.08em; font-size: 23px; line-height: 1.35; color: {INK}; white-space: pre-line; }}
 .msg.r .tx {{ background: #FEF08A; }}
-.msg .tx em {{ font-style: normal; background: linear-gradient(transparent 55%, #A7F3D0 55%); }}
+/* 형광펜: 그림 속 *핵심 키워드* (표준안 4-3) */
+.bb em, .msg .tx em, .qs .d em, .chip span em, .cx em, .rw em {{ font-style: normal; font-weight: 700; color: {INK};
+  background: linear-gradient(100deg, transparent 2%, #FDE047 4%, #FDE047 96%, transparent 98%) 0 72% / 100% 58% no-repeat; padding: 0 3px; border-radius: 3px; }}
+.msg.r .tx em, .bb.r em {{ background: linear-gradient(100deg, transparent 2%, #FB923C 4%, #FB923C 96%, transparent 98%) 0 72% / 100% 58% no-repeat; }}
+.cap em {{ font-style: normal; background: linear-gradient(transparent 50%, #FFFFFF 50%, #FFFFFF 92%, transparent 92%); padding: 0 3px; }}
 .msg.r > div {{ text-align: right; }}
 .msg.r .tx {{ text-align: left; }}
 """
@@ -578,11 +582,11 @@ def comic(d, th):
     cols = d.get("columns", 2)
     out = []
     for i, pnl in enumerate(d["panels"], 1):
-        bbs = "".join(f'<div class="bb {"r" if b.get("side") == "right" else "l"}"><span class="av">{esc(b.get("who", "🙂"))}</span>{esc(b["text"])}</div>'
+        bbs = "".join(f'<div class="bb {"r" if b.get("side") == "right" else "l"}"><span class="av">{esc(b.get("who", "🙂"))}</span>{title_html(b["text"])}</div>'
                       for b in pnl.get("bubbles", []))
         scene = f'<div class="scene">{esc(pnl["scene"])}</div>' if pnl.get("scene") else ""
         sfx = f'<div class="sfx">{esc(pnl["sfx"])}</div>' if pnl.get("sfx") else ""
-        cap = f'<div class="cap">{esc(pnl["caption"])}</div>' if pnl.get("caption") else ""
+        cap = f'<div class="cap">{title_html(pnl["caption"])}</div>' if pnl.get("caption") else ""
         out.append(f'<div class="cp" style="{vars_(pnl.get("color"))}"><div class="pn">{i}</div>{sfx}{scene}'
                    f'<div class="bubbles">{bbs}</div>{cap}</div>')
     return f'<div class="comic" style="grid-template-columns:repeat({cols},1fr)">{"".join(out)}</div>'
@@ -597,7 +601,7 @@ def quest(d, th):
         lv = s_.get("level") or (d.get("start_label") if kind == "start" else d.get("goal_label") if kind == "goal" else f"LEVEL {i + (0 if d.get('start_label') else 1)}")
         xp = f'<div class="xp">{esc(s_["xp"])}</div>' if s_.get("xp") else ""
         tiles.append(f'<div class="qs {kind}" style="{vars_(s_.get("color"))}"><div class="lv">{esc(lv)}</div><div class="qi">{esc(s_.get("icon", "⭐"))}</div>'
-                     f'<div class="t">{esc(s_["title"])}</div><div class="d">{esc(s_.get("desc"))}</div>{ex(s_)}{xp}</div>')
+                     f'<div class="t">{esc(s_["title"])}</div><div class="d">{title_html(s_.get("desc") or "")}</div>{ex(s_)}{xp}</div>')
     rows = [tiles[i:i + cols] for i in range(0, len(tiles), cols)]
     html_rows = []
     for r_i, r in enumerate(rows):
