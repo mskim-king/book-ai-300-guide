@@ -3091,3 +3091,218 @@ diagrams:
       - { icon: "🕵️", title: 가명정보 A to Z, desc: "개인정보를 지키며\n데이터로 쓰는 법", color: teal, ex: "\"고객 데이터를 넣어도 될까?\"" }
       - { icon: "🐍", title: 실전 퀀트 투자, desc: "AI와 파이썬으로\n데이터 분석·전략 코드", color: blue, ex: "\"분석과 코딩까지 맡겨 볼까?\"" }
     note: 페이지마다 있는 '📚 시리즈 함께 보기' 상자에서 관련 페이지로 바로 이동할 수 있습니다
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p04-4-comic-data.png
+    kicker: 04-4 · 데이터 분석
+    layout: comic
+    columns: 2
+    title: '엑셀 파일 하나로 *회의 준비* 끝 — 분석 4컷'
+    subtitle: 바로 결론부터 달라고 하면 생기는 일 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 📊 🤖
+      sfx: 엥?
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '매출 엑셀 올리고 "어디에 예산 더 쓸지 결론만 줘" 했더니 잡화에 몰빵하래요!'
+      - who: 🦊
+        side: right
+        text: '3월 잡화 매출이 튀는 값이었지? 그걸 그대로 믿은 거야.'
+      caption: 결론부터 달라고 하면
+    - color: indigo
+      scene: 🔍 ❓ 📋
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '먼저 빈 값, 이상한 값을 알려 달라고 해. 분석 전에 확인받고.'
+      - who: 🐣
+        side: right
+        text: '3월 잡화는 행사 때문이었어요. 그걸 빼고 다시 볼게요!'
+      caption: 1단계 · 데이터 점검부터
+    - color: teal
+      scene: 🧮 📈 🗂️
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '반품률, 객단가, 월별 증가율 세 가지를 코드로 계산했습니다.'
+      - who: 🐣
+        side: right
+        text: '숫자가 계산식과 같이 나오니까 검산하기 쉬워요.'
+      caption: 2단계 · 분석은 코드로 계산
+    - color: emerald
+      scene: 📝 📊 ✅
+      sfx: 준비 끝!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '식품이 꾸준히 크고 반품률도 제일 낮아요. 이걸로 보고할게요!'
+      - who: 🦊
+        side: right
+        text: '추정은 "추정"이라고 표시된 거 확인하고.'
+      caption: 3단계 · 핵심 3줄 + 차트 1개
+    note: 분석 전에 데이터 점검, 계산은 코드나 수식으로 — 해석과 추정은 따로 표시하게 하세요
+
+  - file: p04-6-chat-script.png
+    kicker: 04-6 · 코딩·자동화 스크립트
+    layout: chat
+    title: '코딩 몰라도 *월요일 1시간* 돌려받기'
+    subtitle: 가장 쉬운 방법부터 물어보는 요령 (가상의 대화)
+    chat_title: 💬 영업지원팀
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '매주 월요일 지점 파일 5개 합치는 데 1시간씩 걸려요. 파이썬 배워야 할까요? 😩'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '먼저 AI한테 *가장 쉬운 방법부터* 알려 달라고 해 봐. 엑셀 기능 → 수식 → 스크립트 순서로.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '엑셀 "데이터 가져오기 → 폴더에서"로 된대요! 다음 주부터는 새로 고침만 누르면 끝!'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '봐, 코딩 없이도 되잖아. 스크립트가 필요하면 *원본은 덮어쓰지 말고 새 파일로* 저장하게 하고.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '실행하다 빨간 오류가 났어요…'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '오류 메시지를 *통째로 복사*해서 붙여 넣어. "안 돼요"보다 열 배 빨리 해결돼.'
+      side: right
+    note: 원본은 덮어쓰지 않고, 미리 보기 모드로 먼저 확인하고, 복사본으로 시험하세요
+
+  - file: p05-7-comic-shop.png
+    kicker: 05-7 · 목적별 도구 고르기
+    layout: comic
+    columns: 2
+    title: 'AI 도구 *쇼핑*하다 길을 잃었을 때 — 4컷'
+    subtitle: 도구 이름보다 하고 싶은 일에서 출발 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 🛒 😵
+      sfx: 혼돈!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'AI 도구를 10개나 가입했는데… 정작 매일 쓰는 건 하나도 없어요.'
+      - who: 🦊
+        side: right
+        text: '도구부터 모으면 그렇게 돼. 하고 싶은 일부터 적어 봐.'
+      caption: 도구가 너무 많다
+    - color: indigo
+      scene: 📝 🎯 💬
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '메일, 회의록, 보고서 초안… 대부분 대화형 AI 하나로 되네요.'
+      - who: 🦊
+        side: right
+        text: '프로젝트·메모리 기능까지 깊이 쓰면 효과가 훨씬 커.'
+      caption: 1단계 · 대화형 AI 하나를 매일
+    - color: teal
+      scene: 🔎 📒 ⚙️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '최신 정보가 필요하면 검색형, 자료가 많으면 문서형, 반복 일은 자동화!'
+      - who: 🦊
+        side: right
+        text: '그 순서대로 하나씩 더하면 돼.'
+      caption: 필요할 때 한 칸씩 넓히기
+    - color: emerald
+      scene: 🔒 ✅ 😊
+      sfx: 정리!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '새 도구 쓰기 전에 회사에서 허용한 건지, 입력이 학습에 쓰이는지 볼게요.'
+      - who: 🦊
+        side: right
+        text: '기능보다 보안 규정이 먼저야.'
+      caption: 고르기 전에 보안부터
+    note: 여러 도구를 조금씩보다 한 도구를 깊이 — 부족할 때 검색형·문서형·자동화 순서로 넓히세요
+
+  - file: p07-3-chat-auto.png
+    kicker: 07-3 · 반복 업무 자동화 설계
+    layout: chat
+    title: '자동화, *무엇부터* 할까요?'
+    subtitle: 자주·같은 방식·규칙 분명·피해 작음 (가상의 대화)
+    chat_title: 💬 운영팀
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '자동화 도구 배웠으니까 거래처 계약 협상도 자동으로 하면 어때요? 🤖'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그건 가끔 하고, 규칙도 불분명하고, 틀리면 피해가 커. *자동화 부적합*이야.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '그럼 매주 하는 지점 매출 파일 합치기는요? 60분 걸리고 규칙도 분명해요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그게 *1순위*. 트리거 → 처리 → 확인 → 결과 네 칸으로 그려 봐.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '처음부터 사람 확인 없이 돌리면 더 빠르지 않아요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '첫 2주는 사람이 *나란히* 하면서 비교해. 조용히 틀리는 자동화가 제일 무서워.'
+      side: right
+    note: 처음엔 사람 확인 단계를 넣고, 충분히 검증된 부분만 확인을 줄이세요
+
+  - file: p01-1-comic-autocomplete.png
+    kicker: 01-1 · LLM은 어떻게 답을 만드는가
+    layout: comic
+    columns: 2
+    title: '스마트폰 *자동완성*의 아주 큰 형 — LLM 4컷'
+    subtitle: 다음 말을 예측해 이어 붙이는 기계 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📱 💬
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '문자 쓸 때 "오늘 저녁" 치면 "뭐 먹어?"가 추천되잖아요.'
+      - who: 🦊
+        side: right
+        text: 'LLM도 비슷해. 엄청나게 많은 글로 배워서 다음 말을 예측하지.'
+      caption: 자동완성과 닮았다
+    - color: amber
+      scene: 📚 🧠 🔁
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '"대한민국의 수도는" 다음엔 "서울"이 확률이 제일 높네요. 그다음 "입니다"…'
+      - who: 🐣
+        side: right
+        text: '답을 찾아오는 게 아니라 만들어 내는 거군요!'
+      caption: 한 조각씩 이어 붙이기
+    - color: red
+      scene: 🤔 📄 ❌
+      sfx: 주의!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 모르는 것도 그럴듯하게 이어 붙일 수 있겠네요?'
+      - who: 🦊
+        side: right
+        text: '맞아, 그게 환각이야. 자신 있는 말투가 정확하다는 뜻은 아니야.'
+      caption: 그래서 그럴듯한 오답도
+    - color: emerald
+      scene: 📝 🎯 ✨
+      sfx: 핵심!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '그래서 프롬프트가 중요해. 상황·대상·형식을 주면 그 조건에 맞춰 이어 써.'
+      - who: 🐣
+        side: right
+        text: '정보를 많이 줄수록 내 상황에 맞는 답이 나오는 거네요!'
+      caption: 앞에 주는 글이 답을 정한다
+    note: AI는 정답을 찾아오는 것이 아니라 그럴듯한 답을 만들어 냅니다 — 그래서 프롬프트와 검증이 중요합니다
