@@ -24,9 +24,9 @@ diagrams:
     kicker: CHAPTER 01 · AI 이해하기
     layout: flow
     title: AI는 이렇게 *답을 만듭니다*
-    subtitle: 정답을 찾아오는 것이 아니라, 그럴듯한 다음 말을 이어 붙입니다
+    subtitle: 정답을 찾아오는 것이 아니라, *그럴듯한 다음 말*을 이어 붙입니다
     steps:
-      - { icon: "📥", title: 읽기, desc: "내 질문과\n이전 대화 전체", color: blue, ex: "\"보고서 요약해 줘\"" }
+      - { icon: "📥", title: 읽기, desc: "내 질문과\n*이전 대화 전체*", color: blue, ex: "\"보고서 요약해 줘\"" }
       - { icon: "🎲", title: 예측, desc: "다음에 올 말의\n확률 계산", color: purple, ex: "'이번' 다음엔\n'분기' 70%" }
       - { icon: "✍️", title: 고르기, desc: "가장 그럴듯한\n말 하나 선택", color: teal, ex: "'분기' 선택" }
       - { icon: "🔁", title: 반복, desc: "답이 끝날 때까지\n2~3단계 반복", color: orange, ex: "…매출은 12%…" }
@@ -38,9 +38,9 @@ diagrams:
     layout: cards
     columns: 5
     title: 좋은 프롬프트의 *5요소*
-    subtitle: 결과가 아쉬우면 빠진 요소를 하나씩 채워 보세요
+    subtitle: 결과가 아쉬우면 *빠진 요소*를 하나씩 채워 보세요
     cards:
-      - { icon: "🎭", title: 역할, desc: "누구의 관점으로?\n\n예) 10년 차\n인사 담당자", color: blue }
+      - { icon: "🎭", title: 역할, desc: "*누구의 관점으로?*\n\n예) 10년 차\n인사 담당자", color: blue }
       - { icon: "🧭", title: 맥락, desc: "어떤 상황인가?\n\n예) 신입 50명,\n첫날 20분 발표", color: purple }
       - { icon: "🎯", title: 과제, desc: "무엇을 할까?\n\n예) 회사 소개\n발표 개요 작성", color: red }
       - { icon: "📐", title: 형식, desc: "어떤 모양으로?\n\n예) 슬라이드 5장,\n장마다 3줄", color: teal }
@@ -52,9 +52,9 @@ diagrams:
     layout: cards
     columns: 3
     title: 프롬프트 *고급 기법* 6가지
-    subtitle: 복잡한 일일수록 한 번에 시키지 말고 나누고, 보여 주고, 점검하게 합니다
+    subtitle: 복잡한 일일수록 한 번에 시키지 말고 *나누고*, 보여 주고, 점검하게 합니다
     cards:
-      - { icon: "🪜", title: 단계별로 생각하기, desc: "답 전에 풀이 과정을\n먼저 쓰게 하기", color: blue, ex: "\"계산 과정을 먼저 보여 줘\"" }
+      - { icon: "🪜", title: 단계별로 생각하기, desc: "답 전에 *풀이 과정을*\n먼저 쓰게 하기", color: blue, ex: "\"계산 과정을 먼저 보여 줘\"" }
       - { icon: "🧩", title: 예시로 가르치기, desc: "원하는 결과의 견본을\n2~3개 보여 주기", color: purple, ex: "좋은 제목 예시 3개 제시" }
       - { icon: "📚", title: 긴 문서 다루기, desc: "자료는 위에, 질문은 아래\n필요한 부분 인용 먼저", color: teal, ex: "<문서1>…</문서1> 태그" }
       - { icon: "🔍", title: 스스로 검토하기, desc: "답을 다시 읽고\n틀린 곳 찾게 하기", color: orange, ex: "\"틀린 숫자 3곳 찾아 줘\"" }
@@ -65,9 +65,9 @@ diagrams:
     kicker: CHAPTER 04 · 업무별 프롬프트 레시피
     layout: flow
     title: 프롬프트 *레시피* 사용법
-    subtitle: 복사 → 내 상황으로 채우기 → 실행 → 다듬기 → 저장
+    subtitle: 복사 → *내 상황으로 채우기* → 실행 → 다듬기 → 저장
     steps:
-      - { icon: "📋", title: 복사, desc: "업무에 맞는\n레시피 고르기", color: blue, ex: "04-1 까다로운\n이메일" }
+      - { icon: "📋", title: 복사, desc: "업무에 맞는\n*레시피 고르기*", color: blue, ex: "04-1 까다로운\n이메일" }
       - { icon: "✏️", title: 채우기, desc: "빈칸(______)에\n내 상황 입력", color: purple, ex: "받는 사람:\n2년 거래 협력사" }
       - { icon: "▶️", title: 실행, desc: "AI에 붙여 넣고\n결과 받기", color: teal, ex: "초안 3문단" }
       - { icon: "🛠️", title: 다듬기, desc: "유지할 것·바꿀 것\n알려 주기", color: orange, ex: "\"둘째 문단만\n더 짧게\"" }
@@ -79,9 +79,9 @@ diagrams:
     layout: cards
     columns: 3
     title: AI 도구 지도 — *이름보다 유형*으로
-    subtitle: 하고 싶은 일에서 출발해 도구 유형을 고르세요
+    subtitle: '*하고 싶은 일에서 출발*해 도구 유형을 고르세요'
     cards:
-      - { icon: "💬", title: 대화형 AI, desc: "글쓰기·요약·분석\nChatGPT · Claude · Gemini", color: blue, ex: "메일 초안, 회의록 정리" }
+      - { icon: "💬", title: 대화형 AI, desc: "*글쓰기·요약·분석*\nChatGPT · Claude · Gemini", color: blue, ex: "메일 초안, 회의록 정리" }
       - { icon: "🔎", title: 검색·리서치 AI, desc: "최신 정보·사실 확인\nPerplexity · 딥 리서치", color: purple, ex: "\"최신 통계 출처 링크로\"" }
       - { icon: "📒", title: 문서·노트 AI, desc: "내 자료 안에서만 답함\nNotebookLM · 프로젝트", color: teal, ex: "보고서 PDF 5개 비교" }
       - { icon: "💻", title: 코딩 AI, desc: "스크립트·개발\nClaude Code · Cursor · Copilot", color: gray, ex: "엑셀 정리 파이썬" }
@@ -93,9 +93,9 @@ diagrams:
     kicker: CHAPTER 06 · 도구 조합 워크플로
     layout: flow
     title: 도구를 *이어 쓰는* 워크플로
-    subtitle: "예시: 시장 조사 보고서 만들기"
+    subtitle: "예시: *시장 조사 보고서* 만들기"
     steps:
-      - { icon: "🔎", title: 찾기, desc: "검색형 AI로\n믿을 만한 자료 찾기", color: purple, ex: "공식 통계\n링크 5개" }
+      - { icon: "🔎", title: 찾기, desc: "검색형 AI로\n*믿을 만한 자료 찾기*", color: purple, ex: "공식 통계\n링크 5개" }
       - { icon: "📒", title: 분석, desc: "문서 AI에 원문을 넣고\n핵심·근거 정리", color: teal, ex: "핵심 수치\n+ 인용" }
       - { icon: "💬", title: 작성, desc: "대화형 AI로\n보고서 초안 작성", color: blue, ex: "A4 2쪽 초안" }
       - { icon: "🎨", title: 시각화, desc: "이미지 AI로\n표지·도식 만들기", color: orange, ex: "표지 삽화" }
@@ -106,9 +106,9 @@ diagrams:
     kicker: CHAPTER 07 · AI 에이전트와 자동화
     layout: flow
     title: AI *에이전트*는 이렇게 일합니다
-    subtitle: 한 번 답하고 끝나는 것이 아니라, 목표를 이룰 때까지 스스로 단계를 밟습니다
+    subtitle: 한 번 답하고 끝나는 것이 아니라, *목표를 이룰 때까지* 스스로 단계를 밟습니다
     steps:
-      - { icon: "🎯", title: 목표 받기, desc: "사람이 할 일과\n완료 조건 제시", color: blue, ex: "\"경쟁사 3곳\n가격 비교표\"" }
+      - { icon: "🎯", title: 목표 받기, desc: "사람이 할 일과\n*완료 조건 제시*", color: blue, ex: "\"경쟁사 3곳\n가격 비교표\"" }
       - { icon: "🗺️", title: 계획, desc: "필요한 단계를\n스스로 나누기", color: purple, ex: "검색→정리\n→표 작성" }
       - { icon: "🧰", title: 도구 사용, desc: "검색·파일·앱 등\n도구 실행", color: teal, ex: "웹 검색\n파일 저장" }
       - { icon: "✅", title: 결과 확인, desc: "목표에 맞는지\n점검 후 다시 시도", color: orange, ex: "빠진 회사\n다시 검색" }
@@ -119,12 +119,12 @@ diagrams:
     kicker: CHAPTER 08 · 안전하게 쓰기
     layout: compare
     title: AI에 입력하기 *전에* 바꾸세요
-    subtitle: 개인정보·기밀은 지우거나 바꿔서 넣습니다
+    subtitle: 개인정보·기밀은 *지우거나 바꿔서* 넣습니다
     left:
       title: 그대로 넣으면 위험
       items:
         - "홍길동 고객(010-1234-5678) 불만 내용"
-        - "주민등록번호·계좌번호가 있는 서류"
+        - "*주민등록번호·계좌번호*가 있는 서류"
         - "발표 전 실적 수치, 계약 금액"
         - "고객사 이름이 들어간 내부 보고서"
     right:
@@ -140,9 +140,9 @@ diagrams:
     kicker: CHAPTER 09 · 최신 동향
     layout: flow
     title: 최신 동향을 따라가는 *월간 루틴*
-    subtitle: AI 도구는 매달 바뀝니다 — 한 달에 한 번, 1시간이면 충분합니다
+    subtitle: AI 도구는 매달 바뀝니다 — *한 달에 한 번*, 1시간이면 충분합니다
     steps:
-      - { icon: "📰", title: 모으기, desc: "새 모델·새 기능\n소식 메모", color: purple, ex: "릴리스 노트\n3곳 확인" }
+      - { icon: "📰", title: 모으기, desc: "새 모델·새 기능\n소식 메모", color: purple, ex: "*릴리스 노트*\n3곳 확인" }
       - { icon: "🧪", title: 시험하기, desc: "내 업무 프롬프트로\n직접 써 보기", color: teal, ex: "회의록 프롬프트\n새 모델로" }
       - { icon: "📝", title: 기록하기, desc: "좋아진 점·바뀐 점\n업데이트 노트", color: blue, ex: "\"표 형식이\n더 정확\"" }
       - { icon: "🔄", title: 바꾸기, desc: "더 나은 도구·방법으로\n내 레시피 갱신", color: green, ex: "04-2 레시피\n갱신" }
@@ -153,7 +153,7 @@ diagrams:
     layout: bars
     columns: 2
     title: 2026년 11월 *LLM 순위표*
-    subtitle: 시험 점수 순위와 사람 투표 순위는 1위가 다릅니다 — 둘 다 보세요
+    subtitle: 시험 점수 순위와 사람 투표 순위는 *1위가 다릅니다* — 둘 다 보세요
     groups:
       - title: "🧪 시험 점수 순위 TOP 8"
         subtitle: "Artificial Analysis Intelligence Index · 11월 중순 집계"
@@ -190,7 +190,7 @@ diagrams:
     layout: cards
     columns: 3
     title: 지금 *상위권* 모델 한눈에 보기
-    subtitle: 회사마다 '최상위 + 일상용' 두 단계로 모델을 나눠 내놓습니다
+    subtitle: 회사마다 *'최상위 + 일상용' 두 단계*로 모델을 나눠 내놓습니다
     cards:
       - { icon: "🟠", title: Anthropic Claude, desc: "Fable 5.2 · Opus 5.5\nSonnet 5.5 · Haiku 5.5\n코딩·에이전트·긴 문서", color: orange }
       - { icon: "🟢", title: OpenAI GPT, desc: "GPT-6.2 Astra · Sol\nChatGPT·Codex\n어려운 프로젝트·범용", color: green }
@@ -207,9 +207,9 @@ diagrams:
     x_axis: [간단·대량 작업, 어렵고 긴 작업]
     y_axis: [비용·속도 우선, 품질 우선]
     cells:
-      - { icon: "⚡", title: 가볍고 빠른 모델, desc: "Haiku 5.5 · 각 사 경량 모델\n분류 · 요약 · 대량 번역", color: green, ex: "리뷰 1,000건 분류" }
+      - { icon: "⚡", title: 가볍고 빠른 모델, desc: "Haiku 5.5 · 각 사 경량 모델\n*분류 · 요약 · 대량 번역*", color: green, ex: "리뷰 1,000건 분류" }
       - { icon: "⚖️", title: 일상용 상위 모델, desc: "Sonnet 5.5 · GPT-6.2 Sol\nGemini 4 Argon", color: blue, ex: "주간 보고서 초안" }
-      - { icon: "✍️", title: 범용 상위 모델, desc: "Opus 5.5 · Argon · Sol\n중요한 글 · 보고서", color: teal, ex: "임원 보고 문서" }
+      - { icon: "✍️", title: 범용 상위 모델, desc: "Opus 5.5 · Argon · Sol\n*중요한 글 · 보고서*", color: teal, ex: "임원 보고 문서" }
       - { icon: "🧠", title: 최상위 모델, desc: "Fable 5.2 · GPT-6.2 Astra\nGemini 4 Carbon", color: purple, ex: "신사업 전략 분석" }
 
   - file: ch90-appendix.png
@@ -217,9 +217,9 @@ diagrams:
     layout: cards
     columns: 3
     title: 부록 *활용법*
-    subtitle: 필요할 때 바로 찾아 쓰는 도구 상자
+    subtitle: 필요할 때 *바로 찾아 쓰는* 도구 상자
     cards:
-      - { icon: "🧾", title: 프롬프트 템플릿, desc: "빈칸만 채우면 되는\n업무별 기본 틀", color: blue, ex: "[대상]에게 [목적] 메일" }
+      - { icon: "🧾", title: 프롬프트 템플릿, desc: "*빈칸만 채우면 되는*\n업무별 기본 틀", color: blue, ex: "[대상]에게 [목적] 메일" }
       - { icon: "📊", title: 도구 비교표, desc: "유형·강점·주의점을\n한 장으로 비교", color: teal, ex: "회의 → 클로바노트" }
       - { icon: "📖", title: 용어집, desc: "LLM·토큰·환각 등\n자주 나오는 말 풀이", color: orange, ex: "환각 = 그럴듯한 오답" }
 
@@ -231,17 +231,17 @@ diagrams:
     x_axis: [틀려도 피해가 작음, 틀리면 피해가 큼]
     y_axis: [내가 검토할 수 있음, 내가 검토하기 어려움]
     cells:
-      - { icon: "✅", title: 적극 활용, desc: "아이디어 · 초안 · 요약", color: green, ex: "회의 아이디어 20개" }
+      - { icon: "✅", title: 적극 활용, desc: "*아이디어 · 초안 · 요약*", color: green, ex: "회의 아이디어 20개" }
       - { icon: "⚠️", title: 활용 + 꼼꼼히 확인, desc: "보고서 · 대외 문서", color: orange, ex: "고객 안내문" }
       - { icon: "⚠️", title: 참고용으로만, desc: "낯선 분야 공부", color: orange, ex: "처음 보는 세법 개념" }
-      - { icon: "❌", title: 전문가 확인 필수, desc: "법률 · 의료 · 투자 판단", color: red, ex: "계약서 조항 판단" }
+      - { icon: "❌", title: 전문가 확인 필수, desc: "*법률 · 의료 · 투자 판단*", color: red, ex: "계약서 조항 판단" }
 
   - file: p01-3-verify-steps.png
     kicker: 01-3 · 환각과 검증하는 습관
     layout: flow
     title: AI 답을 쓰기 전 *검증 3단계*
     steps:
-      - { icon: "🖍️", title: 1. 표시하기, desc: "사실·수치·이름·날짜·\n출처에 표시", color: orange, ex: "\"2025년 매출 1,200억\"에 표시" }
+      - { icon: "🖍️", title: 1. 표시하기, desc: "*사실·수치·이름·날짜·*\n출처에 표시", color: orange, ex: "\"2025년 매출 1,200억\"에 표시" }
       - { icon: "🔗", title: 2. 확인하기, desc: "공식 사이트·원문과\n하나씩 대조", color: blue, ex: "회사 IR 자료와 대조" }
       - { icon: "⚖️", title: 3. 판단하기, desc: "확인 못 한 내용은\n빼거나 '확인 필요'", color: green, ex: "다르면 고치고 출처 표기" }
     note: "자신 있는 말투는 정확하다는 뜻이 아닙니다"
@@ -253,7 +253,7 @@ diagrams:
     left:
       title: 막연한 피드백
       items:
-        - "별로야. 다시 써 줘."
+        - "*별로야. 다시 써 줘.*"
         - "좀 더 좋게 해 줘."
         - "이상해."
     right:
@@ -268,7 +268,7 @@ diagrams:
     kicker: 05-6 · 업무 자동화 도구
     layout: flow
     title: "자동화 예시: *고객 문의 자동 분류*"
-    subtitle: 트리거(언제) → 액션(무엇을), AI는 액션 중 하나로 들어갑니다
+    subtitle: '*트리거(언제)* → *액션(무엇을)*, AI는 액션 중 하나로 들어갑니다'
     steps:
       - { icon: "📩", title: 트리거, desc: "문의 폼에\n새 응답 도착", color: purple, ex: "\"배송이 안 와요\"" }
       - { icon: "🤖", title: AI 분류, desc: "분류·긴급도·요약을\nJSON으로", color: blue, ex: "{\"분류\":\"배송\",\n\"긴급\":\"높음\"}" }
@@ -286,7 +286,7 @@ diagrams:
       title: "\"답만 알려 줘\""
       items:
         - "답: 9,450원"
-        - "중간 과정이 없어 틀려도 알아채기 어려움"
+        - "중간 과정이 없어 *틀려도 알아채기 어려움*"
         - "복잡한 문제일수록 실수가 늘어남"
     right:
       title: "\"단계별로 풀어 줘\""
@@ -302,7 +302,7 @@ diagrams:
     title: 큰 일은 *나눠서 이어 붙이기*
     subtitle: "예시: 신제품 소개 블로그 글 쓰기"
     steps:
-      - { icon: "🔎", title: 자료 정리, desc: "제품 자료에서\n핵심 특징 7개 추출", color: blue, ex: "방수·초경량 등 7개" }
+      - { icon: "🔎", title: 자료 정리, desc: "제품 자료에서\n*핵심 특징 7개 추출*", color: blue, ex: "방수·초경량 등 7개" }
       - { icon: "🎯", title: 독자 분석, desc: "읽을 사람과\n궁금해할 점 정리", color: purple, ex: "30대 직장인\n\"출근길 비\"" }
       - { icon: "🗂️", title: 개요, desc: "소제목 5개와\n각 핵심 메시지", color: teal, ex: "5개 소제목" }
       - { icon: "✍️", title: 초안, desc: "소제목별로\n본문 작성", color: orange, ex: "소제목별\n300자" }
@@ -318,7 +318,7 @@ diagrams:
       title: 형식을 정하지 않으면
       items:
         - "첫 번째 리뷰는 대체로 긍정적인데…"
-        - "매번 문장 길이와 순서가 다름"
+        - "*매번 문장 길이와 순서가 다름*"
         - "엑셀·프로그램으로 바로 옮기기 어려움"
     right:
       title: 표·JSON으로 받으면
@@ -331,9 +331,9 @@ diagrams:
     kicker: 04 · 업무별 프롬프트 레시피
     layout: stack
     title: 레시피 한 장의 *구성*
-    subtitle: 모든 레시피는 같은 순서로 되어 있어 필요한 부분만 바로 찾을 수 있습니다
+    subtitle: 모든 레시피는 *같은 순서*로 되어 있어 필요한 부분만 바로 찾을 수 있습니다
     layers:
-      - { icon: "🎯", title: 이럴 때 쓰세요, desc: "어떤 상황에서 쓰는 레시피인지", color: blue }
+      - { icon: "🎯", title: 이럴 때 쓰세요, desc: "*어떤 상황에서 쓰는 레시피인지*", color: blue }
       - { icon: "⏱️", title: 효과 비교, desc: "AI 없이 할 때와 AI를 쓸 때의 시간·결과 비교 (예상치)", color: purple }
       - { icon: "📋", title: 프롬프트, desc: "빈칸만 채우면 되는 복사용 프롬프트", color: teal }
       - { icon: "🧪", title: 입력·결과 예시, desc: "실제로 어떤 결과가 나오는지 보여 주는 예시", color: orange }
@@ -344,7 +344,7 @@ diagrams:
     layout: flow
     title: 책 한 권을 *AI와 함께* 만든 과정
     steps:
-      - { icon: "🧭", title: 기획, desc: "주제·독자·목차를\n대화로 정리", color: blue, ex: "4권 시리즈\n목차 확정" }
+      - { icon: "🧭", title: 기획, desc: "주제·독자·목차를\n*대화로 정리*", color: blue, ex: "4권 시리즈\n*목차 확정*" }
       - { icon: "🏗️", title: 구조 자동화, desc: "목차 파일 하나로\n페이지·목차 생성", color: purple, ex: "structure.yaml\n→ generate.py" }
       - { icon: "✍️", title: 집필, desc: "장별 초안 작성\n출처 검색·확인", color: teal, ex: "장별 초안\n+ 출처 표" }
       - { icon: "🎨", title: 시각화, desc: "글로 적은 내용을\n설명 이미지로", color: orange, ex: "diagrams.yaml\n→ PNG" }
@@ -359,8 +359,8 @@ diagrams:
     left:
       title: 대화형 AI
       items:
-        - "질문 한 번에 답 한 번"
-        - "다음 단계는 사람이 지시"
+        - "*질문 한 번에 답 한 번*"
+        - "다음 단계는 *사람이 지시*"
         - "결과를 사람이 옮겨 붙임"
     right:
       title: AI 에이전트
@@ -375,7 +375,7 @@ diagrams:
     columns: 3
     title: 내보내기 전 *검증 6단계*
     cards:
-      - { icon: "🔢", title: 숫자·날짜, desc: "원문·계산기로\n다시 확인", color: red, ex: "1,250억 ↔ 원문" }
+      - { icon: "🔢", title: 숫자·날짜, desc: "*원문·계산기로*\n다시 확인", color: red, ex: "1,250억 ↔ 원문" }
       - { icon: "👤", title: 이름·직함, desc: "사람·회사·제품\n이름 철자 확인", color: orange, ex: "김○○ 상무 → 전무?" }
       - { icon: "🔗", title: 출처·링크, desc: "링크를 직접 열어\n내용이 있는지 확인", color: purple, ex: "링크 404 아닌지" }
       - { icon: "⚖️", title: 법·규정, desc: "최신 원문과\n전문가 확인", color: blue, ex: "2026 개정 반영?" }
@@ -388,7 +388,7 @@ diagrams:
     layout: cards
     columns: 3
     title: 일의 *장르*에 맞는 AI 도구
-    subtitle: 대화형 AI로 시작하고, 장르별 전문 도구로 결과물의 완성도를 높입니다
+    subtitle: '*대화형 AI로 시작하고*, 장르별 전문 도구로 결과물의 완성도를 높입니다'
     cards:
       - { icon: "📄", title: 문서·오피스, desc: "Microsoft 365 Copilot\nGemini (Workspace)\nNotion AI", color: blue }
       - { icon: "📊", title: 프레젠테이션·디자인, desc: "Gamma · Canva\nPowerPoint Copilot\nGoogle Slides + Gemini", color: purple }
@@ -403,7 +403,7 @@ diagrams:
     layout: cards
     columns: 3
     title: 장르마다 *넣는 것*과 *얻는 것*이 다릅니다
-    subtitle: 입력 → 결과물, 그리고 마지막에 사람이 꼭 해야 할 일
+    subtitle: 입력 → 결과물, 그리고 마지막에 *사람이 꼭 해야 할 일*
     cards:
       - { icon: "📄", title: 문서·오피스, desc: "시트·문서·메일 → 정리된 표·초안\n효과: 반복 정리 시간 ↓\n사람: 숫자 대조", color: blue }
       - { icon: "📊", title: 발표·디자인, desc: "구성안·보고서 → 슬라이드·카드뉴스\n효과: 디자인 시간 ↓\n사람: 메시지·이미지 권리", color: purple }
@@ -417,9 +417,9 @@ diagrams:
     kicker: 10-1 · 사례로 보기
     layout: flow
     title: 월간 실적 보고, *엑셀에서 메일까지*
-    subtitle: 같은 오피스 안에서 AI 기능을 이어 쓰면 파일을 옮길 일이 줄어듭니다
+    subtitle: 같은 오피스 안에서 AI 기능을 이어 쓰면 *파일을 옮길* 일이 줄어듭니다
     steps:
-      - { icon: "📥", title: 원본 시트, desc: "지점 5곳 매출\n표기 제각각", color: slate, ex: "\"강남점\"\n\"GN\"" }
+      - { icon: "📥", title: 원본 시트, desc: "지점 5곳 매출\n*표기 제각각*", color: slate, ex: "\"강남점\"\n\"GN\"" }
       - { icon: "🧹", title: 정리 미리 보기, desc: "엑셀 AI로 표기 통일\n변경 목록 확인", color: blue, ex: "GN → 강남\n(12곳 변경)" }
       - { icon: "📈", title: 표·차트, desc: "지점별 추이 차트\n핵심 3줄 요약", color: teal, ex: "부산 -15% 강조" }
       - { icon: "✉️", title: 보고 메일, desc: "워드 보고서·메일 초안\n숫자 대조 후 발송", color: green, ex: "첫 줄에 결론" }
@@ -429,7 +429,7 @@ diagrams:
     kicker: 10-2 · 사례로 보기
     layout: flow
     title: 신입 교육 발표, *구성 먼저 디자인 나중*
-    subtitle: 메시지는 사람이, 디자인 초안은 AI가 맡습니다
+    subtitle: '*메시지는 사람이*, *디자인 초안은 AI가* 맡습니다'
     steps:
       - { icon: "📚", title: 원자료, desc: "사내 규정·안내 문서\n20쪽", color: slate, ex: "취업규칙·복지\n안내 20쪽" }
       - { icon: "🧭", title: 구성안, desc: "대화형 AI로\n8장 결론형 제목", color: indigo, ex: "\"휴가는 앱에서\n3일 전 신청\"" }
@@ -441,9 +441,9 @@ diagrams:
     kicker: 10-3 · 사례로 보기
     layout: flow
     title: 앱 사용법 안내 영상, *촬영 없이 3분*
-    subtitle: 원고만 고치면 다시 만들 수 있어 자주 바뀌는 안내에 특히 좋습니다
+    subtitle: '*원고만 고치면* 다시 만들 수 있어 자주 바뀌는 안내에 특히 좋습니다'
     steps:
-      - { icon: "📝", title: 원고, desc: "기능 3가지\n장면별 대본", color: indigo, ex: "3분, 장면 6개" }
+      - { icon: "📝", title: 원고, desc: "기능 3가지\n*장면별 대본*", color: indigo, ex: "3분, 장면 6개" }
       - { icon: "🧑‍💼", title: 아바타 발표, desc: "인사·요약 장면\n아바타 영상 도구", color: red, ex: "장면 1·5·6" }
       - { icon: "🖥️", title: 화면 녹화, desc: "실제 앱 조작 화면\n직접 녹화", color: blue, ex: "장면 2~4" }
       - { icon: "🎞️", title: 편집, desc: "자막·로고·음악\nAI 생성 표시", color: green, ex: "\"AI 아바타\n사용\" 표시" }
@@ -453,7 +453,7 @@ diagrams:
     kicker: 10-4 · 사례로 보기
     layout: flow
     title: 사내 소식지를 *5분 오디오 브리핑*으로
-    subtitle: 읽는 글과 듣는 글은 다릅니다 — 원고를 먼저 '귀용'으로 바꿉니다
+    subtitle: '*읽는 글과 듣는 글은 다릅니다* — 원고를 먼저 ''귀용''으로 바꿉니다'
     steps:
       - { icon: "📰", title: 소식지, desc: "A4 3쪽\n글 5꼭지", color: slate, ex: "3Q 매출\n(YoY +12%)" }
       - { icon: "✂️", title: 듣기용 원고, desc: "짧은 문장\n숫자 읽기 표기", color: indigo, ex: "\"작년보다\n12퍼센트 늘었\"" }
@@ -465,9 +465,9 @@ diagrams:
     kicker: 10-5 · 사례로 보기
     layout: flow
     title: 킥오프 회의 하나로 *세 가지 문서*
-    subtitle: 같은 받아쓰기 결과에서 회의록·업무 분장표·후속 메일을 뽑습니다
+    subtitle: '*같은 받아쓰기 결과*에서 회의록·업무 분장표·후속 메일을 뽑습니다'
     steps:
-      - { icon: "🎤", title: 녹음, desc: "참석자 동의\n60분 회의", color: slate, ex: "킥오프 6명" }
+      - { icon: "🎤", title: 녹음, desc: "*참석자 동의*\n60분 회의", color: slate, ex: "킥오프 6명" }
       - { icon: "🗒️", title: 받아쓰기, desc: "한국어 강한 도구\n화자 구분", color: teal, ex: "화자 A~F" }
       - { icon: "📋", title: 정리, desc: "회의록 · 업무 분장표\n일정표", color: blue, ex: "할 일 4건\n마감 포함" }
       - { icon: "📨", title: 공유, desc: "이름·숫자 확인 후\n후속 메일 발송", color: green, ex: "\"확인 필요\"\n1건 점검" }
@@ -480,9 +480,9 @@ diagrams:
     left:
       title: 번역기에 그대로
       items:
-        - "회사 용어가 문서마다 다르게 번역됨"
+        - "*회사 용어가 문서마다 다르게 번역됨*"
         - "상대 문화에 맞지 않는 말투"
-        - "'검토 후 회신' 같은 표현이 어색하게 직역"
+        - "'검토 후 회신' 같은 표현이 *어색하게 직역*"
     right:
       title: 용어집 + 대상·말투 지정
       items:
@@ -496,8 +496,8 @@ diagrams:
     layout: stack
     title: 직무별 *AI 도구 조합* 예시
     layers:
-      - { icon: "📣", title: 마케터, desc: "검색형 AI(시장 조사) → 대화형 AI(카피) → Canva(소재) → 영상 AI(숏폼)", color: pink }
-      - { icon: "🧑‍🏫", title: 교사·강사, desc: "NotebookLM(자료 정리) → Gamma(수업 슬라이드) → 대화형 AI(퀴즈) → 번역 AI(다국어 안내)", color: indigo }
+      - { icon: "📣", title: 마케터, desc: "*검색형 AI(시장 조사)* → 대화형 AI(카피) → Canva(소재) → 영상 AI(숏폼)", color: pink }
+      - { icon: "🧑‍🏫", title: 교사·강사, desc: "*NotebookLM(자료 정리)* → Gamma(수업 슬라이드) → 대화형 AI(퀴즈) → 번역 AI(다국어 안내)", color: indigo }
       - { icon: "🧑‍💼", title: 영업·기획, desc: "클로바노트(미팅 기록) → Copilot/Gemini(제안서) → DeepL(해외 메일)", color: blue }
       - { icon: "🛍️", title: 1인 창업자, desc: "대화형 AI(상품 설명) → 이미지 AI(상세 이미지) → ElevenLabs(내레이션) → 자동화(주문 알림)", color: amber }
       - { icon: "🔬", title: 연구자, desc: "딥 리서치(문헌) → NotebookLM(논문 비교) → 코딩 AI(분석) → 대화형 AI(초록 다듬기)", color: teal }
@@ -508,7 +508,7 @@ diagrams:
     layout: cards
     columns: 5
     title: 모호한 말을 *조건*으로 바꾸는 5가지 질문
-    subtitle: '"잘 써 줘" 대신 아래 다섯 칸을 채우면 결과가 확 달라집니다'
+    subtitle: '*"잘 써 줘" 대신* 아래 다섯 칸을 채우면 결과가 확 달라집니다'
     cards:
     - icon: 👥
       title: 누가 읽나?
@@ -553,8 +553,8 @@ diagrams:
     left:
       title: 설명만 할 때
       items:
-      - '"짧고 눈에 띄는 제목" → 기준이 사람마다 다름'
-      - 결과 형식이 매번 달라짐
+      - '"짧고 눈에 띄는 제목" → *기준이 사람마다 다름*'
+      - '*결과 형식이 매번 달라짐*'
       - 원하는 말투를 말로 설명하기 어려움
     right:
       title: 견본을 보여 줄 때
@@ -567,11 +567,11 @@ diagrams:
     kicker: 03-3 · 긴 문서 다루기
     layout: stack
     title: 긴 문서는 *이 순서*로 넣습니다
-    subtitle: 위에서 아래로 — 자료 먼저, 질문은 맨 마지막
+    subtitle: 위에서 아래로 — *자료 먼저, 질문은 맨 마지막*
     layers:
     - icon: 📚
       title: ① 자료
-      desc: 여러 문서는 태그로 구분
+      desc: 여러 문서는 *태그로 구분*
       color: blue
       ex: '<계약서>…</계약서>
 
@@ -597,13 +597,13 @@ diagrams:
     layout: cards
     columns: 3
     title: AI에게 *검토*를 맡기는 세 가지 방법
-    subtitle: 초안을 받은 뒤 한 번 더 요청하면 품질이 올라갑니다
+    subtitle: 초안을 받은 뒤 *한 번 더 요청하면* 품질이 올라갑니다
     cards:
     - icon: 📋
       title: 기준표로 점검
       desc: '체크리스트를 주고
 
-        항목별 통과·미흡 표시'
+        *항목별 통과·미흡 표시*'
       color: blue
       ex: '"분량·결론 먼저·숫자 근거
 
@@ -634,7 +634,7 @@ diagrams:
     steps:
     - icon: 👤
       title: 받는 사람
-      desc: 관계와 상황
+      desc: '*관계와 상황*'
       color: blue
       ex: '2년 거래한
 
@@ -666,11 +666,11 @@ diagrams:
     layout: cards
     columns: 3
     title: 같은 문서도 *독자*에 따라 요약이 다릅니다
-    subtitle: '"요약해 줘" 대신 누가 읽는지를 알려 주세요'
+    subtitle: '"요약해 줘" 대신 *누가 읽는지를* 알려 주세요'
     cards:
     - icon: 👔
       title: 임원용
-      desc: '결론과 결정할 것
+      desc: '*결론과 결정할 것*
 
         3줄'
       color: indigo
@@ -703,13 +703,13 @@ diagrams:
     steps:
     - icon: 💥
       title: 발산
-      desc: '판단 없이
+      desc: '*판단 없이*
 
         많이 내기'
       color: orange
       ex: '신규 고객 이벤트
 
-        아이디어 20개'
+        *아이디어 20개*'
     - icon: 🗂️
       title: 묶기
       desc: '비슷한 것끼리
@@ -745,7 +745,7 @@ diagrams:
       title: 데이터 점검
       desc: '빈 값·이상치·형식
 
-        먼저 확인 (여기서 멈춤)'
+        *먼저 확인 (여기서 멈춤)*'
       color: red
       ex: '"3월 매출 0원 행
 
@@ -778,7 +778,7 @@ diagrams:
     left:
       title: '"영어로 번역해 줘"'
       items:
-      - 누구에게 보내는지 모름 → 무난한 직역
+      - 누구에게 보내는지 모름 → *무난한 직역*
       - 회사 용어가 그때그때 다르게 번역
       - 어색한 부분을 알 수 없음
     right:
@@ -795,11 +795,11 @@ diagrams:
     steps:
     - icon: 🗣️
       title: 하고 싶은 일
-      desc: 말로 설명
+      desc: '*말로 설명*'
       color: blue
       ex: '폴더 안 PDF 이름을
 
-        날짜순으로 바꾸기'
+        *날짜순으로 바꾸기*'
     - icon: 🧩
       title: 환경 알려 주기
       desc: 컴퓨터·프로그램
@@ -835,8 +835,8 @@ diagrams:
     title: AI와 함께 *새 분야*를 배우는 순서
     steps:
     - icon: 🗺️
-      title: 학습 지도
-      desc: '전체 그림과
+      title: '*학습 지도*'
+      desc: '*전체 그림과*
 
         순서 받기'
       color: indigo
@@ -885,13 +885,13 @@ diagrams:
     layout: cards
     columns: 3
     title: 대화형 AI를 *제대로* 쓰는 세 가지 기능
-    subtitle: 매번 처음부터 설명하지 않도록 설정해 두세요
+    subtitle: 매번 *처음부터 설명하지 않도록* 설정해 두세요
     cards:
     - icon: 📁
       title: 프로젝트
       desc: '관련 자료와 지침을
 
-        한곳에 모아 두기'
+        *한곳에 모아 두기*'
       color: blue
       ex: '"분기 보고서" 프로젝트에
 
@@ -923,8 +923,8 @@ diagrams:
     left:
       title: 빠른 검색형
       items:
-      - 몇 초 ~ 1분, 출처 링크와 함께 답
-      - 사실 확인, 최신 뉴스, 짧은 질문
+      - 몇 초 ~ 1분, *출처 링크와 함께 답*
+      - '*사실 확인, 최신 뉴스*, 짧은 질문'
       - 예) "올해 최저임금 공식 발표 링크"
     right:
       title: 딥 리서치
@@ -940,7 +940,7 @@ diagrams:
     steps:
     - icon: 📤
       title: 자료 올리기
-      desc: PDF·문서·웹페이지
+      desc: '*PDF·문서·웹페이지*'
       color: blue
       ex: '보고서 PDF 3개
 
@@ -976,7 +976,7 @@ diagrams:
     items:
     - icon: 📗
       title: 대화형 AI
-      desc: 수식·짧은 스크립트
+      desc: '*수식·짧은 스크립트*'
       color: green
       ex: 'VLOOKUP 수식,
 
@@ -1001,7 +1001,7 @@ diagrams:
     layout: cards
     columns: 5
     title: 이미지 프롬프트 *5요소*
-    subtitle: 다섯 칸을 채우면 원하는 그림에 가까워집니다
+    subtitle: '*다섯 칸을 채우면* 원하는 그림에 가까워집니다'
     cards:
     - icon: 🎯
       title: 주제
@@ -1046,7 +1046,7 @@ diagrams:
     steps:
     - icon: 🎙️
       title: 녹음
-      desc: 참석자 동의
+      desc: '*참석자 동의*'
       color: slate
       ex: 주간회의 40분
     - icon: 📝
@@ -1087,8 +1087,8 @@ diagrams:
     left:
       title: MCP가 없을 때
       items:
-      - 도구마다 연결 방법이 달라 매번 따로 개발
-      - AI는 대화창 안의 정보만 앎
+      - 도구마다 연결 방법이 달라 *매번 따로 개발*
+      - AI는 *대화창 안의 정보만* 앎
       - 결과를 사람이 복사해 옮김
     right:
       title: MCP가 있을 때
@@ -1110,7 +1110,7 @@ diagrams:
     cells:
     - icon: ✅
       title: 대체로 사용 가능
-      desc: 도구 약관 범위 안에서
+      desc: '*도구 약관 범위 안에서*'
       color: green
       ex: 회의 자료 삽화
     - icon: ⚠️
@@ -1120,7 +1120,7 @@ diagrams:
       ex: 광고 배너 이미지
     - icon: ⚠️
       title: 사용 자제
-      desc: 내부라도 오해 소지
+      desc: '*내부라도 오해 소지*'
       color: orange
       ex: 유명 캐릭터 풍 그림
     - icon: ❌
@@ -1138,7 +1138,7 @@ diagrams:
     items:
     - icon: ⚡
       title: 가볍고 빠른 모델
-      desc: 대량·단순 작업
+      desc: '*대량·단순 작업*'
       color: green
       ex: 리뷰 1,000건 분류
     - icon: ⚖️
@@ -1157,7 +1157,7 @@ diagrams:
     layout: cards
     columns: 5
     title: 모든 템플릿의 *기본 틀*
-    subtitle: 빈칸만 바꿔 쓰면 대부분의 업무에 쓸 수 있습니다
+    subtitle: '*빈칸만 바꿔 쓰면* 대부분의 업무에 쓸 수 있습니다'
     cards:
     - icon: 🎭
       title: 역할
@@ -1202,7 +1202,7 @@ diagrams:
     layers:
     - icon: 📑
       title: 보고서 작성
-      desc: 검색형(자료) → 문서형(분석) → 대화형(작성)
+      desc: '*검색형(자료) → 문서형(분석) → 대화형(작성)*'
       color: blue
       ex: Perplexity → NotebookLM → Claude
     - icon: 🗒️
@@ -1231,7 +1231,7 @@ diagrams:
       title: LLM
       desc: '글을 이해하고 만드는
 
-        대규모 언어 모델'
+        *대규모 언어 모델*'
       color: blue
       ex: 'ChatGPT, Claude,
 
@@ -1290,7 +1290,7 @@ diagrams:
     kind: hbar
     height: 380
     title: AI는 *확률이 가장 높은 말*을 고릅니다
-    subtitle: 입력 "이번 ___ 매출은…" 다음에 올 말 후보와 확률 (설명용 가상 수치)
+    subtitle: 입력 "이번 ___ 매출은…" *다음에 올 말 후보와 확률* (설명용 가상 수치)
     categories:
     - 분기
     - 년
@@ -1321,7 +1321,7 @@ diagrams:
     kind: scatter
     height: 520
     title: 내 업무를 *판단표 위에* 찍어 보기
-    subtitle: '가로: 틀렸을 때 피해 · 세로: 내가 검토하기 어려운 정도 (업무 위치는 설명용 예시)'
+    subtitle: '가로: *틀렸을 때 피해* · 세로: 내가 검토하기 어려운 정도 (업무 위치는 설명용 예시)'
     x_label: 틀렸을 때 피해 →
     y_label: 검토하기 어려움 →
     x_range:
@@ -1491,7 +1491,7 @@ diagrams:
       - 문서·노트 AI
     - - 자료 공부
       - 대화형 AI
-    note: 대화형 AI가 거의 모든 업무의 중심 — 다른 도구는 자료 준비와 마무리를 맡습니다
+    note: 대화형 AI가 *거의 모든 업무의 중심* — 다른 도구는 자료 준비와 마무리를 맡습니다
   - file: p06-1-sankey.png
     kicker: 06-1 · 리서치 → 정리 → 발행
     layout: sankey
@@ -1566,14 +1566,14 @@ diagrams:
     - - 코딩 AI
       - 차트·분석
       - 3
-    note: 굵은 흐름 = 자주 쓰는 경로 (굵기는 이해를 돕기 위한 설명용 값)
+    note: 굵은 흐름 = *자주 쓰는 경로* (굵기는 이해를 돕기 위한 설명용 값)
   - file: p07-2-mcp-network.png
     kicker: 07-2 · MCP
     layout: network
     height: 480
     arrows: true
     title: MCP 연결 *구조도*
-    subtitle: AI 앱(클라이언트)이 MCP 서버를 통해 여러 도구와 같은 방식으로 연결됩니다
+    subtitle: AI 앱(클라이언트)이 *MCP 서버를 통해* 여러 도구와 같은 방식으로 연결됩니다
     groups:
       AI 앱: indigo
       MCP 서버: teal
@@ -1672,7 +1672,7 @@ diagrams:
     height: 520
     show_ticks: true
     title: 성능과 *가격*을 함께 보면
-    subtitle: '가로: API 출력 요금($/100만 토큰) · 세로: Artificial Analysis 시험 점수 (2026년 11월)'
+    subtitle: '가로: *API 출력 요금($/100만 토큰)* · 세로: Artificial Analysis 시험 점수 (2026년 11월)'
     x_label: 출력 요금 ($/100만 토큰) →
     y_label: 시험 점수 →
     x_range:
@@ -1734,7 +1734,7 @@ diagrams:
     kind: hbar
     height: 330
     title: 한 번에 넣을 수 있는 글의 양 (*컨텍스트 창*)
-    subtitle: '단위: 천 토큰 · 100만 토큰 ≈ 책 여러 권 분량'
+    subtitle: '단위: 천 토큰 · 100만 토큰 ≈ *책 여러 권 분량*'
     categories:
     - GPT-6.2 (보도)
     - Claude 5.x 계열
@@ -1755,7 +1755,7 @@ diagrams:
     kicker: 09-3 · LLM 순위
     layout: timeline
     title: 2026년 가을, *새 모델 출시* 흐름
-    subtitle: 한 달 사이 주요 회사가 모두 새 모델을 내놓았습니다
+    subtitle: '*한 달 사이* 주요 회사가 모두 새 모델을 내놓았습니다'
     events:
     - date: 9/21
       title: Grok 4.7
@@ -1789,7 +1789,7 @@ diagrams:
     height: 480
     max: 5
     title: 장르별 AI 도구 *특성 비교*
-    subtitle: 5점에 가까울수록 유리 (이 책의 설명용 평가)
+    subtitle: 5점에 가까울수록 유리 (이 책의 *설명용 평가*)
     indicators:
     - 시작 쉬움
     - 시간 절약
@@ -1938,7 +1938,7 @@ diagrams:
     - - 회의·번역
       - 수업 자료
       - 1
-    note: 모든 직무가 대화형 AI를 거칩니다 — 직무마다 '앞뒤에 붙는 도구'가 다를 뿐입니다 (흐름 굵기는 설명용)
+    note: '*모든 직무가 대화형 AI를 거칩니다* — 직무마다 ''앞뒤에 붙는 도구''가 다를 뿐입니다 (흐름 굵기는 설명용)'
 
   # ---------- 재미 그림 (만화 · 채팅) ----------
   - file: p02-2-comic-prompt.png
@@ -1953,10 +1953,10 @@ diagrams:
       bubbles:
       - who: 🧑‍💼
         side: left
-        text: 김 대리, 신제품 출시 안내 메일 좀 써 줘요. 내일 고객사에 보낼 거예요.
+        text: 김 대리, *신제품 출시 안내 메일* 좀 써 줘요. 내일 고객사에 보낼 거예요.
       - who: 🙋
         side: right
-        text: 네! AI한테 시키면 금방이죠.
+        text: 네! AI한테 시키면 *금방이죠*.
       caption: 월요일 오후, 급한 부탁
     - color: red
       sfx: 엥?
@@ -2027,14 +2027,14 @@ diagrams:
     layout: comic
     columns: 2
     title: '복사·붙여넣기 *한 번*의 무게 — 보안 4컷'
-    subtitle: 붙여 넣은 순간 회사 밖 서버로 갑니다 (가상의 이야기)
+    subtitle: 붙여 넣은 순간 *회사 밖 서버*로 갑니다 (가상의 이야기)
     panels:
     - color: indigo
       scene: 🙋 📋 💻
       bubbles:
       - who: 🙋
         side: left
-        text: 상담 기록 50건 요약이라니… AI한테 통째로 붙여 넣으면 끝!
+        text: 상담 기록 50건 요약이라니… AI한테 *통째로 붙여 넣으면* 끝!
       - who: 📋
         side: right
         text: 김민수(010-2345-6789), 카드번호 1234-…
@@ -2108,7 +2108,7 @@ diagrams:
     layout: compare
     tone: neutral
     title: Claude로 슬라이드 만드는 *두 갈래 길*
-    subtitle: 메모에서 시작하면 Slides 캔버스, 회사 양식 파일이면 PowerPoint 추가 기능
+    subtitle: '*메모에서 시작하면* Slides 캔버스, 회사 양식 파일이면 PowerPoint 추가 기능'
     left:
       title: "🎨 Claude Slides (캔버스)"
       items:
@@ -2131,7 +2131,7 @@ diagrams:
     start_label: START
     goal_label: 발표!
     title: 메모 한 장이 *발표 자료*가 되기까지
-    subtitle: Claude Slides 캔버스 레벨업 지도
+    subtitle: Claude Slides 캔버스 *레벨업 지도*
     stages:
     - icon: 📎
       title: 재료 주기
@@ -2188,7 +2188,7 @@ diagrams:
     start_label: START
     goal_label: 준비 끝!
     title: 브랜드 덱을 위한 *설정 체크* 지도
-    subtitle: 한 번만 해 두면 다음부터는 요청만 하면 됩니다
+    subtitle: '*한 번만 해 두면* 다음부터는 요청만 하면 됩니다'
     stages:
     - icon: ⚙️
       title: 기능 켜기
@@ -2211,9 +2211,9 @@ diagrams:
     kicker: 10-9 · 회사 PPT 디자인 재활용
     layout: flow
     title: 잘 만든 PPT 한 벌로 *매번 브랜드 덱*
-    subtitle: 디자인은 한 번 뽑아 두고, 내용만 바꿔 새 덱을 만듭니다
+    subtitle: 디자인은 한 번 뽑아 두고, *내용만 바꿔* 새 덱을 만듭니다
     steps:
-      - { icon: "📂", title: 회사 PPT 모으기, desc: "잘 만든 덱·로고\n글꼴·색 가이드", color: purple, ex: "회사 소개서.pptx\n로고 파일" }
+      - { icon: "📂", title: 회사 PPT 모으기, desc: "잘 만든 덱·로고\n*글꼴·색 가이드*", color: purple, ex: "회사 소개서.pptx\n로고 파일" }
       - { icon: "🪄", title: 디자인 시스템, desc: "Claude가 색·글꼴\n레이아웃 패턴 추출", color: teal, ex: "\"이 PPT로\n디자인 시스템 만들어 줘\"" }
       - { icon: "🧪", title: 시험해 보기, desc: "한 장짜리 테스트로\n브랜드와 비교", color: blue, ex: "\"회사 소개\n1장 만들어 봐\"" }
       - { icon: "📊", title: 새 덱 만들기, desc: "내용만 주면\n브랜드 덱 완성", color: green, ex: "분기 보고 10장\n→ PowerPoint 저장" }
@@ -2231,10 +2231,10 @@ diagrams:
       bubbles:
       - who: 🧑‍💼
         side: left
-        text: 하늘 씨, 이 자료 색이랑 글꼴이 회사 양식이랑 다르네. 다시 맞춰 와요.
+        text: 하늘 씨, 이 자료 색이랑 글꼴이 *회사 양식이랑 다르네*. 다시 맞춰 와요.
       - who: 🐣
         side: right
-        text: 네… 30장을 다 고쳐야 하는데…
+        text: 네… *30장을 다 고쳐야* 하는데…
       caption: 발표 전날 밤 10시
     - color: indigo
       scene: 🦊 📂 💡
@@ -2284,11 +2284,11 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '"보고서 좀 잘 써 줘" 했더니… 아무 회사에나 쓸 수 있는 글이 나왔어요.'
+        text: '"보고서 좀 잘 써 줘" 했더니… *아무 회사에나 쓸 수 있는* 글이 나왔어요.'
       - who: 🤖
         side: right
         text: 혁신적이고 놀라운 성과를 거두었습니다!!
-      caption: 01장 · AI는 그럴듯한 다음 말을 잇습니다
+      caption: 01장 · AI는 *그럴듯한 다음 말*을 잇습니다
     - color: indigo
       scene: 🦊 📝 💡
       bubbles:
@@ -2336,10 +2336,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 견적 메일 완성! AI가 합계까지 계산해 줬어요. 바로 보낼게요~
+        text: 견적 메일 완성! AI가 *합계까지 계산해 줬어요*. 바로 보낼게요~
       - who: 🤖
         side: right
-        text: 단가 12,000원 × 350개 = 4,020,000원입니다.
+        text: 단가 12,000원 × 350개 = *4,020,000원*입니다.
       caption: 금요일 오후 5시 50분
     - color: red
       sfx: 잠깐!!
@@ -2410,7 +2410,7 @@ diagrams:
     layout: comic
     columns: 2
     title: '한 방에 vs *나눠서* — 행사 기획 4컷'
-    subtitle: 큰 일은 잘게 나눠야 고칠 곳이 보입니다 (가상의 이야기)
+    subtitle: 큰 일은 *잘게 나눠야* 고칠 곳이 보입니다 (가상의 이야기)
     panels:
     - color: red
       sfx: 막막…
@@ -2418,7 +2418,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '"창립기념 행사 기획안 다 써 줘!" 했더니 10장이 나왔는데… 어디부터 고쳐야 할지 모르겠어요.'
+        text: '"창립기념 행사 기획안 다 써 줘!" 했더니 *10장이 나왔는데*… 어디부터 고쳐야 할지 모르겠어요.'
       - who: 🤖
         side: right
         text: 성대하고 의미 있는 행사를 제안드립니다!
@@ -2498,10 +2498,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 체육대회 포스터에 그 유명한 애니 주인공처럼 생긴 캐릭터 넣으면 다들 좋아하겠죠?
+        text: 체육대회 포스터에 그 *유명한 애니 주인공처럼* 생긴 캐릭터 넣으면 다들 좋아하겠죠?
       - who: 🤖
         side: right
-        text: (어디서 많이 본 캐릭터를 그려 줌)
+        text: (*어디서 많이 본 캐릭터*를 그려 줌)
       caption: 사내 체육대회 2주 전
     - color: red
       sfx: 위험!
@@ -2542,7 +2542,7 @@ diagrams:
     kicker: CHAPTER 05 · AI 도구 지도
     layout: atlas
     title: 하고 싶은 일로 찾는 *AI 도구 지도*
-    subtitle: 가운데에서 출발해 내 일에 맞는 지역으로 가세요 — 지역 이름이 곧 다음 페이지입니다
+    subtitle: '*가운데에서 출발해* 내 일에 맞는 지역으로 가세요 — 지역 이름이 곧 다음 페이지입니다'
     center: { title: "출발!", desc: "지금 하고 싶은 일은\n무엇인가요?" }
     regions:
       - { icon: "💬", title: 대화형 AI, page: "05-1", color: blue, when: "글쓰기·요약·기획·분석, 무엇이든 먼저 여기서",
@@ -2577,7 +2577,7 @@ diagrams:
         text: ChatGPT, Claude, Gemini… 다 비슷해 보이는데 뭘 써야 해요?
       - who: 🦊
         side: right
-        text: 셋 다 만능 비서야. 대신 잘 쓰는 기능이 조금씩 달라.
+        text: 셋 다 *만능 비서*야. 대신 *잘 쓰는 기능이 조금씩 달라*.
       caption: 대화형 AI = 무엇이든 묻고 시키는 비서
     - color: indigo
       scene: 🗂️ 🧠 🛠️
@@ -2624,10 +2624,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 올해 바뀐 제도가 뭔지 빨리 알아야 해요. 출처도 필요하고요!
+        text: 올해 바뀐 제도가 뭔지 빨리 알아야 해요. *출처도 필요*하고요!
       - who: 🦊
         side: right
-        text: 그럼 빠른 탐정, 검색형 AI를 불러.
+        text: 그럼 *빠른 탐정*, 검색형 AI를 불러.
       caption: 최신 정보 + 출처가 필요할 때
     - color: indigo
       sfx: 수 초!
@@ -2675,10 +2675,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 보고서 PDF가 5개예요. 웹 검색 섞이지 말고 이 자료로만 답해 줬으면…
+        text: 보고서 PDF가 5개예요. 웹 검색 섞이지 말고 *이 자료로만* 답해 줬으면…
       - who: 🦊
         side: right
-        text: 그럴 땐 내 책장만 읽는 사서, 문서·노트 AI!
+        text: 그럴 땐 *내 책장만 읽는 사서*, 문서·노트 AI!
       caption: 답의 근거 = 내가 올린 자료
     - color: indigo
       scene: 📒 🔖 🎧
@@ -2725,10 +2725,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 엑셀 수식이 막혔어요. 코딩 AI는 개발자만 쓰는 거죠?
+        text: 엑셀 수식이 막혔어요. 코딩 AI는 *개발자만 쓰는 거죠?*
       - who: 🦊
         side: right
-        text: 아니, 대화형 AI에 오류 메시지를 통째로 붙여 넣는 것부터 시작하면 돼.
+        text: 아니, 대화형 AI에 *오류 메시지를 통째로* 붙여 넣는 것부터 시작하면 돼.
       caption: 비개발자 시작은 대화형 AI
     - color: indigo
       scene: 🖥️ 📁 🤖
@@ -2775,10 +2775,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 발표 표지 삽화가 필요해요. 이미지 AI가 너무 많아서 고르기 어려워요.
+        text: 발표 표지 삽화가 필요해요. 이미지 AI가 *너무 많아서* 고르기 어려워요.
       - who: 🦊
         side: right
-        text: 빠른 시안은 대화형 AI 이미지 생성! "구도는 그대로, 색만 바꿔 줘"처럼 대화로 다듬어.
+        text: '*빠른 시안*은 대화형 AI 이미지 생성! "구도는 그대로, 색만 바꿔 줘"처럼 대화로 다듬어.'
       caption: 대화형 AI 이미지 · 빠른 시안
     - color: purple
       scene: 🎨 🌌 ✨
@@ -2825,10 +2825,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 매일 문의 메일을 읽고 분류해서 시트에 적고 팀에 알려요. 하루 1시간이에요…
+        text: '*매일 문의 메일*을 읽고 분류해서 시트에 적고 팀에 알려요. 하루 1시간이에요…'
       - who: 🦊
         side: right
-        text: 트리거 → AI 분류 → 기록 → 알림, 자동화 도구에 맡겨 보자.
+        text: 트리거 → AI 분류 → 기록 → 알림, *자동화 도구에 맡겨* 보자.
       caption: 반복 작업은 자동화로
     - color: indigo
       scene: 🔌 🧩 🚀
@@ -2870,7 +2870,7 @@ diagrams:
     layout: comic
     columns: 2
     title: '충전기 서랍을 *정리*하던 날 — MCP 4컷'
-    subtitle: 도구마다 따로 연결하던 시절과 USB-C 같은 표준 (가상의 이야기)
+    subtitle: 도구마다 따로 연결하던 시절과 *USB-C 같은 표준* (가상의 이야기)
     panels:
     - color: red
       scene: 🐣 🔌 😵
@@ -2881,7 +2881,7 @@ diagrams:
         text: 'AI한테 일정도 보여 주고 싶고, 드라이브 파일도, 사내 위키도… 연결 방법이 다 달라요!'
       - who: 🦊
         side: right
-        text: '예전 충전기 서랍 같지? 기기마다 선이 다 다른.'
+        text: '예전 충전기 서랍 같지? *기기마다 선이 다 다른*.'
       caption: 도구마다 따로 연결하면
     - color: indigo
       scene: 🔌 ➡️ 🧩
@@ -2952,7 +2952,7 @@ diagrams:
     layout: comic
     columns: 2
     title: 'AI 도구 *이어달리기* — 보고서 4컷'
-    subtitle: 한 도구가 다 하지 말고, 잘하는 구간을 나눠 뛰기 (가상의 이야기)
+    subtitle: 한 도구가 다 하지 말고, *잘하는 구간을 나눠 뛰기* (가상의 이야기)
     panels:
     - color: purple
       scene: 🐣 🔎 📄
@@ -2962,7 +2962,7 @@ diagrams:
         text: 'AI 도입 현황 보고서를 써야 해요. 대화창에 바로 "보고서 써 줘" 하면 되죠?'
       - who: 🦊
         side: right
-        text: '먼저 검색형으로 공공기관 보고서부터 찾아. 원문 PDF를 받아 두고.'
+        text: '먼저 검색형으로 *공공기관 보고서부터* 찾아. 원문 PDF를 받아 두고.'
       caption: 1구간 · 찾기는 검색형 AI
     - color: teal
       scene: 📒 🔖 📊
@@ -3040,10 +3040,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '협력사에 마감을 미뤄 달라고 해야 하는데… 첫 문장부터 못 쓰겠어요.'
+        text: '협력사에 마감을 미뤄 달라고 해야 하는데… *첫 문장부터* 못 쓰겠어요.'
       - who: 🦊
         side: right
-        text: '역할·맥락·과제·형식, 4칸만 채워서 AI한테 줘 봐.'
+        text: '*역할·맥락·과제·형식*, 4칸만 채워서 AI한테 줘 봐.'
       caption: 보내기 어려운 메일
     - color: indigo
       scene: 📝 🧩 💡
@@ -3084,9 +3084,9 @@ diagrams:
     layout: cards
     columns: 2
     title: LLM을 배웠다면, *다음은?*
-    subtitle: 이 책에서 생긴 질문을 다른 세 권이 이어서 풀어 줍니다
+    subtitle: 이 책에서 생긴 질문을 *다른 세 권이 이어서* 풀어 줍니다
     cards:
-      - { icon: "🤖", title: "AI 300% 활용법 (지금 이 책)", desc: "LLM 원리·프롬프트·업무 레시피\n도구 조합과 자동화", color: indigo, ex: "\"AI를 업무에 제대로 쓰고 싶다\"" }
+      - { icon: "🤖", title: "AI 300% 활용법 (지금 이 책)", desc: "*LLM 원리·프롬프트·업무 레시피*\n도구 조합과 자동화", color: indigo, ex: "\"AI를 업무에 제대로 쓰고 싶다\"" }
       - { icon: "🧠", title: LLM × 온톨로지, desc: "회사 지식을 그래프로 정리해\n근거 있는 답 (RAG·GraphRAG)", color: violet, ex: "\"우리 회사 자료로 정확히 답했으면\"" }
       - { icon: "🕵️", title: 가명정보 A to Z, desc: "개인정보를 지키며\n데이터로 쓰는 법", color: teal, ex: "\"고객 데이터를 넣어도 될까?\"" }
       - { icon: "🐍", title: 실전 퀀트 투자, desc: "AI와 파이썬으로\n데이터 분석·전략 코드", color: blue, ex: "\"분석과 코딩까지 맡겨 볼까?\"" }
@@ -3107,10 +3107,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '매출 엑셀 올리고 "어디에 예산 더 쓸지 결론만 줘" 했더니 잡화에 몰빵하래요!'
+        text: '매출 엑셀 올리고 "어디에 예산 더 쓸지 *결론만 줘*" 했더니 잡화에 몰빵하래요!'
       - who: 🦊
         side: right
-        text: '3월 잡화 매출이 튀는 값이었지? 그걸 그대로 믿은 거야.'
+        text: '3월 잡화 매출이 *튀는 값*이었지? 그걸 그대로 믿은 거야.'
       caption: 결론부터 달라고 하면
     - color: indigo
       scene: 🔍 ❓ 📋
@@ -3188,10 +3188,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 'AI 도구를 10개나 가입했는데… 정작 매일 쓰는 건 하나도 없어요.'
+        text: 'AI 도구를 *10개나 가입했는데*… 정작 매일 쓰는 건 하나도 없어요.'
       - who: 🦊
         side: right
-        text: '도구부터 모으면 그렇게 돼. 하고 싶은 일부터 적어 봐.'
+        text: '도구부터 모으면 그렇게 돼. *하고 싶은 일부터* 적어 봐.'
       caption: 도구가 너무 많다
     - color: indigo
       scene: 📝 🎯 💬
@@ -3261,14 +3261,14 @@ diagrams:
     layout: comic
     columns: 2
     title: '스마트폰 *자동완성*의 아주 큰 형 — LLM 4컷'
-    subtitle: 다음 말을 예측해 이어 붙이는 기계 (가상의 이야기)
+    subtitle: '*다음 말을 예측해* 이어 붙이는 기계 (가상의 이야기)'
     panels:
     - color: indigo
       scene: 🐣 📱 💬
       bubbles:
       - who: 🐣
         side: left
-        text: '문자 쓸 때 "오늘 저녁" 치면 "뭐 먹어?"가 추천되잖아요.'
+        text: '문자 쓸 때 "오늘 저녁" 치면 *"뭐 먹어?"*가 추천되잖아요.'
       - who: 🦊
         side: right
         text: 'LLM도 비슷해. 엄청나게 많은 글로 배워서 다음 말을 예측하지.'
@@ -3306,3 +3306,21 @@ diagrams:
         text: '정보를 많이 줄수록 내 상황에 맞는 답이 나오는 거네요!'
       caption: 앞에 주는 글이 답을 정한다
     note: AI는 정답을 찾아오는 것이 아니라 그럴듯한 답을 만들어 냅니다 — 그래서 프롬프트와 검증이 중요합니다
+
+  - file: p09-3-formula-cost.png
+    kicker: 09-3 · LLM 순위와 고르기
+    layout: formula
+    title: '공식 카드: API 요금은 *토큰 수*로 계산합니다'
+    subtitle: 입력·출력 단가가 다르므로 따로 곱해 더합니다 (요금은 09-3 표 기준)
+    say: '보낸 글(입력)과 받은 글(출력)의 토큰 수에 각각의 *100만 토큰당 단가*를 곱해 더합니다.'
+    formula: '\text{비용} = \frac{T_{in} \times p_{in} + T_{out} \times p_{out}}{1{,}000{,}000}'
+    labels:
+      - {sym: 'T_{in}, T_{out}', name: '입력·출력 토큰 수', color: indigo}
+      - {sym: 'p_{in}, p_{out}', name: '100만 토큰당 단가 ($)', color: amber}
+    numbers: ['\frac{500{,}000 \times 2 + 100{,}000 \times 10}{1{,}000{,}000}', '= 2', '\text{약 2달러}']
+    result: 'Sonnet 5.5($2 / $10)로 입력 50만·출력 10만 토큰 → *약 $2*'
+    code: {line: '=(B2*C2 + D2*E2) / 1000000', path: '엑셀 수식 (B2 입력 토큰, C2 입력 단가, D2 출력 토큰, E2 출력 단가)'}
+    bubbles:
+      - {who: 🐣, side: left, text: '출력 단가가 입력보다 5배나 비싸네요?'}
+      - {who: 🦊, side: right, text: '그래서 답을 *짧게* 받도록 형식을 정하면 비용이 확 줄어.'}
+    note: 요금은 바뀔 수 있습니다 — 실제 계산 전에 각 사 공식 요금표를 확인하세요
