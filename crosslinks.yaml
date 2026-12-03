@@ -1,0 +1,150 @@
+# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py (또는 python tools/crosslinks.py) 실행
+# 페이지별로 '📚 시리즈 함께 보기' 상자를 만듭니다. 제목·장 번호는 위키독스 목차에서 자동으로 가져옵니다.
+#   book: ai | pseudonym | quant | ontology
+#   id:   위키독스 페이지 번호 (책 첫 페이지로 보내려면 id 를 빼거나 책 번호를 적음)
+#   chapter: 대상 페이지가 사라졌을 때 대신 보낼 장 번호 (예: "05")
+#   why:  독자에게 보여 줄 한 줄 설명
+pages:
+  01-1-how-llm-works:
+  - to:
+    - book: ontology
+      id: 496414
+      chapter: '01'
+      why: LLM이 모르는 회사 지식을 어떻게 보완하는지
+    - book: ontology
+      id: 496498
+      chapter: '06'
+      why: LLM이 자료를 찾아보고 답하게 하는 방법
+  01-3-hallucination:
+  - to:
+    - book: ontology
+      id: 496433
+      chapter: '05'
+      why: 근거에 번호를 붙이고 문장마다 인용하게 하는 방법
+    - book: ontology
+      id: 496432
+      chapter: '05'
+      why: 관계로 연결된 사실을 근거로 주는 방법
+  03-3-long-docs:
+  - to:
+    - book: ontology
+      id: 496498
+      chapter: '06'
+      why: 문서가 너무 많아 한 번에 넣기 어려울 때
+  03-6-structured-out:
+  - to:
+    - book: ontology
+      id: 496431
+      chapter: '05'
+      why: 정해진 형식(JSON)으로 사실을 뽑아 바로 검증하기
+    - book: ontology
+      id: 496427
+      chapter: '04'
+      why: 문서에서 관계를 뽑아 지식그래프로 만들기
+  04-4-analysis:
+  - to:
+    - book: quant
+      id: 499938
+      chapter: 08
+      why: AI에게 분석 코드를 맡기고 검증하는 실전 예
+    - book: quant
+      id: 499939
+      chapter: 08
+      why: 긴 공시 문서를 LLM으로 요약·분류하기
+  04-6-coding:
+  - to:
+    - book: quant
+      id: 499905
+      chapter: '01'
+      why: AI가 짜 준 코드를 내 컴퓨터에서 돌려 보는 준비
+    - book: quant
+      id: 499938
+      chapter: 08
+      why: 프롬프트 → 코드 → 검증 흐름
+  05-3-docs-notes:
+  - to:
+    - book: ontology
+      id: 496498
+      chapter: '06'
+      why: 문서 AI 뒤에서 일어나는 일(검색 증강 생성)
+  07-1-what-is-agent:
+  - to:
+    - book: ontology
+      id: 496434
+      chapter: '05'
+      why: 에이전트가 정확한 지식을 근거로 움직이게 하기
+  07-2-mcp:
+  - to:
+    - book: ontology
+      id: 496434
+      chapter: '05'
+      why: 에이전트가 쓸 지식을 구조화하기
+    - book: ontology
+      id: 496511
+      chapter: 08
+      why: 사내 위키·담당자 정보를 연결하는 프로젝트
+  08-1-privacy:
+  - to:
+    - book: pseudonym
+      id: 496550
+      chapter: '01'
+      why: '"이름만 지우면 될까?"의 정확한 기준'
+    - book: pseudonym
+      id: 496565
+      chapter: '04'
+      why: 상담 기록·문서 속 개인정보를 지우는 방법
+    - book: pseudonym
+      id: 496566
+      chapter: '04'
+      why: 합성데이터처럼 원본 없이 AI를 쓰는 방법
+  08-3-verify:
+  - to:
+    - book: ontology
+      id: 496433
+      chapter: '05'
+      why: 답의 문장마다 근거를 확인하는 자동 검사
+  09-2-models:
+  - to:
+    - book: ontology
+      id: 496502
+      chapter: '06'
+      why: 작업마다 어떤 크기의 모델을 쓸지 정하기
+  09-3-ranking:
+  - to:
+    - book: ontology
+      id: 496502
+      chapter: '06'
+      why: 순위표를 실제 시스템 설계에 적용하기
+  06-2-this-series:
+  - to:
+    - book: pseudonym
+      why: 개인정보를 안전하게 데이터로 쓰는 법
+    - book: quant
+      why: 데이터와 규칙으로 투자 공부하기
+    - book: ontology
+      why: 지식그래프로 더 똑똑한 AI 만들기
+  01-understand:
+  - type: table
+    columns:
+    - 이런 고민이 생기면
+    - 이어서 볼 책
+    - 시작 페이지
+    rows:
+    - need: LLM이 회사 문서·데이터를 근거로 정확하게 답했으면
+      to:
+      - book: ontology
+        id: 496414
+        chapter: '01'
+      - book: ontology
+        id: 496498
+        chapter: '06'
+    - need: 고객·직원 데이터를 AI나 분석에 안전하게 쓰고 싶으면
+      to:
+      - book: pseudonym
+        id: 496550
+        chapter: '01'
+    - need: AI로 데이터를 분석하고 코드까지 짜 보고 싶으면
+      to:
+      - book: quant
+        id: 499937
+        chapter: 08
