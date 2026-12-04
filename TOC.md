@@ -49,6 +49,7 @@
   - [09-3. 주요 LLM 모델 순위와 특징 (2026년 11월)](pages/09-3-ranking.md)
   - [09-4. 경량 LLM(sLM)으로 사내에 AI 올리기 (2026년 12월)](pages/09-4-slm-deploy.md)
   - [09-5. 국가 AI: 모두의 AI와 독자 AI 파운데이션 모델 (2026년 12월)](pages/09-5-national-ai.md)
+  - [09-6. AI를 위한 GPU와 CPU — GPU 종류별 성능 (2026년 12월)](pages/09-6-gpu-cpu.md)
 - [10. 장르별 AI 도구와 활용 사례](pages/10-genre-tools.md)
   - [10-1. 문서·오피스 AI (Copilot·Gemini·Notion AI)](pages/10-1-office.md)
   - [10-2. 프레젠테이션·디자인 AI (Gamma·Canva 등)](pages/10-2-presentation.md)

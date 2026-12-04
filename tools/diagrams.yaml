@@ -3543,3 +3543,183 @@ diagrams:
       desc: 2개 팀 목표 (보도)
       color: orange
     note: 일정과 팀 구성은 과기정통부 발표·언론 보도 기준입니다
+
+  # ---------- 09-6 GPU와 CPU ----------
+  - file: p09-6-comic-gpu.png
+    kicker: 09-6 · GPU와 CPU
+    layout: comic
+    columns: 2
+    title: CPU는 *실력 좋은 요리사*, GPU는 *수천 명의 조리 보조* — 4컷
+    subtitle: AI 장비를 고르는 팀장과 신입의 대화 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 👨‍🍳 🍳 📋
+      bubbles:
+      - who: 🐣
+        side: left
+        text: CPU도 빠르잖아요. 왜 AI에는 꼭 GPU를 말해요?
+      - who: 🦊
+        side: right
+        text: CPU는 *복잡한 일을 차례로* 잘하는 소수의 요리사야. 코어가 몇 개~수십 개지.
+      caption: CPU · 소수의 강한 코어
+    - color: emerald
+      sfx: 21760!
+      scene: 🧑‍🍳 🧑‍🍳 🧑‍🍳
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럼 GPU는요?
+      - who: 🦊
+        side: right
+        text: RTX 5090은 CUDA 코어가 2만 개가 넘어. AI 계산은 *같은 곱셈을 엄청 많이* 하는 일이라 GPU가 맞아.
+      caption: GPU · 수천~수만 개의 코어로 동시에
+    - color: amber
+      scene: 📦 🚚 ⏱️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럼 코어 수만 보면 되나요?
+      - who: 🦊
+        side: right
+        text: 답을 만들 때는 모델 전체를 매번 읽어야 해서 *메모리 대역폭*이 속도를 정해.
+      caption: 속도 · 재료를 나르는 길의 폭
+    - color: red
+      scene: 🧊 📏 💾
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럼 제일 먼저 볼 숫자는 뭐예요?
+      - who: 🦊
+        side: right
+        text: '*메모리 용량*이야. 모델이 아예 안 들어가면 속도는 의미가 없거든.'
+      caption: 순서 · 용량 → 대역폭 → 연산 성능
+    note: 비유는 이해를 돕기 위한 것입니다 — 수치는 NVIDIA 공식 사양 기준입니다
+
+  - file: p09-6-cpu-vs-gpu.png
+    kicker: 09-6 · GPU와 CPU
+    layout: cards
+    columns: 2
+    title: AI 관점에서 본 *CPU와 GPU*의 차이
+    subtitle: 둘 중 하나가 아니라 *역할이 다릅니다*
+    cards:
+    - icon: 🧠
+      title: CPU (중앙처리장치)
+      desc: '코어 수십 개 이하, *복잡한 일을 차례로*
+
+        메모리(일반 RAM)를 크게 늘리기 쉬움
+
+        작은 모델(1~4B)·적은 사용자에 적합
+
+        운영체제·데이터 준비·서버 관리 담당'
+      color: indigo
+      ex: 경량 LLM 시험, 문서 전처리
+    - icon: ⚡
+      title: GPU (그래픽처리장치)
+      desc: '코어 수천~수만 개, *같은 계산을 동시에*
+
+        빠른 전용 메모리(GDDR7·HBM), 용량은 제한
+
+        큰 모델·여러 사용자·학습에 필수
+
+        행렬 곱셈 전용 텐서 코어 탑재'
+      color: emerald
+      ex: 사내 챗봇 서버, 모델 학습
+    note: 대부분의 AI 서버는 CPU가 전체를 관리하고 GPU가 모델 계산을 맡는 구조입니다
+
+  - file: p09-6-formula-speed.png
+    kicker: 09-6 · GPU와 CPU
+    layout: formula
+    title: '공식 카드: 생성 속도의 상한은 *대역폭 ÷ 모델 크기*'
+    subtitle: 답을 한 토큰 만들 때마다 모델 파일 전체를 한 번 읽는다고 보면 됩니다
+    say: '메모리 대역폭을 *모델 파일 크기*로 나누면 1초에 만들 수 있는 토큰 수의 상한이 나옵니다.'
+    formula: '\text{초당 토큰(상한)} \approx \frac{B}{S}'
+    labels:
+      - {sym: 'B', name: '메모리 대역폭 (GB/s)', color: indigo}
+      - {sym: 'S', name: '모델 파일 크기 (GB)', color: amber}
+    numbers: ['\frac{1792}{4.83} \approx 371', '\frac{51.8}{0.81} \approx 64', '\text{실측 22.8 (상한의 36%)}']
+    result: 'RTX 5090 + 9B 4비트 → 상한 *약 371토큰/초*'
+    code: {line: '=B2/C2', path: '엑셀 수식 (B2 대역폭 GB/s, C2 모델 파일 크기 GB)'}
+    bubbles:
+      - {who: 🐣, side: left, text: '실제로는 상한보다 느리네요?'}
+      - {who: 🦊, side: right, text: '계산·프로그램 몫이 더해져서 그래. 그래도 *장비 비교*에는 아주 쓸모 있어.'}
+    note: 한 명이 쓸 때의 대략적인 상한입니다 — 여러 명이 동시에 쓰면 연산 성능도 중요해집니다
+
+  - file: p09-6-bandwidth-chart.png
+    kicker: 09-6 · GPU와 CPU
+    layout: chart
+    kind: hbar
+    height: 520
+    title: 장비별 *메모리 대역폭* 비교
+    subtitle: 단위 GB/s · 공식 사양 기준 (CPU는 이 책 시험 서버 실측)
+    categories:
+    - H200 (데이터센터)
+    - H100 SXM (데이터센터)
+    - RTX 5090 · RTX PRO 6000
+    - RTX 5080
+    - L40S (데이터센터)
+    - Apple M5 Max
+    - RTX 5060 Ti
+    - DGX Spark
+    - 시험 서버 CPU (4코어)
+    unit: ''
+    max: 5000
+    highlight: 2
+    series:
+    - name: 대역폭
+      data:
+      - 4800
+      - 3350
+      - 1792
+      - 960
+      - 864
+      - 614
+      - 448
+      - 273
+      - 52
+      color: indigo
+    note: 같은 모델이면 *대역폭이 클수록* 답이 빨리 나옵니다 — 단, 모델이 메모리에 들어가야 합니다
+
+  - file: p09-6-gpu-tiers.png
+    kicker: 09-6 · GPU와 CPU
+    layout: cards
+    columns: 4
+    title: GPU *등급별* 한눈에 보기
+    subtitle: 메모리 용량이 *올릴 수 있는 모델 크기*를 정합니다
+    cards:
+    - icon: 🎮
+      title: 소비자용 (GeForce)
+      desc: 'RTX 5060 Ti ~ 5090
+
+        메모리 *8~32GB*
+
+        개인 PC·시험용'
+      color: blue
+      ex: 4~30B급 (4비트)
+    - icon: 🖥️
+      title: 워크스테이션
+      desc: 'RTX PRO 6000 Blackwell
+
+        메모리 *96GB* (ECC)
+
+        사내 소규모 서버'
+      color: violet
+      ex: 70B급 (4비트)
+    - icon: 🍎
+      title: 통합 메모리 PC
+      desc: 'Apple M5 Max · DGX Spark
+
+        CPU·GPU가 *128GB 공유*
+
+        큰 모델을 조용히'
+      color: teal
+      ex: 대역폭은 낮은 편
+    - icon: 🏭
+      title: 데이터센터
+      desc: 'H100·H200·B200·Rubin
+
+        GPU당 *80~288GB* HBM
+
+        여러 명·학습·대형 모델'
+      color: orange
+      ex: 수백 B급 (여러 장)
+    note: 괄호 안 모델 크기는 4비트 파일 크기와 여유분을 고려한 대략적인 예입니다
