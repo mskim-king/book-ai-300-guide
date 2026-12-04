@@ -148,3 +148,13 @@ pages:
       - book: quant
         id: 499937
         chapter: 08
+  09-4-slm-deploy:
+  - to:
+    - book: pseudonym
+      id: 507382
+      chapter: '02'
+      why: 의료데이터를 LLM에 넣을 때의 국내 서버·저장·학습 금지 기준
+    - book: ontology
+      id: 496498
+      chapter: '06'
+      why: 사내 문서를 찾아 답하게 하는 RAG 구성 방법
