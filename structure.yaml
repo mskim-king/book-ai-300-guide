@@ -113,6 +113,7 @@ chapters:
       - { slug: ranking,  title: 주요 LLM 모델 순위와 특징 (2026년 11월), tags: [동향, 모델, 비교] }
       - { slug: slm-deploy, title: "경량 LLM(sLM)으로 사내에 AI 올리기 (2026년 12월)", tags: [동향, 모델, 경량LLM, 온프레미스] }
       - { slug: national-ai, title: "국가 AI: 모두의 AI와 독자 AI 파운데이션 모델 (2026년 12월)", tags: [동향, 국가AI] }
+      - { slug: gpu-cpu, title: "AI를 위한 GPU와 CPU — GPU 종류별 성능 (2026년 12월)", tags: [동향, 하드웨어, GPU] }
 
   - id: "10"
     slug: genre-tools
