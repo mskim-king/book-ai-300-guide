@@ -111,6 +111,8 @@ chapters:
       - { slug: monthly,  title: 월간 업데이트 노트, tags: [동향] }
       - { slug: models,   title: 주요 모델 변화, tags: [동향, 모델] }
       - { slug: ranking,  title: 주요 LLM 모델 순위와 특징 (2026년 11월), tags: [동향, 모델, 비교] }
+      - { slug: slm-deploy, title: "경량 LLM(sLM)으로 사내에 AI 올리기 (2026년 12월)", tags: [동향, 모델, 경량LLM, 온프레미스] }
+      - { slug: national-ai, title: "국가 AI: 모두의 AI와 독자 AI 파운데이션 모델 (2026년 12월)", tags: [동향, 국가AI] }
 
   - id: "10"
     slug: genre-tools
