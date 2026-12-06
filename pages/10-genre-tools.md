@@ -47,6 +47,8 @@
 
 [[/TIP]]
 
+![일의 장르에 맞는 도구 고르기 — 채팅](../assets/ch10-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

@@ -4214,3 +4214,443 @@ diagrams:
     - {name: 마케터 하늘, avatar: 🐣, text: '마지막엔 AI가 다 검토해 주나요?'}
     - {name: 선배 도윤, avatar: 🦊, side: right, text: '마지막 확인(*숫자·이름·권리*)은 언제나 사람이 해.'}
     note: 내 직무와 가장 가까운 사례를 골라 그대로 따라 해 보세요
+
+  # ---------- 장 소개 만화 (이 장에서 배우는 것 미리 보기) ----------
+  - file: ch01-comic-intro.png
+    kicker: 01장 · AI 이해하기
+    layout: comic
+    columns: 2
+    title: AI는 *생각*이 아니라 *예측*으로 답한다 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🤖 📝 🔮
+      bubbles:
+      - who: 🐣
+        side: left
+        text: AI는 어떻게 답을 만들어요?
+      - who: 🦊
+        side: right
+        text: 다음에 올 말을 *예측*해서 이어 붙여. 원리를 알면 잘 쓸 수 있어. (01-1)
+      caption: 01-1 · LLM의 원리
+    - color: emerald
+      scene: ✍️ 🧮 ⚖️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럼 뭐든 맡겨도 돼요?
+      - who: 🦊
+        side: right
+        text: '*잘하는 일과 못하는 일*이 있어. 먼저 구분하자. (01-2)'
+      caption: 01-2 · 잘하는 일과 못하는 일
+    - color: teal
+      scene: 📚 ❓ 😱
+      bubbles:
+      - who: 🐣
+        side: left
+        text: AI가 없는 논문을 알려 줬어요!
+      - who: 🦊
+        side: right
+        text: 그게 *환각*이야. 그럴듯하게 지어낼 때가 있어. (01-3)
+      caption: 01-3 · 환각
+      sfx: 앗!
+    - color: amber
+      scene: 🔍 ✅ 🙋
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 어떻게 막아요?
+      - who: 🦊
+        side: right
+        text: 중요한 사실은 *원문으로 확인*하는 습관이 답이야. (01-3)
+      caption: 습관 · 검증하기
+    note: 원리를 알면 왜 어떤 요청에는 좋은 답이 나오는지 이해할 수 있습니다
+  - file: ch02-chat-intro.png
+    kicker: 02장 · 프롬프트 기본기
+    layout: chat
+    title: 같은 AI, *요청문*에 따라 다른 결과
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: AI 답이 늘 뻔해요. 제가 뭘 잘못한 거예요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 요청문, 즉 *프롬프트*에 정보가 부족해서 그래. *역할·맥락·과제·형식·예시* 5요소부터 배우자. (02-1)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '"알아서 잘 써 줘"라고 했는데요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '"알아서" 대신 분량·대상·조건을 *구체적으로* 적어. (02-2)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 첫 답이 마음에 안 들면요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 첫 결과는 초안이야. *대화로 다듬으면* 돼. (02-3)
+    note: 누구나 바로 적용할 수 있는 프롬프트 기본기를 다룹니다
+  - file: ch03-comic-intro.png
+    kicker: 03장 · 프롬프트 고급
+    layout: comic
+    columns: 2
+    title: 복잡한 일일수록 *나눠서* 시킨다 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🧠 1️⃣ 2️⃣
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 계산 문제를 자꾸 틀려요.
+      - who: 🦊
+        side: right
+        text: '*단계별로 생각*하게 하면 정확도가 올라가. (03-1)'
+      caption: 03-1 · 단계별로 생각
+    - color: emerald
+      scene: 📝 📝 📝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 분류 기준을 설명하기 어려워요.
+      - who: 🦊
+        side: right
+        text: '*예시*를 몇 개 보여 줘. (03-2)'
+      caption: 03-2 · 예시로 가르치기
+    - color: teal
+      scene: 📚 ✂️ 🔗
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 100쪽 문서랑 큰 작업은요?
+      - who: 🦊
+        side: right
+        text: '*긴 문서 다루기*, *단계를 나눠 연결*하는 법이 있어. (03-3, 03-5)'
+      caption: 03-3·03-5 · 나누고 잇기
+    - color: amber
+      scene: 🔍 📊 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 결과를 믿고 쓰려면요?
+      - who: 🦊
+        side: right
+        text: '*스스로 검토*하게 하고, 표·JSON처럼 *정해진 형식*으로 받아. (03-4, 03-6)'
+      caption: 03-4·03-6 · 검토와 형식
+      sfx: 완성!
+    note: 복잡한 과제에서 정확도와 품질을 끌어올리는 기법입니다
+  - file: ch04-chat-intro.png
+    kicker: 04장 · 업무별 프롬프트 레시피
+    layout: chat
+    title: 복사해서 *바로 쓰는* 레시피
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 프롬프트를 매번 새로 쓰기 힘들어요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 업무별 *레시피*를 복사해서 빈칸만 채워 써. 보고서·이메일·요약부터 있어. (04-1, 04-2)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 기획이나 데이터 분석도 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*기획·아이디어, 데이터 분석, 번역·교정, 코딩*까지 있어. (04-3~04-6)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 처음 보는 분야 공부에도 써요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 응. *새 분야 빠르게 공부하기* 레시피도 있어. 쓰다가 내 업무에 맞게 고쳐서 *나만의 레시피북*을 만들어. (04-7)
+    note: 레시피마다 입력·결과 예시가 있어 어떤 결과가 나오는지 미리 볼 수 있습니다
+  - file: ch05-comic-intro.png
+    kicker: 05장 · AI 도구 지도
+    layout: comic
+    columns: 2
+    title: 도구는 *이름이 아니라 유형*으로 고른다 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🧰 ❓ 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: AI 도구가 너무 많아요. 뭘 써요?
+      - who: 🦊
+        side: right
+        text: 이름은 자주 바뀌니까 *유형*으로 나눠서 보자.
+      caption: 시작 · 유형으로 보기
+    - color: emerald
+      scene: 💬 🔎 📒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 어떤 유형이 있어요?
+      - who: 🦊
+        side: right
+        text: '*대화형, 검색·리서치, 문서·노트* AI가 기본이야. (05-1~05-3)'
+      caption: 05-1~05-3 · 기본 유형
+    - color: teal
+      scene: 💻 🎨 ⚙️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 코드나 이미지는요?
+      - who: 🦊
+        side: right
+        text: '*코딩 AI, 이미지·영상·음성 AI, 업무 자동화 도구*도 있어. (05-4~05-6)'
+      caption: 05-4~05-6 · 만들기와 자동화
+    - color: amber
+      scene: 🎯 🗺️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 결국 어떻게 골라요?
+      - who: 🦊
+        side: right
+        text: '*목적*부터 정하고 그에 맞는 유형을 골라. (05-7)'
+      caption: 05-7 · 목적별 고르기
+      sfx: 선택!
+    note: 도구 이름은 바뀌어도 유형으로 고르는 기준은 오래갑니다
+  - file: ch06-chat-intro.png
+    kicker: 06장 · 도구 조합 워크플로
+    layout: chat
+    title: 도구를 *이어 붙이면* 한 번에 끝
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 찾고, 정리하고, 글 쓰는 걸 따로 하니까 오래 걸려요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 도구를 이어 붙인 *워크플로*를 쓰자. *리서치 → 정리 → 발행* 흐름부터. (06-1)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 회의가 끝나면 정리할 게 많아요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*회의 녹음 → 요약 → 할 일 정리*도 한 흐름으로 묶을 수 있어. (06-3)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 실제로 이렇게 일하는 사례가 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 이 시리즈를 *AI와 함께 만든 과정*을 그대로 공개했어. (06-2)
+    note: 여러 AI 도구를 단계별로 이어 쓰는 방법을 따라 해 봅니다
+  - file: ch07-comic-intro.png
+    kicker: 07장 · AI 에이전트와 자동화
+    layout: comic
+    columns: 2
+    title: 묻고 답하던 AI가 *일을 해 주는* AI로 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🤖 🗺️ 🔧
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 에이전트는 챗봇이랑 뭐가 달라요?
+      - who: 🦊
+        side: right
+        text: 목표를 받으면 *스스로 계획하고 도구를 써서* 여러 단계를 처리해. (07-1)
+      caption: 07-1 · AI 에이전트란
+    - color: emerald
+      scene: 🔌 🧩 🔗
+      bubbles:
+      - who: 🐣
+        side: left
+        text: AI가 다른 도구는 어떻게 써요?
+      - who: 🦊
+        side: right
+        text: '*MCP*라는 표준으로 AI와 도구를 이어. (07-2)'
+      caption: 07-2 · MCP
+    - color: teal
+      scene: 🔁 📋 ⏰
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 매주 하는 반복 업무도 맡길 수 있어요?
+      - who: 🦊
+        side: right
+        text: '*반복 업무 자동화*를 설계하는 순서가 있어. (07-3)'
+      caption: 07-3 · 자동화 설계
+    - color: amber
+      scene: 🛑 👀 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 다 맡기고 잊어도 되죠?
+      - who: 🦊
+        side: right
+        text: 아니. *안전하게* 범위를 정하고 결과는 사람이 확인해.
+      caption: 원칙 · 사람이 확인
+      sfx: 안전!
+    note: 반복 업무를 골라 안전하게 자동화하는 순서를 익힙니다
+  - file: ch08-chat-intro.png
+    kicker: 08장 · 안전하게 쓰기
+    layout: chat
+    title: AI에 넣기 전, *한 번 더* 생각하기
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 고객 명단을 AI에 넣어서 정리해도 돼요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 잠깐! *개인정보와 기밀*은 그대로 넣으면 안 돼. 바꿔 넣는 방법이 있어. (08-1)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: AI가 만든 이미지랑 글은 마음대로 써도 돼요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*저작권과 출처 표기*를 확인해야 해. 위험이 큰 요청도 있어. (08-2)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 보내기 전에 뭘 확인해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*결과 검증 체크리스트*를 한 번 훑고 보내. (08-3)'
+    note: 개인정보·보안·저작권을 지키며 AI를 쓰는 법입니다
+  - file: ch09-comic-intro.png
+    kicker: 09장 · 최신 동향
+    layout: comic
+    columns: 2
+    title: 빨리 변하는 AI, *한곳에서* 따라가기 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📰 🗓️ 📝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 매일 새 소식이 쏟아져요.
+      - who: 🦊
+        side: right
+        text: '*한 달에 한 번* 정리하는 루틴이면 충분해. (09-1)'
+      caption: 09-1 · 월간 업데이트
+    - color: emerald
+      scene: 🏆 🤖 🧪
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 새 모델이 나오면 바로 바꿔요?
+      - who: 🦊
+        side: right
+        text: '*내 업무 시험 세트*로 비교하고 순위표는 날짜를 보고 읽어. (09-2, 09-3)'
+      caption: 09-2·09-3 · 모델 변화와 순위
+    - color: teal
+      scene: 🏢 🇰🇷 🧩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 회사 안에 작은 AI를 둘 수도 있어요?
+      - who: 🦊
+        side: right
+        text: '*경량 LLM*을 사내에 올리는 법과 *국가 AI* 소식도 정리했어. (09-4, 09-5)'
+      caption: 09-4·09-5 · 경량 LLM과 국가 AI
+    - color: amber
+      scene: 🖥️ ⚡ 📏
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 장비는 뭘 사야 해요?
+      - who: 🦊
+        side: right
+        text: '*GPU와 CPU의 차이*와 메모리·대역폭부터 보자. (09-6)'
+      caption: 09-6 · GPU와 CPU
+      sfx: 최신!
+    note: 이 장은 매달 갱신합니다 — 페이지마다 최종 확인 날짜를 확인하세요
+  - file: ch10-chat-intro.png
+    kicker: 10장 · 장르별 AI 도구와 활용 사례
+    layout: chat
+    title: 일의 *장르*에 맞는 도구 고르기
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 문서, 발표, 영상… 일마다 쓰는 AI가 달라요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 응. *문서·오피스, 프레젠테이션, 영상, 음성·음악* AI의 특징이 달라. (10-1~10-4)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 회의록이랑 번역은요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*회의·받아쓰기, 번역* AI도 따로 정리했어. Claude로 발표 자료 만드는 법도 있어. (10-5, 10-6, 10-8, 10-9)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 제 직무에는 뭘 조합해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*직무별 도구 조합 사례*에서 가장 가까운 걸 골라 따라 해 봐. (10-7)'
+    note: 도구 순위는 빨리 바뀌니 목적에 맞게 직접 시험해 보고 고르세요
+  - file: ch90-comic-intro.png
+    kicker: 90 · 부록
+    layout: comic
+    columns: 2
+    title: 막힐 때 바로 펼치는 *부록* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📋 ✍️ ⏱️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 자주 쓰는 프롬프트를 모아 보고 싶어요.
+      - who: 🦊
+        side: right
+        text: '*프롬프트 템플릿 모음*에 있어. (90-1)'
+      caption: 90-1 · 템플릿
+    - color: emerald
+      scene: 🧰 📊 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 도구를 한눈에 비교하고 싶어요.
+      - who: 🦊
+        side: right
+        text: '*AI 도구 비교표*를 봐. (90-2)'
+      caption: 90-2 · 도구 비교표
+    - color: teal
+      scene: 📖 ❓ 💡
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 토큰, 환각… 용어가 헷갈려요.
+      - who: 🦊
+        side: right
+        text: '*용어집*에서 바로 찾아. (90-3)'
+      caption: 90-3 · 용어집
+    - color: amber
+      scene: 📚 🔖 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 본문 읽다 막히면요?
+      - who: 🦊
+        side: right
+        text: 부록부터 펼쳐 보고 *해당 장*으로 돌아가.
+      caption: 활용 · 필요할 때 펼치기
+    note: 본문을 읽다가 막히면 부록부터 펼쳐 보세요
