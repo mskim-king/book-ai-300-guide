@@ -18,6 +18,8 @@
 - **PowerPoint Copilot / Google Slides + Gemini**: 회사가 이미 쓰는 오피스 안에서 작업할 때 자연스럽습니다.
 - 어떤 도구든 **내용(메시지)은 사람이 정하고**, AI는 구성과 디자인 초안을 맡기는 것이 좋습니다.
 
+![발표 자료, 메시지는 사람이 디자인은 AI가 — 만화](../assets/p10-2-comic-presentation.png)
+
 ## 도구별 특징
 
 | 도구 | 강점 | 잘 맞는 경우 |
