@@ -3723,3 +3723,494 @@ diagrams:
       color: orange
       ex: 수백 B급 (여러 장)
     note: 괄호 안 모델 크기는 4비트 파일 크기와 여유분을 고려한 대략적인 예입니다
+
+  # ---------- 만화형 그림 보강 (I2 20개 페이지) ----------
+  - file: p02-1-comic-elements.png
+    kicker: 02-1 · 프롬프트 5요소
+    layout: comic
+    columns: 2
+    title: '"보고서 써 줘"가 *엉뚱한 답*이 된 이유 — 4컷'
+    subtitle: 빠진 요소를 하나씩 채우면 답이 달라집니다 (가상의 장면)
+    panels:
+    - color: red
+      scene: 💬 🤖 📄
+      bubbles:
+      - {who: 🐣, side: left, text: '"보고서 써 줘"라고 했더니 너무 일반적인 글이 나왔어요.'}
+      - {who: 🦊, side: right, text: 'AI는 네 상황을 몰라. *정보가 부족한 요청*이었던 거야.'}
+      caption: 문제 · 정보가 부족한 요청
+    - color: indigo
+      scene: 🎭 🧭 🎯
+      bubbles:
+      - {who: 🐣, side: left, text: '그럼 뭘 알려 줘야 해요?'}
+      - {who: 🦊, side: right, text: '*역할·맥락·과제* 먼저. 누구 관점인지, 어떤 상황인지, 무엇을 할지.'}
+      caption: 요소 1~3 · 역할·맥락·과제
+    - color: teal
+      scene: 📐 🧩 ✨
+      bubbles:
+      - {who: 🐣, side: left, text: '형식이랑 예시도요?'}
+      - {who: 🦊, side: right, text: '응. "표 3줄", "이런 느낌으로"처럼 *형식·예시*까지 주면 거의 한 번에 맞아.'}
+      caption: 요소 4~5 · 형식·예시
+    - color: emerald
+      sfx: 딱 맞네!
+      scene: ✅ 📈 🙂
+      bubbles:
+      - {who: 🐣, side: left, text: '매번 다섯 개를 다 써야 해요?'}
+      - {who: 🦊, side: right, text: '아니. 결과가 아쉬울 때 *빠진 요소*만 하나씩 채우면 돼.'}
+      caption: 요령 · 아쉬울 때 하나씩 채우기
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p02-3-chat-iterate.png
+    kicker: 02-3 · 대화로 결과 다듬기
+    layout: chat
+    title: 첫 결과는 *초안*입니다
+    subtitle: 피드백을 콕 집어 주는 신입의 채팅 (가상의 대화)
+    chat_title: 💬 AI와의 대화
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '음… 별로예요. 다시 써 주세요.'}
+    - {name: AI, avatar: 🤖, side: right, text: '어떤 부분을 바꿀까요? 전체를 새로 쓰면 좋았던 부분도 바뀔 수 있습니다.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '구성은 좋아요. *2번 문단만* 숫자를 넣어 더 짧게 바꿔 주세요.'}
+    - {name: AI, avatar: 🤖, side: right, text: '2번 문단만 수정했습니다. 나머지는 그대로 두었습니다.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '대화가 길어져서 헷갈리네요. *지금까지 결정한 것*을 정리해 줘요.'}
+    - {name: AI, avatar: 🤖, side: right, text: '정리했습니다. 이 요약을 새 대화에 붙여 이어 가면 깔끔합니다.'}
+    note: 마음에 드는 것과 아쉬운 것을 구체적으로 말하면 좋은 부분은 지키고 고칠 부분만 바뀝니다
+
+  - file: p03-2-comic-fewshot.png
+    kicker: 03-2 · 예시로 가르치기
+    layout: comic
+    columns: 2
+    title: 설명 열 줄보다 *견본 세 개* — 4컷
+    subtitle: 퓨샷 프롬프트를 처음 써 보는 장면 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📮 🗂️ 😵
+      bubbles:
+      - {who: 🐣, side: left, text: '고객 문의를 분류해 달랬더니 기준이 매번 달라요.'}
+      - {who: 🦊, side: right, text: '말로 설명하기 어려운 기준은 *예시*로 보여 주는 게 빨라.'}
+      caption: 문제 · 말로 하기 어려운 기준
+    - color: indigo
+      scene: 📝 📝 📝
+      bubbles:
+      - {who: 🐣, side: left, text: '예시는 몇 개나 줘요?'}
+      - {who: 🦊, side: right, text: '*2~5개*면 충분해. 대신 서로 다른 종류로 골라야 해.'}
+      caption: 개수 · 견본 2~5개
+    - color: red
+      scene: 🔁 🔁 🔁
+      bubbles:
+      - {who: 🐣, side: left, text: '비슷한 예시만 줬더니 다 그 모양으로 나와요.'}
+      - {who: 🦊, side: right, text: '그래서 *다양하게* 골라야 해. AI는 예시 모양을 그대로 따라 하거든.'}
+      caption: 주의 · 비슷한 예시만 주면 안 됨
+    - color: emerald
+      sfx: 정확!
+      scene: ⚖️ ✅ 📊
+      bubbles:
+      - {who: 🐣, side: left, text: '애매한 문의도 예시에 넣어 봤어요.'}
+      - {who: 🦊, side: right, text: '좋아. *경계 사례*를 넣으면 분류 정확도가 크게 올라가.'}
+      caption: 요령 · 경계 사례 넣기
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p03-4-chat-review.png
+    kicker: 03-4 · 스스로 검토하게 하기
+    layout: chat
+    title: '"괜찮아?" 대신 *"문제점 3가지"*'
+    subtitle: AI에게 검토자 역할을 맡기는 채팅 (가상의 대화)
+    chat_title: 💬 AI와의 대화
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '방금 쓴 제안서 괜찮아?'}
+    - {name: AI, avatar: 🤖, side: right, text: '전반적으로 잘 작성되었습니다.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '그럼 *깐깐한 심사위원* 입장에서 문제점 3가지를 찾아 줘.'}
+    - {name: AI, avatar: 🤖, side: right, text: '1) 예산 근거 부족 2) 일정이 겹침 3) 성과 지표가 모호함 — 이렇게 보입니다.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '고쳐 줘. 그리고 *사실 확인이 필요한 문장*은 표시해 줘.'}
+    - {name: AI, avatar: 🤖, side: right, text: '수정했고, 확인이 필요한 숫자 2곳에 [확인 필요]를 붙였습니다.'}
+    note: 검토 기준을 구체적으로 주면 효과가 큽니다 — 그래도 사실 확인은 사람이 합니다
+
+  - file: p03-6-comic-structured.png
+    kicker: 03-6 · 구조화된 출력
+    layout: comic
+    columns: 2
+    title: 매번 모양이 다른 답, *형식*을 정하면 끝 — 4컷
+    subtitle: 결과를 엑셀과 프로그램에 붙이는 장면 (가상의 장면)
+    panels:
+    - color: red
+      scene: 📃 📃 😩
+      bubbles:
+      - {who: 🐣, side: left, text: '제품 리뷰 50개를 정리하는데 답 모양이 매번 달라요.'}
+      - {who: 🦊, side: right, text: '결과의 *형식을 먼저 정해* 주면 같은 모양으로 받을 수 있어.'}
+      caption: 문제 · 매번 다른 모양
+    - color: indigo
+      scene: 📊 👀 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '사람이 볼 거면요?'}
+      - {who: 🦊, side: right, text: '*표*로 받아. 칸 이름을 정해 주면 엑셀에 바로 붙일 수 있어.'}
+      caption: 사람이 볼 결과 · 표
+    - color: teal
+      scene: '{ } 🔌 ⚙️'
+      bubbles:
+      - {who: 🐣, side: left, text: '자동화 프로그램에 넘길 거면요?'}
+      - {who: 🦊, side: right, text: '그땐 *JSON*. 프로그램이 읽기 쉬운 형식이야.'}
+      caption: 프로그램이 쓸 결과 · JSON
+    - color: emerald
+      sfx: 고정!
+      scene: 🔒 🏷️ 📋
+      bubbles:
+      - {who: 🐣, side: left, text: '감정 칸에 "좋음", "긍정"이 섞여 나와요.'}
+      - {who: 🦊, side: right, text: '칸마다 *허용하는 값*을 정해. "긍정·중립·부정 중 하나"처럼.'}
+      caption: 요령 · 허용 값 정하기
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p04-2-chat-summary.png
+    kicker: 04-2 · 문서·회의 요약
+    layout: chat
+    title: 같은 문서, *읽는 사람*에 따라 다른 요약
+    subtitle: 요약을 요청하는 팀원과 선배의 채팅 (가상의 대화)
+    chat_title: 💬 기획팀 단톡방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '30쪽 보고서를 AI로 요약했는데 팀장님이 너무 길대요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '요약은 *누가 읽는지*를 먼저 알려 줘야 해. 팀장님은 결론과 결정할 것만 궁금하시거든.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '"팀장 보고용, 결론 3줄과 결정 필요 사항"으로 다시 요청할게요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '좋아. 회의록이면 *결정 사항·할 일·담당자·기한*으로 나눠 달라고 해.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '숫자랑 이름은요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '그건 꼭 *원문과 대조*해. 요약에서 가장 잘 틀리는 부분이야.'}
+    note: 독자와 용도를 정하면 같은 문서도 알맞은 길이와 구성으로 요약됩니다
+
+  - file: p04-3-comic-planning.png
+    kicker: 04-3 · 기획·아이디어 발상
+    layout: comic
+    columns: 2
+    title: 아이디어는 *넓게 펼치고* 그다음 좁힌다 — 4컷
+    subtitle: AI와 함께 기획 회의를 준비하는 장면 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 💡 ❓ 😶
+      bubbles:
+      - {who: 🐣, side: left, text: '신규 이벤트 아이디어를 하나 달랬더니 뻔한 게 나와요.'}
+      - {who: 🦊, side: right, text: '처음부터 하나를 고르게 하지 말고 *먼저 많이* 뽑게 해.'}
+      caption: 문제 · 처음부터 하나만 요청
+    - color: indigo
+      sfx: 20개!
+      scene: 💡 💡 💡
+      bubbles:
+      - {who: 🐣, side: left, text: '20개 뽑아 달라고 했더니 엉뚱한 것도 섞였어요.'}
+      - {who: 🦊, side: right, text: '그게 *발산* 단계야. 엉뚱한 것도 일단 다 펼쳐 둬.'}
+      caption: 1단계 · 발산
+    - color: teal
+      scene: ⚖️ 📋 🔍
+      bubbles:
+      - {who: 🐣, side: left, text: '이제 어떻게 골라요?'}
+      - {who: 🦊, side: right, text: '예산·기간·효과 같은 *기준*을 주고 점수를 매기게 해. 그게 수렴이야.'}
+      caption: 2단계 · 수렴
+    - color: emerald
+      scene: 🏆 👥 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI가 1등으로 뽑은 걸로 정하면 되죠?'}
+      - {who: 🦊, side: right, text: '최종 결정은 *우리가* 해. AI는 후보와 근거를 정리해 주는 역할이야.'}
+      caption: 마무리 · 결정은 사람이
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p04-5-chat-translation.png
+    kicker: 04-5 · 번역·교정
+    layout: chat
+    title: 번역 품질은 *맥락*이 결정합니다
+    subtitle: 해외 거래처 메일을 번역하는 채팅 (가상의 대화)
+    chat_title: 💬 해외영업팀 단톡방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '거래처 메일을 그냥 번역했더니 말투가 너무 딱딱하대요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '*누구에게, 어떤 상황*인지 알려 줘. "오래 거래한 파트너에게 납기 지연을 사과하는 메일"처럼.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '제품명이 이상하게 번역되는 것도 있어요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '고유명사와 회사 용어는 *번역하지 말 목록*으로 따로 줘.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '숫자랑 날짜는 제가 다시 볼게요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '맞아. 금액·날짜·단위는 *원문과 꼭 대조*해.'}
+    note: 대상·상황·용어를 함께 주면 번역이 자연스러워지고 실수가 줄어듭니다
+
+  - file: p04-7-comic-learning.png
+    kicker: 04-7 · 새 분야 빠르게 공부하기
+    layout: comic
+    columns: 2
+    title: AI를 *개인 과외 선생님*으로 — 4컷
+    subtitle: 처음 보는 분야를 일주일 안에 익혀야 하는 장면 (가상의 장면)
+    panels:
+    - color: red
+      scene: 📚 😵 ⏰
+      bubbles:
+      - {who: 🐣, side: left, text: '다음 주까지 ESG 보고서를 이해해야 해요. 어디서부터 보죠?'}
+      - {who: 🦊, side: right, text: '먼저 AI에게 *학습 지도*를 만들어 달라고 해. 큰 그림부터.'}
+      caption: 시작 · 학습 지도부터
+    - color: indigo
+      scene: 🗺️ 1️⃣ 2️⃣
+      bubbles:
+      - {who: 🐣, side: left, text: '핵심 개념 7개랑 공부 순서가 나왔어요.'}
+      - {who: 🦊, side: right, text: '좋아. 이제 하나씩 *내 수준에 맞춰* 설명해 달라고 해.'}
+      caption: 순서 · 개념을 하나씩
+    - color: teal
+      sfx: 퀴즈!
+      scene: ❓ ✏️ 🙋
+      bubbles:
+      - {who: 🐣, side: left, text: '읽기만 하니까 금방 잊어버려요.'}
+      - {who: 🦊, side: right, text: '*퀴즈를 내 달라고* 해. 틀린 걸 다시 설명받으면 오래 남아.'}
+      caption: 확인 · 퀴즈로 점검
+    - color: emerald
+      scene: 📖 🔗 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI 설명을 그대로 믿어도 돼요?'}
+      - {who: 🦊, side: right, text: '중요한 내용은 *공식 자료*로 확인해. AI는 길잡이, 확인은 원문으로.'}
+      caption: 주의 · 원문으로 확인
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p06-2-chat-series.png
+    kicker: 06-2 · 이 시리즈를 AI로 만든 과정
+    layout: chat
+    title: 책 한 권, *사람과 AI*가 나눠 맡았습니다
+    subtitle: 이 책을 만든 과정을 묻는 독자와 저자의 채팅 (가상의 대화)
+    chat_title: 💬 독자 질문방
+    messages:
+    - {name: 독자, avatar: 🐣, text: '이 책을 AI가 다 쓴 거예요?'}
+    - {name: 저자, avatar: 🦊, side: right, text: '아니요. 사람은 *방향·판단·확인*을, AI는 초안·구조화·반복 작업을 맡았어요.'}
+    - {name: 독자, avatar: 🐣, text: '목차가 바뀌면 페이지를 일일이 고치나요?'}
+    - {name: 저자, avatar: 🦊, side: right, text: '목차 파일 하나를 고치면 페이지와 목차가 *자동으로* 만들어지게 했어요.'}
+    - {name: 독자, avatar: 🐣, text: '틀린 내용은 어떻게 걸러요?'}
+    - {name: 저자, avatar: 🦊, side: right, text: '모든 원고는 GitHub에서 관리하고, *사람이 검토해 merge*해야 위키독스에 공개돼요.'}
+    note: 보고서·매뉴얼처럼 여러 페이지로 된 문서에도 같은 방법을 응용할 수 있습니다
+
+  - file: p09-1-comic-monthly.png
+    kicker: 09-1 · 월간 업데이트 노트
+    layout: comic
+    columns: 2
+    title: 쏟아지는 AI 소식, *한 달에 한 번*만 — 4컷
+    subtitle: 새 기능 소식에 지친 신입과 선배 (가상의 장면)
+    panels:
+    - color: red
+      scene: 📰 📰 😵‍💫
+      bubbles:
+      - {who: 🐣, side: left, text: '매일 새 AI 기능이 나와요. 다 따라가야 하나요?'}
+      - {who: 🦊, side: right, text: '아니. *한 달에 한 번*, 내 업무에 의미 있는 것만 보면 돼.'}
+      caption: 문제 · 소식이 너무 많음
+    - color: indigo
+      scene: 🧺 🧪 📝
+      bubbles:
+      - {who: 🐣, side: left, text: '어떤 순서로 해요?'}
+      - {who: 🦊, side: right, text: '*모으기 → 시험하기 → 기록하기 → 바꾸기*. 이 네 단계야.'}
+      caption: 루틴 · 4단계
+    - color: teal
+      sfx: 시험!
+      scene: 🔬 📋 ⚖️
+      bubbles:
+      - {who: 🐣, side: left, text: '새 기능이 좋다는 기사를 봤어요. 바로 쓸까요?'}
+      - {who: 🦊, side: right, text: '먼저 *내 업무 프롬프트*로 직접 시험해 보고 나서 도입해.'}
+      caption: 원칙 · 시험한 뒤 도입
+    - color: emerald
+      scene: 📒 🔄 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '이 책도 그렇게 하나요?'}
+      - {who: 🦊, side: right, text: '응. 매달 이 페이지를 갱신하고 *바뀐 내용을 해당 장에* 반영해.'}
+      caption: 이 책 · 매달 갱신
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p09-2-chat-models.png
+    kicker: 09-2 · 주요 모델 변화
+    layout: chat
+    title: 새 모델이 나오면 *바로 바꿀까*?
+    subtitle: 모델 교체를 고민하는 팀원과 선배의 채팅 (가상의 대화)
+    chat_title: 💬 AI 도입 TF 방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '새 모델이 나왔대요! 우리도 바로 바꿔요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '잠깐. 먼저 *내 업무 시험 세트*로 지금 모델과 비교해 보자.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '시험 세트가 뭐예요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '우리가 실제로 하는 일 예시 10~20개와 기대하는 답이야. 같은 문제로 비교해야 공정하지.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '빠른 모델이랑 깊이 생각하는 모델 중엔요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '일에 따라 달라. 모델 이름보다 *내 일에서 내는 결과*가 기준이야.'}
+    note: 새 모델은 시험 세트로 비교한 뒤에 바꾸고, 결과를 기록해 둡니다
+
+  - file: p09-3-comic-ranking.png
+    kicker: 09-3 · LLM 순위와 특징
+    layout: comic
+    columns: 2
+    title: 순위표 1위가 *내 업무 1위*는 아니다 — 4컷
+    subtitle: 순위표를 처음 본 신입과 선배 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🏆 📊 🤔
+      bubbles:
+      - {who: 🐣, side: left, text: '순위표마다 1위가 달라요. 뭘 믿어요?'}
+      - {who: 🦊, side: right, text: '*평가 방법*이 달라서 그래. 사람 투표 순위와 시험 점수 순위는 다른 걸 재.'}
+      caption: 순위 · 평가 방법이 다름
+    - color: amber
+      scene: 👑 ☕ ⚖️
+      bubbles:
+      - {who: 🐣, side: left, text: '그럼 제일 비싼 최상위 모델만 쓰면 되죠?'}
+      - {who: 🦊, side: right, text: '대부분 일은 *일상용 모델*로 충분해. 어렵고 긴 작업에만 최상위 모델을 써.'}
+      caption: 선택 · 최상위 + 일상용
+    - color: teal
+      scene: 🏢 🔌 🧪
+      bubbles:
+      - {who: 🐣, side: left, text: '고르는 순서가 있어요?'}
+      - {who: 🦊, side: right, text: '*회사 허용 여부 → 도구 연동 → 시험 세트 → 비용* 순서로 봐.'}
+      caption: 순서 · 4단계로 고르기
+    - color: emerald
+      sfx: 스냅숏!
+      scene: 📸 📅 🔄
+      bubbles:
+      - {who: 🐣, side: left, text: '이 순위는 계속 맞는 거예요?'}
+      - {who: 🦊, side: right, text: '몇 주면 바뀌어. 이 페이지는 *그 시점의 스냅숏*이니까 날짜를 꼭 봐.'}
+      caption: 주의 · 날짜를 확인
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p10-1-chat-office.png
+    kicker: 10-1 · 문서·오피스 AI
+    layout: chat
+    title: 창을 옮기지 않고 *문서 안에서* AI를
+    subtitle: 오피스 AI 도입을 고민하는 팀원과 선배의 채팅 (가상의 대화)
+    chat_title: 💬 경영지원팀 단톡방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '엑셀 정리하다가 챗봇 창에 복사해 넣고, 다시 붙이고… 너무 번거로워요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '오피스 AI는 *작업하던 문서 안에서* 바로 쓸 수 있어. 그게 가장 큰 장점이야.'}
+    - {name: 신입 하늘, avatar: 🐣, text: 'Copilot, Gemini, Notion AI 중에 뭐가 좋아요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '회사가 *이미 쓰는 오피스 제품*에 맞추는 게 가장 자연스러워.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '무료로 쓸 수 있어요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '대부분 *유료 라이선스*가 필요해. 회사 계정 정책부터 확인하자.'}
+    note: 도구 선택보다 먼저 회사의 오피스 환경과 라이선스 정책을 확인합니다
+
+  - file: p10-2-comic-presentation.png
+    kicker: 10-2 · 프레젠테이션·디자인 AI
+    layout: comic
+    columns: 2
+    title: 발표 자료, *메시지는 사람이* 디자인은 AI가 — 4컷
+    subtitle: 내일 발표를 앞둔 신입과 선배 (가상의 장면)
+    panels:
+    - color: red
+      scene: 🖥️ ⏰ 😰
+      bubbles:
+      - {who: 🐣, side: left, text: '내일 발표인데 슬라이드를 하나도 못 만들었어요.'}
+      - {who: 🦊, side: right, text: '가장 오래 걸리는 게 *구성 잡기와 디자인*이지. 거기에 AI를 써 보자.'}
+      caption: 문제 · 구성과 디자인
+    - color: indigo
+      sfx: 초안!
+      scene: 📄 ➡️ 🎨
+      bubbles:
+      - {who: 🐣, side: left, text: '문서를 넣었더니 슬라이드 초안이 디자인까지 나왔어요!'}
+      - {who: 🦊, side: right, text: '프레젠테이션 AI는 *초안*을 빨리 만들어 줘. 여기서부터가 진짜 작업이야.'}
+      caption: 활용 · 초안 만들기
+    - color: amber
+      scene: 🎯 ✂️ 🗣️
+      bubbles:
+      - {who: 🐣, side: left, text: '슬라이드는 예쁜데 하고 싶은 말이 잘 안 보여요.'}
+      - {who: 🦊, side: right, text: '그래서 *핵심 메시지는 사람이* 정해. 장마다 한 문장으로 먼저 적어 봐.'}
+      caption: 원칙 · 메시지는 사람이
+    - color: emerald
+      scene: 🏢 🧩 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '회사 양식으로 해야 하는데요?'}
+      - {who: 🦊, side: right, text: '회사 오피스 안의 AI를 쓰거나, *양식에 맞춰* 마지막 정리는 직접 해.'}
+      caption: 마무리 · 회사 양식 맞추기
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p10-3-chat-video.png
+    kicker: 10-3 · 영상 생성·편집 AI
+    layout: chat
+    title: 촬영 없이 *영상 만들기*, 무엇부터?
+    subtitle: 교육 영상을 맡은 팀원과 선배의 채팅 (가상의 대화)
+    chat_title: 💬 홍보팀 단톡방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '제품 사용법 영상을 만들어야 하는데 촬영 장비가 없어요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '영상 AI는 크게 두 가지야. 글·이미지로 *장면을 만드는 것*과 *아바타가 말하는 것*.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '사용법 안내면 아바타가 설명하는 게 낫겠네요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '맞아. 원고만 잘 쓰면 가상 발표자가 읽어 줘.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '어떤 도구가 제일 좋아요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '영상 AI는 순위가 *특히 빨리* 바뀌어. 목적에 맞게 두세 개 *시험해 보고* 골라.'}
+    note: 사람 얼굴·목소리·음악이 들어가면 권리와 동의도 함께 확인합니다
+
+  - file: p10-4-comic-audio.png
+    kicker: 10-4 · 음성·음악 AI
+    layout: comic
+    columns: 2
+    title: 목소리와 음악도 AI로, *권리 확인*은 필수 — 4컷
+    subtitle: 사내 오디오 브리핑을 만드는 장면 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 📝 🔊 🎧
+      bubbles:
+      - {who: 🐣, side: left, text: '사내 소식지를 오디오로도 들려주고 싶어요.'}
+      - {who: 🦊, side: right, text: '*음성 생성(TTS)*을 쓰면 원고를 사람 같은 목소리로 읽어 줘.'}
+      caption: 음성 · 원고를 목소리로
+    - color: teal
+      sfx: ♪
+      scene: 🎵 🎹 🎶
+      bubbles:
+      - {who: 🐣, side: left, text: '배경 음악도 만들 수 있어요?'}
+      - {who: 🦊, side: right, text: '음악 AI에 *분위기·장르*를 주면 곡을 만들어 줘.'}
+      caption: 음악 · 분위기로 작곡
+    - color: red
+      scene: 📜 💰 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '그럼 유튜브 홍보 영상에 바로 써도 되죠?'}
+      - {who: 🦊, side: right, text: '잠깐! 음악 AI는 *상업적 이용 권리*가 요금제마다 달라. 약관부터 봐.'}
+      caption: 주의 · 요금제별 권리
+    - color: emerald
+      scene: 🗣️ ✅ 📋
+      bubbles:
+      - {who: 🐣, side: left, text: '동료 목소리를 따라 만들어도 돼요?'}
+      - {who: 🦊, side: right, text: '본인 *동의* 없이는 안 돼. 실제 사람 목소리는 특히 조심해야 해.'}
+      caption: 주의 · 목소리는 동의 먼저
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p10-5-chat-meeting.png
+    kicker: 10-5 · 회의·받아쓰기 AI
+    layout: chat
+    title: 회의록, *녹음 동의*부터 시작합니다
+    subtitle: 회의 받아쓰기 AI를 처음 쓰는 채팅 (가상의 대화)
+    chat_title: 💬 프로젝트팀 단톡방
+    messages:
+    - {name: 신입 하늘, avatar: 🐣, text: '회의록 쓰느라 매번 한 시간씩 걸려요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '받아쓰기 AI를 써 봐. 녹음해서 *글로 받아 적고, 요약하고, 할 일*까지 뽑아 줘.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '한국어 회의가 대부분인데 어떤 걸 써요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '한국어가 중심이면 한국어 인식에 강한 도구를 먼저 시험해 봐.'}
+    - {name: 신입 하늘, avatar: 🐣, text: '그냥 켜 두면 되죠?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '참석자 *녹음 동의*가 먼저야. 끝나면 *이름·숫자*는 꼭 다시 확인하고.'}
+    note: 사람 이름과 숫자는 받아쓰기에서 가장 자주 틀리는 부분입니다
+
+  - file: p10-6-comic-translation.png
+    kicker: 10-6 · 번역 AI
+    layout: comic
+    columns: 2
+    title: 번역 도구도 *쓰임새*에 따라 고릅니다 — 4컷
+    subtitle: 해외 출장을 준비하는 장면 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 📑 🔤 📘
+      bubbles:
+      - {who: 🐣, side: left, text: '계약서 초안을 파일째 번역해야 해요.'}
+      - {who: 🦊, side: right, text: '문서 파일 번역과 *용어집* 기능이 있는 전용 도구가 편해.'}
+      caption: 문서 · 파일 번역과 용어집
+    - color: emerald
+      scene: 🍜 📷 🗺️
+      bubbles:
+      - {who: 🐣, side: left, text: '출장지 식당 메뉴판은요?'}
+      - {who: 🦊, side: right, text: '사진을 찍으면 바로 번역해 주는 *이미지·카메라 번역*이 좋아.'}
+      caption: 여행 · 카메라 번역
+    - color: teal
+      scene: 💬 🎭 ✉️
+      bubbles:
+      - {who: 🐣, side: left, text: '거래처에 보낼 사과 메일은 말투가 중요한데요?'}
+      - {who: 🦊, side: right, text: '그럴 땐 *대화형 AI*에 대상·말투를 지정해서 맞춤 번역해.'}
+      caption: 맞춤 · 대화형 AI
+    - color: red
+      sfx: 확인!
+      scene: 🔢 📅 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '번역 결과는 그대로 보내도 돼요?'}
+      - {who: 🦊, side: right, text: '*숫자·날짜·고유명사*는 원문과 대조하고, 계약서는 전문가 검토를 받아.'}
+      caption: 주의 · 대조와 검토
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p10-7-chat-jobs.png
+    kicker: 10-7 · 직무별 AI 도구 조합
+    layout: chat
+    title: 도구는 *이어 붙일 때* 힘이 커집니다
+    subtitle: 직무별 도구 조합을 묻는 채팅 (가상의 대화)
+    chat_title: 💬 사내 AI 스터디방
+    messages:
+    - {name: 마케터 하늘, avatar: 🐣, text: '도구를 여러 개 쓰는데 결과가 따로 놀아요.'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '모든 조합은 *찾기 → 정리 → 만들기 → 확인* 흐름을 따라. 순서를 먼저 정해.'}
+    - {name: 마케터 하늘, avatar: 🐣, text: '도구끼리는 어떻게 넘겨요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '각 단계 결과를 *파일로 저장*해서 다음 도구에 넣어. 그래야 중간에 확인도 돼.'}
+    - {name: 마케터 하늘, avatar: 🐣, text: '마지막엔 AI가 다 검토해 주나요?'}
+    - {name: 선배 도윤, avatar: 🦊, side: right, text: '마지막 확인(*숫자·이름·권리*)은 언제나 사람이 해.'}
+    note: 내 직무와 가장 가까운 사례를 골라 그대로 따라 해 보세요
