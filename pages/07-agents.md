@@ -10,6 +10,8 @@
 
 [[/TIP]]
 
+![묻고 답하던 AI가 일을 해 주는 AI로 — 만화](../assets/ch07-comic-intro.png)
+
 ## 이 장의 구성
 
 - 07-1. AI 에이전트란

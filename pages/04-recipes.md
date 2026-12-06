@@ -12,6 +12,8 @@
 
 ![레시피 한 장의 구성](../assets/p04-recipe-anatomy.png)
 
+![복사해서 바로 쓰는 레시피 — 채팅](../assets/ch04-chat-intro.png)
+
 ## 이 장의 구성
 
 - 04-1. 보고서·이메일 쓰기

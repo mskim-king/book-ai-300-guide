@@ -12,6 +12,8 @@
 
 [[/TIP]]
 
+![같은 AI, 요청문에 따라 다른 결과 — 채팅](../assets/ch02-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]
