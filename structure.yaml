@@ -75,6 +75,7 @@ chapters:
       - { slug: media,      title: 이미지·영상·음성 AI, tags: [도구, 멀티미디어] }
       - { slug: automation, title: 업무 자동화 도구, tags: [도구, 자동화] }
       - { slug: choose,     title: 목적별 도구 고르기, tags: [도구, 선택] }
+      - { slug: notebook-gemini, title: "NotebookLM(제미나이 노트북) 깊게 쓰기: 자료·스튜디오·제미나이 연동", tags: [도구, 문서, 제미나이] }
 
   - id: "06"
     slug: workflows

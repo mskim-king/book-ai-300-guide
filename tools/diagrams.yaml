@@ -4654,3 +4654,67 @@ diagrams:
         text: 부록부터 펼쳐 보고 *해당 장*으로 돌아가.
       caption: 활용 · 필요할 때 펼치기
     note: 본문을 읽다가 막히면 부록부터 펼쳐 보세요
+
+  - file: p05-8-comic-notebook.png
+    kicker: 05-8 · NotebookLM 깊게 쓰기
+    layout: comic
+    columns: 2
+    title: '*자료를 올리면* 스튜디오가 *여러 모양*으로 바꿉니다'
+    subtitle: 이름이 바뀐 NotebookLM, 제미나이 노트북 (가상의 이야기)
+    panels:
+    - color: teal
+      scene: 🐣 📚 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: NotebookLM이 *제미나이 노트북*으로 이름이 바뀌었대요?
+      - who: 🦊
+        side: right
+        text: 응, 2026년 7월부터야. 같은 서비스니까 *쓰는 법은 이어져*.
+      caption: 이름이 바뀜
+    - color: indigo
+      scene: 📤 📄 🎬
+      bubbles:
+      - who: 🦊
+        side: left
+        text: PDF·웹·유튜브 같은 *자료를 올리면*, 답에 *인용*이 붙어.
+      - who: 🐣
+        side: right
+        text: 오디오·마인드맵·퀴즈로도 바꿀 수 있어요?
+      caption: 자료 → 스튜디오
+    - color: amber
+      scene: 🔎 🌐 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 자료가 모자라면 *웹·딥 리서치*로 찾아 더할 수 있어. 만 18세 이상만 쓸 수 있고.
+      - who: 🐣
+        side: right
+        text: 가져온 자료도 *출처는 직접 확인*할게요!
+      caption: 자료 찾아 더하기
+    - color: emerald
+      scene: 🔒 💳 📏
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 한도는 *요금제마다* 달라. 숫자는 자주 바뀌니까 *공식 표*를 봐.
+      - who: 🐣
+        side: right
+        text: 회사 자료는 *보안 규정*부터 볼게요.
+      caption: 한도·개인정보
+    note: 같은 노트북에는 주제가 같은 자료끼리 — 쓰기 전에 한도와 개인정보 안내를 확인하세요
+
+  - file: p05-8-cards-studio.png
+    kicker: 05-8 · 스튜디오 결과물
+    layout: cards
+    columns: 3
+    title: '*같은 자료*를 *다른 모양*으로 바꾸기'
+    subtitle: 공식 안내에 나온 결과물 (2026-12-14 확인)
+    cards:
+      - { icon: "🎧", title: 오디오 개요, desc: "*AI 진행자의 대화*\n\n형식: 딥다이브·브리프\n·비평·토론", color: blue }
+      - { icon: "🎬", title: 비디오 개요, desc: "*영상으로 설명*\n\n형식: 시네마틱·\n설명·쇼트", color: purple }
+      - { icon: "🗺️", title: 마인드맵, desc: "*가지 모양 요약*\n\n채팅의 마인드맵\n칩에서 만들기", color: teal }
+      - { icon: "📑", title: 보고서·슬라이드, desc: "*문서·슬라이드*\n\n슬라이드는 PDF·\nPPTX 내려받기", color: orange }
+      - { icon: "🃏", title: 플래시카드·퀴즈, desc: "*공부용*\n\n난이도·개수 선택,\n카드는 CSV", color: green }
+      - { icon: "📊", title: 인포그래픽·표, desc: "*그림·표로 정리*\n\n(세부 설명 문서는\n확인하지 못함)", color: red }
+    note: 결과물마다 *사용량 한도*가 있고, 생성에 오래 걸릴 수 있습니다
