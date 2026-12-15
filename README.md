@@ -30,13 +30,16 @@
 | 10. 장르별 AI 도구와 활용 사례 | 문서·발표·영상·음성·회의·번역 등 장르별 AI 도구의 특징과, 도구를 조합해 일하는 직무별 사례를 다룹니다. |
 | 90. 부록 | 프롬프트 템플릿, 도구 비교표, 용어집을 모았습니다. |
 
-## 「AI 시대 데이터 실무 4부작」 시리즈
+## 「AI 시대 데이터 실무 7부작」 시리즈
 
-시리즈 전체 소개: [AI 시대 데이터 실무 4부작](https://wikidocs.net/wiki/9013/)
+시리즈 전체 소개: [AI 시대 데이터 실무 7부작](https://wikidocs.net/wiki/9013/)
 
 - [가명정보 A to Z](https://wikidocs.net/book/22299)
 - [파이썬으로 시작하는 실전 퀀트 투자](https://wikidocs.net/book/22336)
 - [LLM × 온톨로지 무엇을 해야할까?](https://wikidocs.net/book/22298)
+- [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
+- [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
+- [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
 
 ## 저자
 
