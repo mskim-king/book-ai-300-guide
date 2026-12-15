@@ -4718,3 +4718,65 @@ diagrams:
       - { icon: "🃏", title: 플래시카드·퀴즈, desc: "*공부용*\n\n난이도·개수 선택,\n카드는 CSV", color: green }
       - { icon: "📊", title: 인포그래픽·표, desc: "*그림·표로 정리*\n\n(세부 설명 문서는\n확인하지 못함)", color: red }
     note: 결과물마다 *사용량 한도*가 있고, 생성에 오래 걸릴 수 있습니다
+
+  # ---------- 05-9 모두의 AI 써 보기 ----------
+  - file: p05-9-comic-modu.png
+    kicker: 05-9 · 모두의 AI 써 보기
+    layout: comic
+    columns: 2
+    title: '*세 서비스*, 쓰는 *길*이 다릅니다'
+    subtitle: 전화·문자·카카오톡·TV에서 부르는 무료 AI (가상의 이야기)
+    panels:
+    - color: teal
+      scene: 🏛️ 🆓 📱
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 12월 15일에 문을 연 *모두의 AI*가 뭐예요?
+      - who: 🦊
+        side: right
+        text: 국민 누구나 *무료*로 쓰는 AI야. *세 가지 서비스*가 있어.
+      caption: 세 서비스
+    - color: indigo
+      scene: 📞 💬 📺
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 전화·문자로 부르는 *A.ll*, 카카오톡의 *톡톡박사*, 전화·TV·앱의 *이음큐브*.
+      - who: 🐣
+        side: right
+        text: 앱을 몰라도 *전화*로 쓸 수 있네요!
+      caption: 쓰는 길
+    - color: amber
+      scene: 🚄 🧾 📅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 기차표 예매나 증명서도 *대신* 해 준다고요?
+      - who: 🦊
+        side: right
+        text: 공식 설명은 그래. 대신 *내 승인*을 받고 처리하는 게 원칙이야.
+      caption: 대신 처리
+    - color: emerald
+      scene: 👀 ✅ 🔒
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 결제·신청은 *내용을 읽고 승인*하고, 결과도 *직접 확인*해.
+      - who: 🐣
+        side: right
+        text: 링크는 *공식 누리집*으로만 들어갈게요.
+      caption: 확인·안전
+    note: 공식 설명 기준입니다 — 직접 써 보며 승인 화면과 결과를 꼭 확인하세요
+
+  - file: p05-9-cards-three.png
+    kicker: 05-9 · 세 서비스
+    layout: cards
+    columns: 3
+    title: '*전화*로, *카톡*으로, *쓰던 서비스*에서'
+    subtitle: 공식 누리집·정책브리핑 설명 (2026-12-15 확인)
+    cards:
+      - { icon: "📞", title: "A.ll (SKT)", desc: "*전화·문자로 일 맡기기*\n\n전화 대신 걸기, 증명서,\nKTX 예매", color: blue }
+      - { icon: "💬", title: "톡톡박사 (카카오)", desc: "*카카오톡 대화로*\n\nKTX·한글 문서 편집,\n증명서·시설 예약", color: orange }
+      - { icon: "🔗", title: "이음큐브 (KT)", desc: "*쓰던 서비스에서 호출*\n\n7대 생활영역 에이전트,\n전화 100번·TV·앱", color: teal }
+    note: 대신 처리하는 일은 *승인 전 내용 확인*, 결과는 *직접 확인*

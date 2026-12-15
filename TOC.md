@@ -32,6 +32,7 @@
   - [05-6. 업무 자동화 도구](pages/05-6-automation.md)
   - [05-7. 목적별 도구 고르기](pages/05-7-choose.md)
   - [05-8. NotebookLM(제미나이 노트북) 깊게 쓰기: 자료·스튜디오·제미나이 연동](pages/05-8-notebook-gemini.md)
+  - [05-9. 모두의 AI 써 보기: A.ll·톡톡박사·이음큐브 기능과 활용](pages/05-9-modu-ai.md)
 - [06. 도구 조합 워크플로](pages/06-workflows.md)
   - [06-1. 리서치 → 정리 → 발행](pages/06-1-research-to-publish.md)
   - [06-2. 사례: 이 시리즈를 AI로 만든 과정](pages/06-2-this-series.md)
