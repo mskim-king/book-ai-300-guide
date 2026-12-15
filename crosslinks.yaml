@@ -158,3 +158,9 @@ pages:
       id: 496498
       chapter: '06'
       why: 사내 문서를 찾아 답하게 하는 RAG 구성 방법
+  05-9-modu-ai:
+  - to:
+    - book: pseudonym
+      id: 512112
+      chapter: '08'
+      why: 무료 AI에도 개인정보를 넣기 전에 알아 둘 위험
