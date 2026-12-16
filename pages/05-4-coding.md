@@ -108,6 +108,15 @@ C열에 "주문일이 이번 달이고 금액이 10만 원 이상이면 '중점'
 | 도구별 특징 | [Best AI Coding Agents in 2026: Ranked and Compared](https://encore.dev/articles/best-ai-coding-agents) | 터미널형·편집기형 |
 | 도구별 특징 | [Best AI Coding Agents in 2026: Harness, Cost, and Accuracy](https://www.firecrawl.dev/blog/best-ai-coding-agents) | 클라우드 에이전트 |
 
+<!-- crosslinks:start -->
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『깃허브 사용법 총정리』 [06-1. 🟡 Copilot이 도와주는 일과 한계](https://wikidocs.net/517052) — GitHub Copilot이 도와주는 일과 한계
+- 『깃허브 사용법 총정리』 [06-3. 🔴 AI가 만든 변경 확인하기: diff·테스트·리뷰](https://wikidocs.net/517054) — AI가 만든 코드 변경을 diff·테스트·리뷰로 확인하기
+
+[[/TIP]]
+<!-- crosslinks:end -->
+
 ## 실무 체크포인트
 
 - [ ] 내 환경(운영체제, 프로그램 버전)을 알려 줬는가
