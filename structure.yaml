@@ -80,6 +80,7 @@ chapters:
       - { slug: choose,     title: 목적별 도구 고르기, tags: [도구, 선택] }
       - { slug: notebook-gemini, title: "NotebookLM(제미나이 노트북) 깊게 쓰기: 자료·스튜디오·제미나이 연동", tags: [도구, 문서, 제미나이] }
       - { slug: modu-ai, title: "모두의 AI 써 보기: A.ll·톡톡박사·이음큐브 기능과 활용", tags: [도구, 국가AI, 에이전트], see_also: ["09-5. 국가 AI: 모두의 AI와 독자 AI 파운데이션 모델"] }
+      - { slug: notebook-template, title: "노트북LM으로 보고서·발표 자료 만들고 미리캔버스 템플릿으로 서식 입히기", tags: [도구, 문서, 제미나이, 발표], see_also: ["05-8. NotebookLM(제미나이 노트북) 깊게 쓰기"] }
 
   - id: "06"
     slug: workflows

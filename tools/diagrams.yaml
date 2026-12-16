@@ -4780,3 +4780,59 @@ diagrams:
       - { icon: "💬", title: "톡톡박사 (카카오)", desc: "*카카오톡 대화로*\n\nKTX·한글 문서 편집,\n증명서·시설 예약", color: orange }
       - { icon: "🔗", title: "이음큐브 (KT)", desc: "*쓰던 서비스에서 호출*\n\n7대 생활영역 에이전트,\n전화 100번·TV·앱", color: teal }
     note: 대신 처리하는 일은 *승인 전 내용 확인*, 결과는 *직접 확인*
+
+  # ---------- 05-10 노트북LM → 템플릿 ----------
+  - file: p05-10-comic-template.png
+    kicker: 05-10 · 노트북LM + 템플릿
+    layout: comic
+    columns: 2
+    title: '*내용은 노트북*에서, *모양은 템플릿*에서'
+    subtitle: 초안을 만들고 서식을 입히는 순서 (가상의 이야기)
+    panels:
+    - color: teal
+      scene: 📚 📝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 발표 자료를 *한 번에* 예쁘게 만들 수 있을까요?
+      - who: 🦊
+        side: right
+        text: 먼저 *노트북*으로 내용부터 잡아. 모양은 그다음이야.
+      caption: 내용 먼저
+    - color: indigo
+      scene: 🔍 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 숫자와 *인용*을 원문과 맞춰 보고 나서 슬라이드로 넘어가.
+      caption: 검증
+    - color: amber
+      scene: 🎨 📄
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 서식은 *미리캔버스 같은 템플릿*에 글자를 옮겨 입히면 되죠?
+      - who: 🦊
+        side: right
+        text: 응, 제일 확실해. *파일을 올리는 방법*은 작은 파일로 먼저 시험해 봐.
+      caption: 서식 입히기
+    - color: green
+      scene: 📌 💾
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 마지막엔 *출처 슬라이드*와 *저장*을 잊지 마.
+      caption: 출처·저장
+  - file: p05-10-flow-template.png
+    kicker: 05-10 · 작업 순서
+    layout: flow
+    title: 노트북에서 *템플릿*까지
+    subtitle: 내용 → 검증 → 서식 → 내려받기 → 점검
+    steps:
+      - { icon: "📚", title: 자료 넣기, desc: "주제가 같은\n*자료끼리 모으기*", color: blue, ex: "PDF·웹·문서" }
+      - { icon: "💬", title: 개요 뽑기, desc: "채팅·슬라이드로\n*초안 만들기*", color: purple, ex: "제목·핵심 3줄" }
+      - { icon: "🔍", title: 검증, desc: "숫자·인용을\n*원문과 대조*", color: teal, ex: "자료 이름·위치" }
+      - { icon: "🎨", title: 서식 입히기, desc: "템플릿에\n*글자·이미지 옮기기*", color: orange, ex: "16:9 템플릿" }
+      - { icon: "💾", title: 내려받기, desc: "PDF·PPTX로\n*저장 후 점검*", color: green, ex: "출처 슬라이드" }
+    note: "*파일 올리기(PPTX·PDF)* 는 작은 파일로 먼저 시험하고, 안 되면 *글자 옮기기*로"
+
