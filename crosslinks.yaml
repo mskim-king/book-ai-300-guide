@@ -123,6 +123,10 @@ pages:
       why: 데이터와 규칙으로 투자 공부하기
     - book: ontology
       why: 지식그래프로 더 똑똑한 AI 만들기
+    - book: github
+      id: 517027
+      chapter: '01'
+      why: 원고를 GitHub로 관리하는 기초 (Git과 GitHub의 차이)
   01-understand:
   - type: table
     columns:
@@ -164,3 +168,13 @@ pages:
       id: 512112
       chapter: '08'
       why: 무료 AI에도 개인정보를 넣기 전에 알아 둘 위험
+  05-4-coding:
+  - to:
+    - book: github
+      id: 517052
+      chapter: '06'
+      why: GitHub Copilot이 도와주는 일과 한계
+    - book: github
+      id: 517054
+      chapter: '06'
+      why: AI가 만든 코드 변경을 diff·테스트·리뷰로 확인하기
