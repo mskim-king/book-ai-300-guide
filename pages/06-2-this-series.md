@@ -76,7 +76,7 @@ AI가 빠르게 만들수록 **확인하는 단계가 더 중요**해집니다. 
 - 『가명정보 A to Z』 [가명정보 A to Z (책)](https://wikidocs.net/book/22299) — 개인정보를 안전하게 데이터로 쓰는 법
 - 『파이썬으로 시작하는 실전 퀀트 투자』 [파이썬으로 시작하는 실전 퀀트 투자 (책)](https://wikidocs.net/book/22336) — 데이터와 규칙으로 투자 공부하기
 - 『LLM × 온톨로지 무엇을 해야할까?』 [LLM × 온톨로지 무엇을 해야할까? (책)](https://wikidocs.net/book/22298) — 지식그래프로 더 똑똑한 AI 만들기
-- 『깃허브 사용법 총정리』 [01-1. 🟢 Git과 GitHub의 차이: 내 컴퓨터와 인터넷](https://wikidocs.net/517027) — 원고를 GitHub로 관리하는 기초 (Git과 GitHub의 차이)
+- 『깃허브 사용법 총정리』 [깃허브 사용법 총정리 (책)](https://wikidocs.net/book/22610) — 원고를 GitHub로 관리하는 기초 (Git과 GitHub의 차이)
 
 [[/TIP]]
 <!-- crosslinks:end -->
