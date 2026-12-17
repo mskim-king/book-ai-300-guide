@@ -11,7 +11,7 @@ book:
   retest_days: 60      # 프롬프트 레시피 재테스트 주기
   show_drafts: false   # true 로 바꾸면 '작성 중' 페이지도 위키독스 목차에 공개
 series:
-  name: AI 시대 데이터 실무 8부작
+  name: AI 시대 일잘러 8부작
   url: "https://wikidocs.net/wiki/9013/"   # 시리즈 소개 위키 페이지
   books:
     - { title: "AI 300% 활용법", url: "https://wikidocs.net/book/22293" }
