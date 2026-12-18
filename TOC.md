@@ -42,6 +42,8 @@
   - [07-1. AI 에이전트란](pages/07-1-what-is-agent.md)
   - [07-2. MCP: AI와 도구를 잇는 표준](pages/07-2-mcp.md)
   - [07-3. 반복 업무 자동화 설계](pages/07-3-automate.md)
+  - [07-4. 제미나이 에이전트: 구글이 내놓은 일상 에이전트](pages/07-4-gemini-agent.md)
+  - [07-5. 피클: 전화·예약을 대신하는 개인 에이전트](pages/07-5-pickle.md)
 - [08. 안전하게 쓰기](pages/08-safety.md)
   - [08-1. 개인정보와 기밀 정보 지키기](pages/08-1-privacy.md)
   - [08-2. 저작권과 출처 표기](pages/08-2-copyright.md)

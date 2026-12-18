@@ -4836,3 +4836,119 @@ diagrams:
       - { icon: "💾", title: 내려받기, desc: "PDF·PPTX로\n*저장 후 점검*", color: green, ex: "출처 슬라이드" }
     note: "*파일 올리기(PPTX·PDF)* 는 작은 파일로 먼저 시험하고, 안 되면 *글자 옮기기*로"
 
+
+  - file: p07-4-comic-gemini-agent.png
+    kicker: 07-4 · 제미나이 에이전트
+    layout: comic
+    columns: 2
+    title: 에이전트에게는 *작게 시작*합니다 — 4컷
+    subtitle: 처음 써 보는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: blue
+      scene: 🧭 🤖
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 제미나이에 *에이전트 탭*이 생겼대요!
+      caption: 새 기능
+    - color: amber
+      scene: 📅 🔍
+      bubbles:
+      - who: 🦊
+        side: right
+        text: 처음엔 *읽기·조사*처럼 되돌릴 일부터 맡겨 봐.
+      caption: 작게 시작
+    - color: teal
+      scene: 🔐 ☝️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 결제나 전송은 *승인 화면*을 읽고 눌러요.
+      caption: 승인
+    - color: green
+      scene: 🌏 📝
+      bubbles:
+      - who: 🦊
+        side: right
+        text: 전화·결제는 *미국만*이라니, 내 앱에서 *직접 확인*해!
+      caption: 한국 확인
+    note: "*작게 시작 → 승인 읽기 → 내 앱에서 확인* 이 세 가지만 지켜도 안전합니다"
+
+  - file: p07-4-cards-gemini-agent.png
+    kicker: 07-4 · 제미나이 에이전트
+    layout: cards
+    columns: 3
+    title: 제미나이 에이전트가 *하는 일*
+    subtitle: 구글 공식 발표(2026-12-14) 기준 — 한국 제공 범위는 *각주 확인*
+    cards:
+      - { icon: "💬", title: 하나의 대화, desc: "질문부터 *백그라운드 작업*까지
+한 대화창에서", color: blue }
+      - { icon: "🗞️", title: 맞춤 브리핑, desc: "받은편지함·캘린더 기반
+*중요할 때만 알림*", color: purple }
+      - { icon: "📧", title: 일상 앱 작업, desc: "일정 등록·답장 초안
+*가격 조사*", color: teal }
+      - { icon: "🔑", title: 웹 로그인, desc: "*허락을 받고*
+비밀번호 관리자로 로그인", color: orange }
+      - { icon: "☎️", title: 전화·결제, desc: "견적·예약·가격 모니터링
+*미국만 (각주)*", color: red }
+      - { icon: "☝️", title: 승인, desc: "전송·결제는
+*음성·원탭 승인*", color: green }
+    note: "승인 화면의 *금액·수신자·내용*은 직접 읽고 누릅니다"
+
+  - file: p07-5-comic-pickle.png
+    kicker: 07-5 · 피클
+    layout: comic
+    columns: 2
+    title: 전화·예약은 *단계별로* 맡깁니다 — 4컷
+    subtitle: 피클을 써 보는 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📞 😰
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 전화로만 되는 예약이라 *귀찮아요*.
+      caption: 문제
+    - color: blue
+      scene: 🔍 ❓
+      bubbles:
+      - who: 🦊
+        side: right
+        text: 먼저 *조사*, 다음엔 *물어보기만*, 확정은 마지막!
+      caption: 단계별
+    - color: teal
+      scene: 🔐 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 승인 화면의 *날짜·금액·인원*을 읽고 눌렀어요.
+      caption: 승인
+    - color: green
+      scene: 📱 🧾
+      bubbles:
+      - who: 🦊
+        side: right
+        text: 설치 전엔 *제공자(Pickle, Inc.)*도 꼭 확인해.
+      caption: 확인
+    note: "공식 페이지도 *예상과 다른 작업*이 있을 수 있다고 안내합니다"
+
+  - file: p07-5-cards-pickle.png
+    kicker: 07-5 · 피클
+    layout: cards
+    columns: 3
+    title: 피클 *시작 전 확인* 다섯 가지
+    subtitle: App Store 공식 페이지 기준 — 공식 누리집 본문은 *읽지 못함*
+    cards:
+      - { icon: "🏷️", title: 제공자, desc: "*Pickle, Inc.*
+App Store에서 확인", color: blue }
+      - { icon: "📱", title: 플랫폼, desc: "*iPhone 전용*(iOS 18+)
+안드로이드는 확인 못함", color: purple }
+      - { icon: "🔗", title: 연결, desc: "*필요한 것만*
+언제든 해제 가능", color: teal }
+      - { icon: "☝️", title: 승인, desc: "결제·예약은
+*진행 전에 승인*", color: green }
+      - { icon: "📊", title: 일일 한도, desc: "한도와 *초기화 티켓*
+수치는 확인 못함", color: orange }
+      - { icon: "🔒", title: 개인정보, desc: "처리방침은
+*앱에서 직접 읽기*", color: red }
+    note: "초대 링크를 준다며 *카드 정보·인증번호*를 요구하는 곳은 이용하지 않습니다"

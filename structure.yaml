@@ -100,6 +100,8 @@ chapters:
       - { slug: what-is-agent, title: AI 에이전트란, tags: [에이전트] }
       - { slug: mcp,           title: "MCP: AI와 도구를 잇는 표준", tags: [에이전트, MCP] }
       - { slug: automate,      title: 반복 업무 자동화 설계, tags: [에이전트, 자동화] }
+      - { slug: gemini-agent,  title: "제미나이 에이전트: 구글이 내놓은 일상 에이전트", tags: [에이전트, 제미나이] }
+      - { slug: pickle,        title: "피클: 전화·예약을 대신하는 개인 에이전트", tags: [에이전트, 피클] }
 
   - id: "08"
     slug: safety
